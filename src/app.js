@@ -1,4 +1,4 @@
-import { reviewHtml, mountReview, stopReview } from "./audio-review.js?v=20261128-hsk2-l8-preview1";
+import { reviewHtml, mountReview, stopReview } from "./audio-review.js?v=20261128-hsk2-l9-preview1";
 // HSK 3.0 · Ngữ pháp tiếng Trung — pilot app (static, no build step).
 // All learning content comes from data/content.json, whose items carry
 // sourceRefs back to Baulchino / the printed Workbook. Nothing is invented.
@@ -1186,11 +1186,11 @@ function dictationHtml(content) {
   ${t.guideVi ? `<p class="small muted">${esc(t.guideVi)}</p>` : ""}
   ${comparison ? `<p class="practice-purpose">Bài luyện đọc cả hai dạng — không có đáp án duy nhất. Ô dưới mỗi cặp là ghi chú cá nhân, không phải ô trả lời.</p>` : ""}
   ${t.conflictCells?.length ? `<p class="small dict-conflict-note">${esc(t.conflictNoteVi || "")}</p>` : ""}
-  <div class="dict-actions">${t.audioTrackId ? `<button class="btn" data-play-task="${esc(t.audioTrackId)}" ${seg ? `data-seg-start="${seg.start}" data-seg-end="${seg.end}"` : ""}>${playLabel}</button>` : ""}
+  ${t.audioTrackId || graded ? `<div class="dict-actions">${t.audioTrackId ? `<button class="btn" data-play-task="${esc(t.audioTrackId)}" ${seg ? `data-seg-start="${seg.start}" data-seg-end="${seg.end}"` : ""}>${playLabel}</button>` : ""}
   ${graded ? `<button class="btn primary" data-check-dict="${t.id}">Kiểm tra</button>
   ${lastVals.some((r) => !r.correct) ? `<button class="btn" data-redo-dict="${t.id}">Làm lại câu sai</button>` : ""}
   <button class="btn ghost" data-peek-dict="${t.id}">${dictRevealed.has(t.id) ? "Ẩn lời đọc" : "Xem lời đọc"}</button>${!dictRevealed.has(t.id) ? `<span class="muted small">Xem trước sẽ được ghi nhận.</span>` : ""}` : ""}
-  </div>
+  </div>` : ""}
   ${t.audioSegmentStatus === "asr-draft" ? `<p class="small muted">Mốc nghe tham khảo, chưa được người nghe xác nhận. Có thể mở track gốc ở phần Nguồn bài học để đối chiếu.</p>` : ""}
   ${graded && firstVals.length ? `<p class="dict-score" role="status">Điểm lần đầu: <strong>${firstCorrect}/${firstVals.length}</strong> ô đã kiểm tra${entry.peeked ? ` · đã xem lời đọc trước khi làm lần đầu` : ""}${lastVals.length ? ` · lần kiểm tra gần nhất: ${lastVals.filter((r) => r.correct).length}/${lastVals.length} ô đúng` : ""}</p>` : ""}
   ${graded && entry?.peeked && !firstVals.length ? `<p class="dict-score">Đã xem lời đọc — điểm lần đầu của bài này sẽ được ghi kèm lưu ý đó.</p>` : ""}
@@ -1682,7 +1682,7 @@ function sectionSummaryHtml(lesson, content) {
   const nextSection = content.intro.sections.find((x) => !st.completedSections.includes(x.id));
   const attempted = sum.firstTotal > 0 || (suppSum ? suppSum.firstTotal > 0 : false);
   const mainNotAttempted = sum.firstTotal === 0 && suppSum && suppSum.firstTotal > 0;
-  const isRichSummary = content.lessonId === "hsk2-l03" || content.lessonId === "hsk2-l08";
+  const isRichSummary = content.lessonId === "hsk2-l03" || content.lessonId === "hsk2-l08" || content.lessonId === "hsk2-l09";
   const writingSet = isRichSummary ? writingSetFor(CONTENT, lesson.id) : null;
   const writingGroups = writingSet ? [...new Set(writingSet.chars.map((ch) => ch.radical))].map((rad) => ({ radical: rad, chars: writingSet.chars.filter((ch) => ch.radical === rad) })) : [];
   const radicalSummary = writingGroups.map((g) => g.radical).join(" và ");

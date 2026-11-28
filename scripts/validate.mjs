@@ -206,6 +206,7 @@ for (const c of contents) {
   }
   if (c.apply?.audioTrackId && !localTracks.has(c.apply.audioTrackId)) err(`${tag}: apply audioTrackId unknown`);
   if (c.apply) checkRefs(c.apply.sourceRefs, `${tag} apply`);
+  if (c.summaryAudio && (typeof c.summaryAudio !== "string" || !existsSync(new URL(`../${c.summaryAudio}`, import.meta.url)))) err(`${tag}: missing summaryAudio asset ${c.summaryAudio}`);
   summary.push(`${c.lessonId}: ${c.knowledgePoints.length} knowledge points, ${c.reader.sentences.length} sentences, ${gradedItems(c).length} auto-graded exercises (sets + dialogue checks), ${c.selfCheckTasks.length} self-check tasks, ${c.reader.audioTracks.length} audio tracks`);
 }
 // No copied book/media assets may live in the repository data.

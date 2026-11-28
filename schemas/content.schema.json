@@ -452,6 +452,9 @@
                 ]
               }
             }
+          },
+          "summaryAudio": {
+            "type": "string"
           }
         },
         "required": [

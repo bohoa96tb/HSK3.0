@@ -1,4 +1,4 @@
-import { reviewHtml, mountReview, stopReview } from "./audio-review.js?v=20261128-hsk2-l8-preview1";
+import { reviewHtml, mountReview, stopReview } from "./audio-review.js?v=20261128-hsk2-l9-preview1";
 // HSK 3.0 · Ngữ pháp tiếng Trung — pilot app (static, no build step).
 // All learning content comes from data/content.json, whose items carry
 // sourceRefs back to Baulchino / the printed Workbook. Nothing is invented.
@@ -93,15 +93,22 @@ function restoreScrollAnchor(saved) {
   if (el) { const d = el.getBoundingClientRect().top - saved.anchor.top; if (d) window.scrollBy(0, d); }
   else if (Math.abs(window.scrollY - saved.y) > 1) window.scrollTo(0, saved.y);
 }
+function pauseSummaryAudio() {
+  document.querySelectorAll("[data-summary-audio]").forEach((el) => { try { el.pause(); } catch {} });
+}
+window.addEventListener("hsk-audio-start", pauseSummaryAudio);
 function render() {
-  if (location.hash !== lastRenderedHash) { stopReview(); stopActiveRecording(); if (recAudio) { recAudio.pause(); recAudio = null; recAudioKey = null; } }
+  if (location.hash !== lastRenderedHash) { stopReview(); pauseSummaryAudio(); stopActiveRecording(); if (recAudio) { recAudio.pause(); recAudio = null; recAudioKey = null; } }
   closeLookup(); clearPhraseSelection();
   if (!parseRoute().query.item) lastDeepLinkItem = null;
   const savedAnchor = captureScrollAnchor();
   renderInner();
   applyDisplaySettings();
   const reviewContent = contentFor(parseRoute().seg[1]);
-  if (reviewContent) mountReview(reviewContent, () => player.pause());
+  if (reviewContent) mountReview(reviewContent, () => { player.pause(); pauseSummaryAudio(); });
+  document.querySelectorAll("[data-summary-audio]").forEach((el) => {
+    el.onplay = () => { player.pause(); stopReview(); };
+  });
   restoreScrollAnchor(savedAnchor);
   lastRenderedHash = location.hash;
   syncChromeInsets();
@@ -1186,11 +1193,11 @@ function dictationHtml(content) {
   ${t.guideVi ? `<p class="small muted">${esc(t.guideVi)}</p>` : ""}
   ${comparison ? `<p class="practice-purpose">Bài luyện đọc cả hai dạng — không có đáp án duy nhất. Ô dưới mỗi cặp là ghi chú cá nhân, không phải ô trả lời.</p>` : ""}
   ${t.conflictCells?.length ? `<p class="small dict-conflict-note">${esc(t.conflictNoteVi || "")}</p>` : ""}
-  <div class="dict-actions">${t.audioTrackId ? `<button class="btn" data-play-task="${esc(t.audioTrackId)}" ${seg ? `data-seg-start="${seg.start}" data-seg-end="${seg.end}"` : ""}>${playLabel}</button>` : ""}
+  ${t.audioTrackId || graded ? `<div class="dict-actions">${t.audioTrackId ? `<button class="btn" data-play-task="${esc(t.audioTrackId)}" ${seg ? `data-seg-start="${seg.start}" data-seg-end="${seg.end}"` : ""}>${playLabel}</button>` : ""}
   ${graded ? `<button class="btn primary" data-check-dict="${t.id}">Kiểm tra</button>
   ${lastVals.some((r) => !r.correct) ? `<button class="btn" data-redo-dict="${t.id}">Làm lại câu sai</button>` : ""}
   <button class="btn ghost" data-peek-dict="${t.id}">${dictRevealed.has(t.id) ? "Ẩn lời đọc" : "Xem lời đọc"}</button>${!dictRevealed.has(t.id) ? `<span class="muted small">Xem trước sẽ được ghi nhận.</span>` : ""}` : ""}
-  </div>
+  </div>` : ""}
   ${t.audioSegmentStatus === "asr-draft" ? `<p class="small muted">Mốc nghe tham khảo, chưa được người nghe xác nhận. Có thể mở track gốc ở phần Nguồn bài học để đối chiếu.</p>` : ""}
   ${graded && firstVals.length ? `<p class="dict-score" role="status">Điểm lần đầu: <strong>${firstCorrect}/${firstVals.length}</strong> ô đã kiểm tra${entry.peeked ? ` · đã xem lời đọc trước khi làm lần đầu` : ""}${lastVals.length ? ` · lần kiểm tra gần nhất: ${lastVals.filter((r) => r.correct).length}/${lastVals.length} ô đúng` : ""}</p>` : ""}
   ${graded && entry?.peeked && !firstVals.length ? `<p class="dict-score">Đã xem lời đọc — điểm lần đầu của bài này sẽ được ghi kèm lưu ý đó.</p>` : ""}
@@ -1682,12 +1689,13 @@ function sectionSummaryHtml(lesson, content) {
   const nextSection = content.intro.sections.find((x) => !st.completedSections.includes(x.id));
   const attempted = sum.firstTotal > 0 || (suppSum ? suppSum.firstTotal > 0 : false);
   const mainNotAttempted = sum.firstTotal === 0 && suppSum && suppSum.firstTotal > 0;
-  const isRichSummary = content.lessonId === "hsk2-l03" || content.lessonId === "hsk2-l08";
+  const isRichSummary = content.lessonId === "hsk2-l03" || content.lessonId === "hsk2-l08" || content.lessonId === "hsk2-l09";
   const writingSet = isRichSummary ? writingSetFor(CONTENT, lesson.id) : null;
   const writingGroups = writingSet ? [...new Set(writingSet.chars.map((ch) => ch.radical))].map((rad) => ({ radical: rad, chars: writingSet.chars.filter((ch) => ch.radical === rad) })) : [];
   const radicalSummary = writingGroups.map((g) => g.radical).join(" và ");
   const charListSummary = writingSet ? writingSet.chars.map((ch) => ch.char).join("、") : "";
-  return `${reviewHtml(content)}<section class="card"><h2>Tổng kết bài</h2>
+  const summaryAudioHtml = content.summaryAudio ? `<section class="summary-audio-card" aria-labelledby="summary-audio-heading"><p class="kicker">AUDIO TÓM TẮT SONG NGỮ</p><h3 id="summary-audio-heading">Nghe tổng kết Bài ${lesson.lessonNumber} (Việt – Trung)</h3><p class="muted small">Bản tóm tắt song ngữ ôn từ trọng tâm, ngữ pháp và chữ luyện viết của bài.</p><audio class="summary-audio-player" controls preload="metadata" src="${esc(content.summaryAudio)}" data-summary-audio aria-label="Audio tóm tắt song ngữ Bài ${lesson.lessonNumber}"></audio></section>` : "";
+  return `${summaryAudioHtml}${reviewHtml(content)}<section class="card"><h2>Tổng kết bài</h2>
   ${Array.isArray(content.summaryPoints) && content.summaryPoints.length ? `<h3>Những điều chính đã học</h3>${content.summaryPoints.map((pt) => isRichSummary ? `<div class="example"><strong>${esc(pt.titleVi)}</strong>${pt.bodyVi ? `<p class="ex-note">${esc(pt.bodyVi)}</p>` : ""}<div class="ex-row"><span class="zh-sentence" lang="zh-CN" data-tok-wrap>${zhTokensHtml(pt.exampleZh, content)}</span></div><div class="ex-meta">${pt.examplePinyin ? `<span class="pinyin">${esc(pt.examplePinyin)}</span>` : ""}<span class="ex-note">${esc(pt.exampleVi)}</span>${phraseBtnHtml(content)}</div></div>` : `<div class="example"><strong>${esc(pt.titleVi)}</strong><div class="ex-row"><span class="zh-sentence" lang="zh-CN" data-tok-wrap>${zhTokensHtml(pt.exampleZh, content)}</span></div><div class="ex-meta"><span class="ex-note">${esc(pt.exampleVi)}</span>${phraseBtnHtml(content)}</div></div>`).join("")}` : ""}
   ${writingGroups.length ? `<div class="example"><strong>Nhắc nhớ ${writingSet.chars.length} chữ Hán viết tay theo bộ thủ: ${esc(radicalSummary)}</strong>${writingGroups.map((g) => `<p class="ex-note"><strong>Bộ ${esc(g.radical)} (${esc(g.chars[0].radicalNameVi)}):</strong> ${g.chars.map((ch) => `<span lang="zh-CN">${esc(ch.char)}</span> (${esc(ch.pinyin)} · ${esc(ch.hanViet)} — <span lang="zh-CN">${esc(ch.word.zh)}</span>: ${esc(ch.word.vi)})`).join("; ")}.</p>`).join("")}<p class="row-actions"><a class="btn small" href="#/writing/${esc(lesson.id)}">Ôn viết ${writingSet.chars.length} chữ ${esc(charListSummary)} →</a></p></div>` : ""}
   <p>Đã hoàn thành <strong>${st.completedSections.length}/${content.intro.sections.length}</strong> mục.</p>

@@ -2,7 +2,7 @@
 // Device TTS only; never presented as publisher recordings or verified audio.
 // A lesson is enabled only after its own content QA (user-approved sample:
 // HSK 2 Lesson 1, PR #112–#115; rollout one lesson per round, D31).
-export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08',
+export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09',
  'hsk1-l01', 'hsk1-l02', 'hsk1-l03', 'hsk1-l04', 'hsk1-l05', 'hsk1-l06', 'hsk1-l07', 'hsk1-l08',
  'hsk1-l09', 'hsk1-l10', 'hsk1-l11', 'hsk1-l12', 'hsk1-l13', 'hsk1-l14', 'hsk1-l15'];
 export const REVIEW_LESSON = REVIEW_LESSONS[0];
@@ -153,6 +153,20 @@ export const REVIEW_WORD_SEGMENTS = {
  'h2l8-w14': {start: 0.68, end: 4.10},
  'h2l8-w15': {start: 4.70, end: 7.05},
  'h2l8-w16': {start: 7.45, end: 10.15},
+ // HSK2 Lesson 9 (both readings per word; tracks 9-2 18.65s, 9-4 7.90s, 9-6 4.94s, 9-8 3.10s).
+ 'h2l9-w01': {start: 0.60, end: 2.55},
+ 'h2l9-w02': {start: 2.90, end: 5.25},
+ 'h2l9-w03': {start: 5.48, end: 7.95},
+ 'h2l9-w04': {start: 8.45, end: 10.70},
+ 'h2l9-w05': {start: 11.10, end: 13.30},
+ 'h2l9-w06': {start: 13.70, end: 15.85},
+ 'h2l9-w07': {start: 16.25, end: 18.25},
+ 'h2l9-w08': {start: 0.30, end: 3.05},
+ 'h2l9-w09': {start: 3.15, end: 5.65},
+ 'h2l9-w10': {start: 5.80, end: 7.60},
+ 'h2l9-w11': {start: 0.28, end: 1.95},
+ 'h2l9-w12': {start: 2.35, end: 4.80},
+ 'h2l9-w13': {start: 0.40, end: 2.50},
  // D35 (Hoa, 2026-11-08): HSK 1 rollout — same double-reading span
  // method as D34, derived per track from RMS speech regions plus
  // per-region crop-ASR verification; entries carry their trackId so
@@ -521,7 +535,7 @@ export function reviewCounts(content) {
  };
 }
 export function reviewQuickLabel(content) {
- return (content?.lessonId === 'hsk2-l03' || content?.lessonId === 'hsk2-l08')
+ return (content?.lessonId === 'hsk2-l03' || content?.lessonId === 'hsk2-l08' || content?.lessonId === 'hsk2-l09')
   ? 'Từ vựng theo mạch chuyện + 4 câu xương sống'
   : 'Ý chính ngữ pháp + 1 câu mẫu';
 }
@@ -562,6 +576,11 @@ export const REVIEW_PATTERN_SPEECH = {
  'kp-hsk2-l08-bi2': 'Câu so sánh chữ tỷ phần hai: trong câu có chữ tỷ, tuyệt đối không dùng từ rất hay vô cùng trước tính từ. Muốn nhấn mạnh hơn nữa thì thêm từ hoàn hoặc từ cánh có nghĩa là còn hay càng ngay trước tính từ.',
  'kp-hsk2-l08-suiran-danshi': 'Câu phức chuyển ý tuy rằng nhưng mà: mở đầu vế thứ nhất bằng tuy rằng để thừa nhận một sự thật, mở đầu vế thứ hai bằng nhưng mà để nêu kết quả trái ngược. Có thể dùng cả cặp, hoặc chỉ dùng một trong hai liên từ.',
  'kp-hsk2-l08-tip-qing': 'Mẹo ngữ cảnh: chữ thỉnh không chỉ dùng để mời lịch sự như xin mời ngồi, mà trong bài này còn mang nghĩa mời khách, khao, chiêu đãi người khác đi ăn hoặc xem phim.',
+ 'kp-hsk2-l09-meiyou': 'Câu so sánh chữ một hữu: đặt chủ thể thứ nhất ở đầu, tiếp theo là từ không bằng và đối tượng thứ hai, rồi mới tới tính từ ở cuối. Có thể thêm từ như thế này hoặc như thế kia ngay trước tính từ để nhấn mạnh, nhưng không dùng từ rất. Khi hỏi có bằng hay không thì dùng dạng khẳng định chữ hữu và thêm trợ từ hỏi ở cuối câu.',
+ 'kp-hsk2-l09-li': 'Động từ ly chỉ khoảng cách: đặt nơi thứ nhất hoặc mốc hiện tại ở đầu, tiếp theo là chữ ly và nơi thứ hai hoặc mốc sự kiện, sau cùng là cụm chỉ khoảng cách như rất gần, không xa, hơi xa hoặc còn mấy ngày nữa.',
+ 'kp-hsk2-l09-duration': 'Bổ ngữ thời lượng phần một: đặt khoảng thời gian ngay sau động từ để nói hành động kéo dài bao lâu. Nếu có tân ngữ chỉ đồ vật thì đặt đồ vật sau thời lượng; nếu là đại từ hoặc tên người thì đặt trước thời lượng. Với động từ ly hợp cần lặp lại âm tiết đầu rồi mới thêm thời lượng; còn nếu có trợ từ hoàn thành ở cả sau động từ và cuối câu thì nghĩa là việc vẫn đang tiếp diễn.',
+ 'kp-hsk2-l09-tip-hui': 'Mẹo ngữ cảnh: chữ hội ở đây không mang nghĩa biết làm qua học tập, mà diễn đạt phán đoán khả năng xảy ra là sẽ hoặc có thể.',
+ 'kp-hsk2-l09-tip-dao': 'Mẹo ngữ cảnh: đặt chữ đáo ngay sau động từ để nhấn mạnh hành động đã đạt được mục đích, chẳng hạn mua được, tìm thấy; phủ định dùng một hữu trước động từ.',
  // D35: HSK 1 grammar points, paraphrased from each point's verified
  // pattern, position and explanation in the lesson data.
  'kp-hsk1-l01-men': 'Mẫu câu: để nói về một nhóm người, thêm trợ từ chỉ số nhiều ngay sau đại từ hoặc danh từ chỉ người; trợ từ này không đứng một mình.',
@@ -857,6 +876,108 @@ function buildHsk2L08Review(content, mode, {add, pair, pushPattern}) {
  pair('Câu xương sống 4', '丈夫请妻子去饭馆吃饭、去电影院看电影，还给妻子买了一块非常漂亮的手表。', 'Chồng mời vợ đi nhà hàng ăn cơm, đi rạp xem phim, còn mua cho vợ chiếc đồng hồ rất đẹp. Nhớ nghĩa mời khách chiêu đãi của chữ 请.', 'h2l8-q-bone-4');
 }
 
+const H2L9_COLLOCATIONS = {
+ 'h2l9-w01': {zh: '裤子坏了；手表坏了', vi: 'quần bị hỏng rồi; đồng hồ hỏng rồi'},
+ 'h2l9-w02': {zh: '旁边那个男孩儿；商场旁边', vi: 'cậu bé bên cạnh kia; bên cạnh trung tâm thương mại'},
+ 'h2l9-w03': {zh: '那个男孩儿；男生', vi: 'cậu bé kia; nam sinh'},
+ 'h2l9-w04': {zh: '这样的裤子；这样写', vi: 'kiểu quần như thế này; viết thế này'},
+ 'h2l9-w05': {zh: '个子很高；个子没有他高', vi: 'vóc dáng rất cao; vóc dáng không cao bằng cậu ấy'},
+ 'h2l9-w06': {zh: '那么高；没有昨天那么冷', vi: 'cao như thế; không lạnh bằng hôm qua đến vậy'},
+ 'h2l9-w07': {zh: '个子高；没有哥哥高', vi: 'dáng cao; không cao bằng anh trai'},
+ 'h2l9-w08': {zh: '商店门口；学校门口', vi: 'cửa cửa hàng; cổng trường học'},
+ 'h2l9-w09': {zh: '喝咖啡；咖啡店；咖啡杯', vi: 'uống cà phê; quán cà phê; cốc cà phê'},
+ 'h2l9-w10': {zh: '离这儿有点儿远；离家很近', vi: 'cách đây hơi xa; cách nhà rất gần'},
+ 'h2l9-w11': {zh: '离家很近；学校离医院不远', vi: 'cách nhà rất gần; trường cách bệnh viện không xa'},
+ 'h2l9-w12': {zh: '走路回家；走路去上班', vi: 'đi bộ về nhà; đi bộ đi làm'},
+ 'h2l9-w13': {zh: '这周刘明休息；下周；两周', vi: 'tuần này Lưu Minh nghỉ; tuần sau; hai tuần'},
+};
+
+function buildHsk2L09Review(content, mode, {add, pair, pushPattern}) {
+ if (mode === 'detail') {
+  add('Từ mới & cụm ghép', 'Ôn chi tiết Bài 9. Phần một: nghe lại 13 từ mới bằng giọng đọc của sách, rồi ghép ngay vào cụm từ dùng hằng ngày.', 'editorial-intro');
+  for (const w of content.prepWords) {
+   const full = REVIEW_WORD_SEGMENTS[w.id];
+   pair('Từ mới · ' + w.zh, w.zh, w.vi, w.id, full ? {...(w.audio || {}), ...full} : w.audio);
+   const col = H2L9_COLLOCATIONS[w.id];
+   if (col) pair('Cụm ghép · ' + w.zh, col.zh, col.vi, 'h2l9-colloc-' + w.id);
+  }
+  add('Ngữ pháp trọng tâm', 'Phần hai: ôn kỹ ba điểm ngữ pháp, hai mẹo chữ hội và chữ đáo, cùng các cặp câu rất dễ đặt nhầm vị trí.', 'editorial-grammar-intro');
+  for (const k of content.knowledgePoints.filter(k => k.kind === 'grammar')) {
+   const titleGroup = add('Cách dùng', k.title, k.id);
+   pushPattern(k, titleGroup);
+   add('Cách dùng', k.useWhenVi, k.id);
+   add('Giải thích', k.explanationVi, k.id);
+   add('Vị trí', k.positionVi, k.id);
+   for (const e of k.examples) pair('Câu mẫu', e.zh, e.noteVi, k.id);
+  }
+  add('So sánh dễ nhầm · Cặp 1', 'So sánh cặp dễ nhầm số một: so sánh không bằng với 没有 và dạng hỏi dùng 有.', 'h2l9-contrast-1');
+  pair('Khẳng định không bằng: dùng 这么 hoặc 那么, cấm 很', '儿子的个子没有他那么高。', 'Con trai không cao bằng cậu ấy. Tuyệt đối không nói 没有他很高.', 'h2l9-contrast-1');
+  pair('Dạng hỏi dùng 有', '妹妹有姐姐高吗？', 'Em gái có cao bằng chị gái không? Khi hỏi dùng 有, không giữ 没有.', 'h2l9-contrast-1');
+
+  add('So sánh dễ nhầm · Cặp 2', 'So sánh cặp dễ nhầm số hai: trật tự câu với động từ 离.', 'h2l9-contrast-2');
+  pair('Khoảng cách nơi chốn', '咖啡店离这儿有点儿远。这里离家很近。', 'Quán cà phê cách đây hơi xa; ở đây cách nhà rất gần. Nhớ đặt 离 B trước từ chỉ khoảng cách.', 'h2l9-contrast-2');
+  pair('Khoảng cách thời gian', '现在离我的生日还有三天。', 'Bây giờ cách sinh nhật của tôi còn ba ngày nữa. 离 dùng được cho cả thời gian.', 'h2l9-contrast-2');
+
+  add('So sánh dễ nhầm · Cặp 3', 'So sánh cặp dễ nhầm số ba: vị trí tân ngữ và động từ ly hợp với bổ ngữ thời lượng.', 'h2l9-contrast-3');
+  pair('Tân ngữ vật đặt sau, đại từ đặt trước', '我看了一个晚上电视。李文等了她一个小时。', 'Tân ngữ sự vật 电视 đứng sau thời lượng; còn đại từ 她 đứng trước thời lượng.', 'h2l9-contrast-3');
+  pair('Động từ ly hợp và hai chữ 了', '安妮游泳游了一个下午。他写了半个小时汉字了。', 'Với 游泳 phải lặp 游; còn có hai chữ 了 ở cuối câu nghĩa là hiện vẫn đang viết.', 'h2l9-contrast-3');
+
+  const qaByPassage = {
+   'h2l9-text-1': [
+    {prompt: 'Phản xạ Đoạn 1, câu một: 王一雪为什么想给儿子买裤子？ Bạn thử trả lời trước nhé.', zh: '因为儿子的裤子坏了，他们想给他买条新的。', vi: 'Vì quần của con trai hỏng rồi, họ muốn mua cho con chiếc mới.'},
+    {prompt: 'Phản xạ Đoạn 1, câu hai: 刘明觉得这条黑色的怎么样？ Thử tự đáp nhé.', zh: '他觉得没有上次买的那条好看，而且儿子的个子没有那个男孩儿那么高。', vi: 'Anh ấy thấy không đẹp bằng chiếc mua lần trước, vả lại dáng con trai không cao bằng cậu bé kia.'},
+   ],
+   'h2l9-text-2': [
+    {prompt: 'Phản xạ Đoạn 2: 刘明想去哪儿？王一雪为什么去买奶茶？ Bạn nhẩm đáp án nhé.', zh: '刘明想去咖啡店喝咖啡；王一雪喝了咖啡晚上就别想睡觉了，所以她去买杯奶茶。', vi: 'Lưu Minh muốn đi quán cà phê uống cà phê; Nhất Tuyết uống cà phê tối sẽ không ngủ được nên đi mua cốc trà sữa.'},
+   ],
+   'h2l9-text-3': [
+    {prompt: 'Phản xạ Đoạn 3: 王一雪为什么想走路回家？要走多长时间？ Tự nhẩm cả hai ý trước khi nghe đáp án nhé.', zh: '因为这里离家很近，走半个多小时就到了，刘明也想运动运动。', vi: 'Vì ở đây cách nhà rất gần, đi bộ hơn nửa tiếng là tới rồi, Lưu Minh cũng muốn vận động một chút.'},
+   ],
+   'h2l9-text-4': [
+    {prompt: 'Phản xạ Đoạn 4: 他们买到喜欢的衣服了吗？后来做了什么？ Bạn thử tự kể lại nhé.', zh: '他们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐，喝完东西就走回家了。', vi: 'Họ không mua được quần áo ưng ý, ra khỏi cửa hàng liền sang quán cà phê ngồi một lát, uống xong rồi đi bộ về nhà.'},
+   ],
+  };
+
+  for (const p of content.reader.passages) {
+   add('Hội thoại', p.title, p.id);
+   for (const id of p.sentenceIds) {
+    const s = content.reader.sentences.find(s => s.id === id);
+    pair(s.speaker ? `${p.title} · ${s.speaker}` : p.title, s.zh, s.vi, s.id, s.audio);
+   }
+   const drills = qaByPassage[p.id] || [];
+   for (const [i, d] of drills.entries()) {
+    add(`Phản xạ · ${p.title}`, d.prompt, `h2l9-qa-${p.id}-${i + 1}`);
+    pair(`Đáp án · ${p.title}`, d.zh, d.vi, `h2l9-qa-ans-${p.id}-${i + 1}`);
+   }
+  }
+  pair('Chốt câu chuyện Đoạn 4', '商店里边的衣服没有大商场里的好看。我们没有买到喜欢的衣服，从商店出来就到咖啡店坐了坐。因为想运动运动，所以喝完东西，我们就走回家了。', 'Quần áo trong cửa hàng không đẹp bằng trung tâm thương mại lớn. Không mua được đồ ưng ý, hai người sang quán cà phê ngồi một lát rồi đi bộ về nhà.', 'h2l9-story-wrap');
+  return;
+ }
+
+ // Quick mode for hsk2-l09: vocabulary by story arc + 4 backbone sentences with active-recall pacing.
+ add('Mở đầu', 'Ôn nhanh Bài 9 theo mạch chuyện đi mua sắm, uống trà sữa và đi bộ về nhà cùng bốn câu xương sống. Sau mỗi câu gợi ý, bạn tự nhẩm bằng tiếng Trung trước khi nghe đáp án nhé.', 'editorial-intro');
+
+ add('Mạch 1 · Trong cửa hàng quần áo', 'Chặng một: hai vợ chồng xem quần cho con trai. Hãy tự nhẩm các từ hỏng, bên cạnh, cậu bé, vóc dáng và cao.', 'h2l9-q-cue-1');
+ pair('Từ mới · Chặng 1', '坏。旁边。男孩儿。个子。高', '坏 là hỏng; 旁边 là bên cạnh; 男孩儿 là cậu bé; 个子 là vóc dáng; 高 là cao.', 'h2l9-q-w1');
+ add('Câu xương sống 1', 'Câu xương sống một: hãy tự nhẩm bằng tiếng Trung câu, Dáng con trai không cao bằng cậu ấy, mặc lên sẽ không đẹp lắm đâu.', 'h2l9-q-bone-cue-1');
+ pair('Câu xương sống 1', '儿子的个子没有他那么高，穿上就不会太好看。', 'Dáng con trai không cao bằng cậu ấy, mặc lên sẽ không đẹp lắm đâu. Nhớ không đặt 很 sau 没有; chỉ dùng 那么 hoặc 这么.', 'h2l9-q-bone-1');
+
+ add('Mạch 2 · Trước cửa hàng', 'Chặng hai: chọn trà sữa hay cà phê. Tự nhẩm ba từ: cửa ra vào, cà phê, và cách.', 'h2l9-q-cue-2');
+ pair('Từ mới · Chặng 2', '门口。咖啡。离', '门口 là cửa ra vào; 咖啡 là cà phê; 离 là cách, rời xa.', 'h2l9-q-w2');
+ add('Câu xương sống 2', 'Câu xương sống hai: bạn tự nhẩm hai câu, Ngay cổng có quán trà sữa, và Quán cà phê cách đây hơi xa.', 'h2l9-q-bone-cue-2');
+ pair('Câu xương sống 2', '门口有家奶茶店。咖啡店离这儿有点儿远。', 'Nhớ trật tự với 离: 咖啡店 đứng trước, đến 离这儿, cuối cùng là 有点儿远.', 'h2l9-q-bone-2');
+
+ add('Mạch 3 · Ngoài quán cà phê', 'Chặng ba: bàn cách về nhà. Hãy tự nhẩm hai từ gần và đi bộ.', 'h2l9-q-cue-3');
+ pair('Từ mới · Chặng 3', '近。走路', '近 là gần; 走路 là đi bộ.', 'h2l9-q-w3');
+ add('Câu xương sống 3', 'Câu xương sống ba: tự nhẩm câu, Ở đây cách nhà rất gần, đi bộ hơn nửa tiếng là tới rồi.', 'h2l9-q-bone-cue-3');
+ pair('Câu xương sống 3', '这里离家很近，走半个多小时就到了。', 'Ở đây cách nhà rất gần, đi bộ hơn nửa tiếng là tới rồi. Bổ ngữ thời lượng 半个多小时 đặt ngay sau động từ 走.', 'h2l9-q-bone-3');
+
+ add('Mạch 4 · Nhật ký của Nhất Tuyết', 'Chặng bốn, viết nhật ký: tự nhẩm từ tuần, và cụm không mua được.', 'h2l9-q-cue-4');
+ pair('Từ mới · Chặng 4', '周。没有买到', '周 là tuần; 没有买到 là không mua được.', 'h2l9-q-w4');
+ add('Câu xương sống 4', 'Câu xương sống bốn, chốt lại bài: tự nhẩm câu, Quần áo trong cửa hàng không đẹp bằng trong trung tâm thương mại lớn, chúng tôi không mua được quần áo ưng ý.', 'h2l9-q-bone-cue-4');
+ pair('Câu xương sống 4', '商店里边的衣服没有大商场里的好看。我们没有买到喜欢的衣服。', 'Quần áo trong cửa hàng không đẹp bằng trung tâm thương mại lớn, không mua được đồ ưng ý. Nhớ 买到 nhấn mạnh đã đạt được mục đích mua.', 'h2l9-q-bone-4');
+}
+
 export function buildReview(content, mode = 'quick') {
  if (!reviewSupported(content)) return [];
  const rows = [];
@@ -912,6 +1033,8 @@ export function buildReview(content, mode = 'quick') {
   buildHsk2L03Review(content, mode, {add, pair, pushPattern});
  } else if (content.lessonId === 'hsk2-l08') {
   buildHsk2L08Review(content, mode, {add, pair, pushPattern});
+ } else if (content.lessonId === 'hsk2-l09') {
+  buildHsk2L09Review(content, mode, {add, pair, pushPattern});
  } else if (mode === 'detail') {
   add('Từ mới', 'Ôn từ mới. Nghe tiếng Trung, rồi nghe nghĩa tiếng Việt.', 'editorial-intro');
   for (const w of content.prepWords) {

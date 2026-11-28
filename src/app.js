@@ -93,15 +93,22 @@ function restoreScrollAnchor(saved) {
   if (el) { const d = el.getBoundingClientRect().top - saved.anchor.top; if (d) window.scrollBy(0, d); }
   else if (Math.abs(window.scrollY - saved.y) > 1) window.scrollTo(0, saved.y);
 }
+function pauseSummaryAudio() {
+  document.querySelectorAll("[data-summary-audio]").forEach((el) => { try { el.pause(); } catch {} });
+}
+window.addEventListener("hsk-audio-start", pauseSummaryAudio);
 function render() {
-  if (location.hash !== lastRenderedHash) { stopReview(); stopActiveRecording(); if (recAudio) { recAudio.pause(); recAudio = null; recAudioKey = null; } }
+  if (location.hash !== lastRenderedHash) { stopReview(); pauseSummaryAudio(); stopActiveRecording(); if (recAudio) { recAudio.pause(); recAudio = null; recAudioKey = null; } }
   closeLookup(); clearPhraseSelection();
   if (!parseRoute().query.item) lastDeepLinkItem = null;
   const savedAnchor = captureScrollAnchor();
   renderInner();
   applyDisplaySettings();
   const reviewContent = contentFor(parseRoute().seg[1]);
-  if (reviewContent) mountReview(reviewContent, () => player.pause());
+  if (reviewContent) mountReview(reviewContent, () => { player.pause(); pauseSummaryAudio(); });
+  document.querySelectorAll("[data-summary-audio]").forEach((el) => {
+    el.onplay = () => { player.pause(); stopReview(); };
+  });
   restoreScrollAnchor(savedAnchor);
   lastRenderedHash = location.hash;
   syncChromeInsets();
@@ -1687,7 +1694,8 @@ function sectionSummaryHtml(lesson, content) {
   const writingGroups = writingSet ? [...new Set(writingSet.chars.map((ch) => ch.radical))].map((rad) => ({ radical: rad, chars: writingSet.chars.filter((ch) => ch.radical === rad) })) : [];
   const radicalSummary = writingGroups.map((g) => g.radical).join(" và ");
   const charListSummary = writingSet ? writingSet.chars.map((ch) => ch.char).join("、") : "";
-  return `${reviewHtml(content)}<section class="card"><h2>Tổng kết bài</h2>
+  const summaryAudioHtml = content.summaryAudio ? `<section class="summary-audio-card" aria-labelledby="summary-audio-heading"><p class="kicker">AUDIO TÓM TẮT SONG NGỮ</p><h3 id="summary-audio-heading">Nghe tổng kết Bài ${lesson.lessonNumber} (Việt – Trung)</h3><p class="muted small">Bản tóm tắt song ngữ ôn từ trọng tâm, ngữ pháp và chữ luyện viết của bài.</p><audio class="summary-audio-player" controls preload="metadata" src="${esc(content.summaryAudio)}" data-summary-audio aria-label="Audio tóm tắt song ngữ Bài ${lesson.lessonNumber}"></audio></section>` : "";
+  return `${summaryAudioHtml}${reviewHtml(content)}<section class="card"><h2>Tổng kết bài</h2>
   ${Array.isArray(content.summaryPoints) && content.summaryPoints.length ? `<h3>Những điều chính đã học</h3>${content.summaryPoints.map((pt) => isRichSummary ? `<div class="example"><strong>${esc(pt.titleVi)}</strong>${pt.bodyVi ? `<p class="ex-note">${esc(pt.bodyVi)}</p>` : ""}<div class="ex-row"><span class="zh-sentence" lang="zh-CN" data-tok-wrap>${zhTokensHtml(pt.exampleZh, content)}</span></div><div class="ex-meta">${pt.examplePinyin ? `<span class="pinyin">${esc(pt.examplePinyin)}</span>` : ""}<span class="ex-note">${esc(pt.exampleVi)}</span>${phraseBtnHtml(content)}</div></div>` : `<div class="example"><strong>${esc(pt.titleVi)}</strong><div class="ex-row"><span class="zh-sentence" lang="zh-CN" data-tok-wrap>${zhTokensHtml(pt.exampleZh, content)}</span></div><div class="ex-meta"><span class="ex-note">${esc(pt.exampleVi)}</span>${phraseBtnHtml(content)}</div></div>`).join("")}` : ""}
   ${writingGroups.length ? `<div class="example"><strong>Nhắc nhớ ${writingSet.chars.length} chữ Hán viết tay theo bộ thủ: ${esc(radicalSummary)}</strong>${writingGroups.map((g) => `<p class="ex-note"><strong>Bộ ${esc(g.radical)} (${esc(g.chars[0].radicalNameVi)}):</strong> ${g.chars.map((ch) => `<span lang="zh-CN">${esc(ch.char)}</span> (${esc(ch.pinyin)} · ${esc(ch.hanViet)} — <span lang="zh-CN">${esc(ch.word.zh)}</span>: ${esc(ch.word.vi)})`).join("; ")}.</p>`).join("")}<p class="row-actions"><a class="btn small" href="#/writing/${esc(lesson.id)}">Ôn viết ${writingSet.chars.length} chữ ${esc(charListSummary)} →</a></p></div>` : ""}
   <p>Đã hoàn thành <strong>${st.completedSections.length}/${content.intro.sections.length}</strong> mục.</p>

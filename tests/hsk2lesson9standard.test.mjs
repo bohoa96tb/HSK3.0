@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { JSDOM } from 'jsdom';
 import { buildReview, REVIEW_WORD_SEGMENTS, REVIEW_PATTERN_SPEECH, reviewQuickLabel } from '../src/audio-review.js';
 
@@ -179,6 +179,12 @@ test('hsk2 lesson 9 UI: intro, knowledge, exercises, summary with dynamic writin
   assert.ok(entry.textContent.includes('校'));
   assert.ok(entry.querySelector('a[href="#/writing/hsk2-l09"]'));
   await route('lesson/hsk2-l09/summary');
+  assert.equal(l9.summaryAudio, 'audio/summary/hsk2-l09.mp3');
+  const sumMp3Path = new URL(`../${l9.summaryAudio}`, import.meta.url);
+  assert.ok(existsSync(sumMp3Path) && statSync(sumMp3Path).size > 10000, 'generated summary mp3 exists');
+  const sumAudioEl = $('[data-summary-audio]');
+  assert.ok(sumAudioEl, 'summary audio card player rendered');
+  assert.equal(sumAudioEl.getAttribute('src'), 'audio/summary/hsk2-l09.mp3');
   assert.ok(document.body.textContent.includes('Nhắc nhớ 4 chữ Hán viết tay theo bộ thủ: 木 và 口'));
   assert.ok(document.body.textContent.includes('Ôn viết 4 chữ 校、样、吃、喝'));
   await route('writing/hsk2-l09');

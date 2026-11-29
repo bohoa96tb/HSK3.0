@@ -484,3 +484,10 @@
 - Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
 - Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
 - nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 4–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.
+
+## 2026-11-29 — Audio Summary song ngữ cho HSK 2 Bài 4 (ĐÃ DUYỆT, PHÁT HÀNH LÊN MAIN)
+- Phạm vi: `hsk2-l04` 《你穿红色的很好看》 — chỉ bổ sung Audio Summary song ngữ, không sửa nội dung bài học.
+- Audio: `audio/summary/hsk2-l04.mp3` (`gemini-3.8-flash-lite-tts`, voice Kore, MP3 mono 24kHz 64k, 193.02s, 1.544.877 byte, sha256 a5e555ad…) tạo từ kịch bản thuần văn bản 435 từ do Hoa duyệt kèm 2 điểm sửa (điểm nhân quả dùng "một trong hai từ" thay cho "hai chữ" theo quy tắc Chữ/Từ; điểm cụm chữ 的 viết lại thành "cụm chữ 的 dùng thay cho danh từ… như 红色的 là chiếc màu đỏ" và câu dịch mẫu dùng "chiếc màu xanh lá đẹp hơn" cho khớp mạch). Gắn qua `summaryAudio` trong `data/content.json` vào mục Tổng kết, đúng cấu trúc các bài trước.
+- Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
+- Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
+- nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 5–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.

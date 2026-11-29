@@ -477,3 +477,10 @@
 - Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
 - Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
 - nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 3–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.
+
+## 2026-11-29 — Audio Summary song ngữ cho HSK 2 Bài 3 (ĐÃ DUYỆT, PHÁT HÀNH LÊN MAIN)
+- Phạm vi: `hsk2-l03` 《我想去西安旅游》 — chỉ bổ sung Audio Summary song ngữ, không sửa nội dung bài học.
+- Audio: `audio/summary/hsk2-l03.mp3` (`gemini-3.8-flash-lite-tts`, voice Kore, MP3 mono 24kHz 64k, 185.42s, 1.484.013 byte, sha256 2b39253d…) tạo từ kịch bản thuần văn bản 440 từ do Hoa duyệt kèm 3 điểm sửa (đưa ví dụ "菜都做好了" lên ngay sau câu dẫn chuyện nấu cơm, câu rủ đi Tây An chuyển thành câu chuyển ý trước ví dụ 为什么； điểm trùng điệp sắp làm diễn đạt bằng lời "lặp hai lần, hoặc chèn chữ 一 vào giữa" thay cho ký hiệu "A một A"; điểm trùng điệp đã xảy ra dùng đúng dữ liệu bài "了一下"; phân biệt gọn 回来 "Trở về đây" / 回去 "Quay về, đi về đó"). Gắn qua `summaryAudio` trong `data/content.json` vào mục Tổng kết, đúng cấu trúc các bài trước.
+- Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
+- Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
+- nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 4–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.

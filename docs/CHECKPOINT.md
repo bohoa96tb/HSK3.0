@@ -469,3 +469,11 @@
 - Kiểm thử: `node scripts/validate.mjs` OK (30 bài, kiểm cả file summaryAudio tồn tại), `npm run check` 403/403 PASS. Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
 - Trạng thái: Hoa đã nghe thử và DUYỆT file audio ngày 2026-11-29; phát hành lên `main` trong lượt này, nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge (kết quả ghi ở báo cáo phát hành của lượt). Cùng lượt: bổ sung 3 quy tắc biên soạn kịch bản vào `.agents/workflows/gen-audio.md` (đa dạng câu dẫn, cấm lặp "là như sau"; mọi ví dụ tiếng Trung bắt buộc có câu dịch tiếng Việt; tên bộ thủ gọi bằng âm Hán-Việt chuẩn).
 - nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 2–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.
+
+## 2026-11-29 — Audio Summary song ngữ cho HSK 2 Bài 2 (ĐÃ DUYỆT, PHÁT HÀNH LÊN MAIN)
+- Phạm vi: `hsk2-l02` 《还是打车去北大吧》 — chỉ bổ sung Audio Summary song ngữ, không sửa nội dung bài học.
+- Audio: `audio/summary/hsk2-l02.mp3` (`gemini-3.8-flash-lite-tts`, voice Kore, MP3 mono 24kHz 64k, 174.27s, 1.394.925 byte, sha256 34b917f3…) tạo từ kịch bản thuần văn bản 412 từ do Hoa duyệt kèm 3 điểm sửa (gộp câu mở đầu tên bài; phân biệt "Chữ" 1 âm tiết / "Từ" từ 2 âm tiết trở lên và bỏ lặp "nghĩa là" bằng mẫu chấm nghỉ ở phần liệt kê từ vựng; thêm ví dụ cụm định ngữ "他们卖的电影票" ngay sau điểm ngữ pháp thứ ba). Gắn qua `summaryAudio` trong `data/content.json` vào mục Tổng kết, đúng cấu trúc của `hsk2-l01`/`hsk2-l09`.
+- Cùng lượt: bổ sung 2 quy tắc biên soạn kịch bản vào `.agents/workflows/gen-audio.md` (quy tắc 7: phân biệt Chữ/Từ theo số âm tiết; quy tắc 8: tránh lặp "nghĩa là", dùng mẫu chấm nghỉ khi liệt kê từ vựng).
+- Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
+- Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
+- nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 3–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.

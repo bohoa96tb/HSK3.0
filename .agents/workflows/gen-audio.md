@@ -24,6 +24,9 @@ Quy trình này dùng để tạo file MP3 ôn tập/tóm tắt song ngữ Việ
    - Tách câu ngắn, mạch lạc, tự nhiên như giáo viên giảng bài cho người mới học.
    - Ngắt rõ ràng **trước và sau mỗi ví dụ tiếng Trung** (dùng xuống dòng / dấu chấm câu rõ hoặc thẻ `<short pause>` hợp lệ nếu cần, đảm bảo người nghe kịp phân biệt phần giải thích tiếng Việt và câu tiếng Trung).
 3. Chỉ giữ đúng nội dung đã xác minh trong bài học.
+4. **Đa dạng cách dẫn câu ví dụ (bắt buộc, chốt 2026-11-29):** tuyệt đối không dùng cụm "là như sau" (số lần xuất hiện trong kịch bản phải bằng 0). Thay bằng các câu dẫn ngắn, tự nhiên và luôn thay đổi luân phiên, ví dụ: "Hãy nghe câu mẫu.", "Trong bài ta có câu.", "Ví dụ.", "Chẳng hạn.", "Khi thấy ngại, ta nói." — không lặp lại một mẫu dẫn quá 2 lần trong cùng một kịch bản.
+5. **Mọi câu ví dụ tiếng Trung đều phải có câu dịch tiếng Việt đi kèm (bắt buộc, chốt 2026-11-29):** ngay sau mỗi câu tiếng Trung phải có một câu tiếng Việt dịch đúng nghĩa của chính câu đó, lấy từ dữ liệu bài học (`exampleVi` / nghĩa đã kiểm chứng trong `data/content.json`), không dịch tự do thêm ý. Trước khi gửi duyệt, tự kiểm tra từng câu tiếng Trung trong kịch bản đều đã có câu dịch đi kèm, không sót câu nào (kể cả câu tên bài và câu phủ định).
+6. **Tên bộ thủ luôn gọi bằng âm Hán-Việt chuẩn (bắt buộc, chốt 2026-11-29):** gọi tên bộ thủ theo mẫu "bộ + âm Hán-Việt", ví dụ: 扌 là bộ Thủ, 木 là bộ Mộc, 口 là bộ Khẩu, 冫 là bộ Băng. Không dùng cách gọi mô tả đời thường kiểu "bộ tay", "bộ hai chấm nước", "bộ chấm nước" trong kịch bản.
 
 ## Bước 3 — Dừng lại chờ người dùng duyệt kịch bản (BẮT BUỘC)
 

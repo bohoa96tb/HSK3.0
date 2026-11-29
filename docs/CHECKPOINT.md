@@ -491,3 +491,11 @@
 - Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
 - Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
 - nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 5–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.
+
+## 2026-11-29 — Audio Summary song ngữ cho HSK 2 Bài 5 (ĐÃ DUYỆT, PHÁT HÀNH LÊN MAIN)
+- Phạm vi: `hsk2-l05` 《第一次去中国朋友家》 — chỉ bổ sung Audio Summary song ngữ, không sửa nội dung bài học.
+- Audio: `audio/summary/hsk2-l05.mp3` (`gemini-3.8-flash-lite-tts`, voice Kore, MP3 mono 24kHz 64k, 179.41s, 1.436.013 byte, sha256 f1a9b015…) tạo từ kịch bản thuần văn bản 443 từ do Hoa duyệt kèm 3 điểm sửa (viết mọi con số bằng chữ ở cả hai ngôn ngữ: "都十二点了 / Đã mười hai giờ rồi"; diễn đạt lại vị trí tân ngữ sự vật và ý của mẫu "都……了" cho dễ nghe; gloss 上去/下去 đổi thành "Đi lên/Đi xuống, ra xa người nói", "hai cô" đổi thành "hai bạn"; giữ tên "bộ Quảng" vì `content.json` ghi cứng 广字头 là bộ Quảng). Gắn qua `summaryAudio` trong `data/content.json` vào mục Tổng kết, đúng cấu trúc các bài trước.
+- Cùng lượt: bổ sung quy tắc 9 vào `.agents/workflows/gen-audio.md` (mọi con số trong kịch bản viết bằng chữ, không để chữ số Ả Rập).
+- Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
+- Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
+- nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 6–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.

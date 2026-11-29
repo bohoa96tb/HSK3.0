@@ -29,6 +29,7 @@ Quy trình này dùng để tạo file MP3 ôn tập/tóm tắt song ngữ Việ
 6. **Tên bộ thủ luôn gọi bằng âm Hán-Việt chuẩn (bắt buộc, chốt 2026-11-29):** gọi tên bộ thủ theo mẫu "bộ + âm Hán-Việt", ví dụ: 扌 là bộ Thủ, 木 là bộ Mộc, 口 là bộ Khẩu, 冫 là bộ Băng. Không dùng cách gọi mô tả đời thường kiểu "bộ tay", "bộ hai chấm nước", "bộ chấm nước" trong kịch bản.
 7. **Phân biệt "Chữ" và "Từ" theo số âm tiết (bắt buộc, chốt 2026-11-29):** từ vựng 1 âm tiết gọi là "Chữ" (ví dụ: Chữ 远, Chữ 但, Chữ 万); từ vựng từ 2 âm tiết trở lên gọi là "Từ" (ví dụ: Từ 公交车, Từ 车站, Từ 打车, Từ 网上, Từ 外国, Từ 教室, Từ 过来). Không gọi chung mọi mục từ vựng là "Chữ".
 8. **Tránh lặp cụm "nghĩa là" trong phần liệt kê từ vựng (bắt buộc, chốt 2026-11-29):** ở phần liệt kê từ vựng, dùng mẫu chấm nghỉ tự nhiên "Chữ/Từ + từ vựng. + nghĩa tiếng Việt." (ví dụ: "Từ 公交车. Xe buýt." / "Chữ 远. Xa.") thay cho mẫu "Chữ/Từ + từ vựng + nghĩa là + nghĩa" lặp lại ở mọi dòng; cụm "nghĩa là" không xuất hiện quá 2 lần trong toàn kịch bản.
+9. **Mọi con số trong kịch bản phải viết bằng chữ (bắt buộc, chốt 2026-11-29):** không để chữ số Ả Rập trong câu tiếng Trung lẫn câu tiếng Việt (ví dụ: viết "都十二点了" thay cho "都12点了", viết "Đã mười hai giờ rồi" thay cho "Đã 12 giờ rồi"), để tránh TTS đọc lệch số khi tạo audio.
 
 ## Bước 3 — Dừng lại chờ người dùng duyệt kịch bản (BẮT BUỘC)
 

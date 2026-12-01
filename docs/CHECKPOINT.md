@@ -499,3 +499,11 @@
 - Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
 - Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-11-29; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
 - nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 6–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.
+
+## 2026-12-01 — Audio Summary song ngữ cho HSK 2 Bài 6 (ĐÃ DUYỆT, PHÁT HÀNH LÊN MAIN)
+- Phạm vi: `hsk2-l06` 《小雪，生日快乐！》 — chỉ bổ sung Audio Summary song ngữ, không sửa nội dung bài học.
+- Audio: `audio/summary/hsk2-l06.mp3` (`gemini-3.8-flash-lite-tts`, voice Kore, MP3 mono 24kHz 64k, 178.42s, 1.428.141 byte, sha256 9c527443…) tạo từ kịch bản thuần văn bản 418 từ do Hoa duyệt kèm 3 điểm sửa (điểm tính từ láy diễn đạt bằng lời kèm ví dụ 高兴 → 高高兴兴 thay cho ký hiệu "A A B B"; bỏ câu chen ngang giữa phần từ vựng và lược ví dụ 什么的 thừa vì đã có ví dụ trong điểm ngữ pháp thứ hai; diễn đạt lại phần bộ Tâm đứng và câu dịch ví dụ bánh sinh nhật theo đúng vai bố). Gắn qua `summaryAudio` trong `data/content.json` vào mục Tổng kết, đúng cấu trúc các bài trước.
+- Cùng lượt: bổ sung quy tắc 10 vào `.agents/workflows/gen-audio.md` (không viết công thức bằng ký hiệu chữ cái, diễn đạt bằng lời kèm ví dụ thật).
+- Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
+- Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-12-01; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
+- nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 7–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.

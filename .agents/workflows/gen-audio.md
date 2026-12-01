@@ -30,6 +30,7 @@ Quy trình này dùng để tạo file MP3 ôn tập/tóm tắt song ngữ Việ
 7. **Phân biệt "Chữ" và "Từ" theo số âm tiết (bắt buộc, chốt 2026-11-29):** từ vựng 1 âm tiết gọi là "Chữ" (ví dụ: Chữ 远, Chữ 但, Chữ 万); từ vựng từ 2 âm tiết trở lên gọi là "Từ" (ví dụ: Từ 公交车, Từ 车站, Từ 打车, Từ 网上, Từ 外国, Từ 教室, Từ 过来). Không gọi chung mọi mục từ vựng là "Chữ".
 8. **Tránh lặp cụm "nghĩa là" trong phần liệt kê từ vựng (bắt buộc, chốt 2026-11-29):** ở phần liệt kê từ vựng, dùng mẫu chấm nghỉ tự nhiên "Chữ/Từ + từ vựng. + nghĩa tiếng Việt." (ví dụ: "Từ 公交车. Xe buýt." / "Chữ 远. Xa.") thay cho mẫu "Chữ/Từ + từ vựng + nghĩa là + nghĩa" lặp lại ở mọi dòng; cụm "nghĩa là" không xuất hiện quá 2 lần trong toàn kịch bản.
 9. **Mọi con số trong kịch bản phải viết bằng chữ (bắt buộc, chốt 2026-11-29):** không để chữ số Ả Rập trong câu tiếng Trung lẫn câu tiếng Việt (ví dụ: viết "都十二点了" thay cho "都12点了", viết "Đã mười hai giờ rồi" thay cho "Đã 12 giờ rồi"), để tránh TTS đọc lệch số khi tạo audio.
+10. **Không viết công thức bằng ký hiệu chữ cái (bắt buộc, chốt 2026-12-01):** không để các chuỗi ký hiệu kiểu "A A B B", "A一A", "ABAB" trong kịch bản, vì TTS sẽ đọc thành tiếng chuỗi chữ cái khó hiểu. Thay vào đó diễn đạt bằng lời và kèm một ví dụ thật (ví dụ: viết "Tính từ hai âm tiết thì lặp từng chữ một, như 高兴 láy thành 高高兴兴." thay cho "láy theo mẫu A A B B").
 
 ## Bước 3 — Dừng lại chờ người dùng duyệt kịch bản (BẮT BUỘC)
 

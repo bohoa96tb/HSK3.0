@@ -1,5 +1,5 @@
 {
- "contentVersion": "20261204-hsk2-l10-summary1",
+ "contentVersion": "20261204-hsk2-l78-summary1",
  "generatedNote": "Dữ liệu đã duyệt thủ công từ nguồn Baulchino ngày 2026-10-31. Không có nội dung tự sinh.",
  "sources": [
   {
@@ -79171,7 +79171,8 @@
       ]
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk2-l07.mp3"
   },
   {
    "lessonId": "hsk2-l08",
@@ -83519,7 +83520,8 @@
       ]
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk2-l08.mp3"
   },
   {
    "lessonId": "hsk2-l09",

@@ -19,8 +19,8 @@ Theo chuẩn D19 & `.agent/rules/lesson-images.md`: mọi hình trong thư mục
 | `wb-q1-catbed.webp` | Workbook Nghe Q1 · A | Mèo cam ngủ cuộn tròn trên giường chăn xanh (WB tr.091) | 880×587 | Đã sinh |
 | `wb-q1-search.webp` | Workbook Nghe Q1 · B | Cậu bé tìm kiếm quanh phòng, mở ngăn kéo bàn (WB tr.091) | 880×587 | Đã sinh |
 | `wb-q2-exam.webp` | Workbook Nghe Q2 · C (đáp án) | Học sinh trong lớp lặng lẽ làm bài thi, giáo viên quan sát (WB tr.091) | 880×587 | Đã sinh |
-| `wb-q2-dorm.webp` | Workbook Nghe Q2 · A | Hai sinh viên trò chuyện cười đùa trong phòng ký túc (WB tr.091) | 880×587 | Đã sinh |
-| `wb-q2-laptop.webp` | Workbook Nghe Q2 · B | Sinh viên ngồi bàn dùng laptop, sách bên cạnh (WB tr.091) | 880×587 | Đã sinh |
+| `wb-q2-dorm.webp` | Workbook Nghe Q2 · B | Hai sinh viên trò chuyện cười đùa trong phòng ký túc (WB tr.091) | 880×587 | Đã sinh |
+| `wb-q2-laptop.webp` | Workbook Nghe Q2 · A | Sinh viên ngồi bàn dùng laptop, sách bên cạnh (WB tr.091) | 880×587 | Đã sinh |
 | `wb-q3-celebrate.webp` | Workbook Nghe Q3 · B (đáp án) | Nam sinh giơ hai tay ăn mừng, cầm bài thi (WB tr.091) | 880×587 | Đã sinh |
 | `wb-q3-study.webp` | Workbook Nghe Q3 · A | Nữ sinh đọc sách ở bàn dưới đèn buổi tối (WB tr.091) | 880×587 | Đã sinh |
 | `wb-q3-tired.webp` | Workbook Nghe Q3 · C | Học sinh mệt, gục đầu trên bàn cạnh chồng sách (WB tr.091) | 880×587 | Đã sinh |

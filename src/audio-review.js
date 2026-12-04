@@ -2,7 +2,7 @@
 // Device TTS only; never presented as publisher recordings or verified audio.
 // A lesson is enabled only after its own content QA (user-approved sample:
 // HSK 2 Lesson 1, PR #112–#115; rollout one lesson per round, D31).
-export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09',
+export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10',
  'hsk1-l01', 'hsk1-l02', 'hsk1-l03', 'hsk1-l04', 'hsk1-l05', 'hsk1-l06', 'hsk1-l07', 'hsk1-l08',
  'hsk1-l09', 'hsk1-l10', 'hsk1-l11', 'hsk1-l12', 'hsk1-l13', 'hsk1-l14', 'hsk1-l15'];
 export const REVIEW_LESSON = REVIEW_LESSONS[0];
@@ -167,6 +167,24 @@ export const REVIEW_WORD_SEGMENTS = {
  'h2l9-w11': {start: 0.28, end: 1.95},
  'h2l9-w12': {start: 2.35, end: 4.80},
  'h2l9-w13': {start: 0.40, end: 2.50},
+ // HSK2 Lesson 10 (both readings per word; tracks 10-2 13.85s, 10-4 14.26s, 10-6 5.07s, 10-8 3.39s).
+ // Spans derived 2026-12-04 from RMS speech-region analysis of the actual
+ // tracks, cross-checked against ASR word timings (analysis in the L10
+ // working area); same D34 span rule as Lessons 1-9.
+ 'h2l10-w01': {start: 0.37, end: 3.79},
+ 'h2l10-w02': {start: 3.79, end: 6.03},
+ 'h2l10-w03': {start: 6.03, end: 8.56},
+ 'h2l10-w04': {start: 8.56, end: 11.48},
+ 'h2l10-w05': {start: 11.48, end: 13.75},
+ 'h2l10-w06': {start: 0.52, end: 3.32},
+ 'h2l10-w07': {start: 3.32, end: 5.33},
+ 'h2l10-w08': {start: 5.33, end: 7.73},
+ 'h2l10-w09': {start: 7.73, end: 9.58},
+ 'h2l10-w10': {start: 9.58, end: 11.58},
+ 'h2l10-w11': {start: 11.58, end: 14.16},
+ 'h2l10-w12': {start: 0.28, end: 2.51},
+ 'h2l10-w13': {start: 2.51, end: 5.00},
+ 'h2l10-w14': {start: 0.14, end: 2.56},
  // D35 (Hoa, 2026-11-08): HSK 1 rollout — same double-reading span
  // method as D34, derived per track from RMS speech regions plus
  // per-region crop-ASR verification; entries carry their trackId so
@@ -581,6 +599,9 @@ export const REVIEW_PATTERN_SPEECH = {
  'kp-hsk2-l09-duration': 'Bổ ngữ thời lượng phần một: đặt khoảng thời gian ngay sau động từ để nói hành động kéo dài bao lâu. Nếu có tân ngữ chỉ đồ vật thì đặt đồ vật sau thời lượng; nếu là đại từ hoặc tên người thì đặt trước thời lượng. Với động từ ly hợp cần lặp lại âm tiết đầu rồi mới thêm thời lượng; còn nếu có trợ từ hoàn thành ở cả sau động từ và cuối câu thì nghĩa là việc vẫn đang tiếp diễn.',
  'kp-hsk2-l09-tip-hui': 'Mẹo ngữ cảnh: chữ hội ở đây không mang nghĩa biết làm qua học tập, mà diễn đạt phán đoán khả năng xảy ra là sẽ hoặc có thể.',
  'kp-hsk2-l09-tip-dao': 'Mẹo ngữ cảnh: đặt chữ đáo ngay sau động từ để nhấn mạnh hành động đã đạt được mục đích, chẳng hạn mua được, tìm thấy; phủ định dùng một hữu trước động từ.',
+ 'kp-hsk2-l10-sppredicate': 'Mẫu câu: chủ ngữ đứng đầu câu, ngay sau đó là một cụm trọn vẹn gồm chủ ngữ nhỏ và vị ngữ nhỏ, cả cụm này làm vị ngữ cho chủ ngữ lớn. Dùng để nói rõ một đặc điểm gắn liền với chủ ngữ, như đồ đạc của ai đang ở đâu, một bộ phận cơ thể thế nào, hay một việc mà ai đó đã biết.',
+ 'kp-hsk2-l10-haishi': 'Mẫu câu hỏi lựa chọn: nêu phương án thứ nhất, tiếp theo là chữ có nghĩa là hay là, rồi nêu phương án thứ hai; đầu câu có thể thêm chữ có nghĩa là là. Người nghe cần chọn một trong hai phương án để trả lời, không trả lời đúng hay sai.',
+ 'kp-hsk2-l10-yao-le': 'Mẫu câu: đặt chữ có nghĩa là sắp ngay trước động từ, cuối câu thêm trợ từ chỉ sự thay đổi. Nếu trong câu có cụm chỉ thời gian cụ thể thì thêm chữ có nghĩa là liền ngay trước chữ sắp; nếu không nói rõ thời gian thì chỉ dùng chữ sắp mà thôi.',
  // D35: HSK 1 grammar points, paraphrased from each point's verified
  // pattern, position and explanation in the lesson data.
  'kp-hsk1-l01-men': 'Mẫu câu: để nói về một nhóm người, thêm trợ từ chỉ số nhiều ngay sau đại từ hoặc danh từ chỉ người; trợ từ này không đứng một mình.',

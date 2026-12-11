@@ -9,14 +9,14 @@ test('speaker coverage: every unit either has a draft segment or an explicit mis
   const count = (arr) => arr.reduce((a, x) => [a[0] + (x.audio ? 1 : 0), a[1] + 1], [0, 0]);
   const sentences = lessons.flatMap((c) => c.reader.sentences);
   const segOf = (c, sen) => c.reader.audioTracks.find((t) => t.id === c.reader.passages.find((g) => g.id === sen.passageId)?.audioTrackId)?.segments?.find((x) => x.sentenceId === sen.id);
-  assert.equal(sentences.filter((sen) => segOf(lessons.find((c) => c.reader.sentences.includes(sen)), sen)).length, 484); // all dialogue turns (460 through HSK2 Lesson 11 + 24 in HSK2 Lesson 12)
+  assert.equal(sentences.filter((sen) => segOf(lessons.find((c) => c.reader.sentences.includes(sen)), sen)).length, 508); // all dialogue turns (484 through HSK2 Lesson 12 + 24 in HSK2 Lesson 13)
   const [prepOk, prepAll] = count(lessons.flatMap((c) => c.prepWords));
-  assert.deepEqual([prepOk, prepAll], [494, 507]); // 483/496 through HSK2 Lesson 11 + 11/11 in HSK2 Lesson 12 (all 11 word rows carry draft segments in tracks 12-2/12-4/12-6/12-8)
+  assert.deepEqual([prepOk, prepAll], [507, 520]); // 494/507 through HSK2 Lesson 12 + 13/13 in HSK2 Lesson 13 (all 13 word rows carry draft segments in tracks 13-2/13-4/13-6/13-8)
   const [foundOk, foundAll] = count(lessons.flatMap((c) => c.foundationWords));
   assert.deepEqual([foundOk, foundAll], [64, 71]); // 雨/五/一/椅子 (L2), 嘴 (L3) and 盖儿/个儿 (L6) tokens not reliably identifiable
   const options = lessons.flatMap((c) => c.exerciseSet.items.flatMap((i) => i.options.filter((o) => o.zh)));
   const [optOk, optAll] = count(options);
-  assert.deepEqual([optOk, optAll], [143, 1704]); // exercise-set options only; 1654 through HSK2 Lesson 11 + 50 in HSK2 Lesson 12 (warm 4x4=16, fill 5x5=25, ext 3x3=9)
+  assert.deepEqual([optOk, optAll], [143, 1774]); // exercise-set options only; 1704 through HSK2 Lesson 12 + 70 in HSK2 Lesson 13 (warm 6x6=36, fill 5x5=25, ext 3x3=9)
   for (const c of lessons) for (const t of c.reader.audioTracks) for (const sg of t.segments || []) {
     assert.ok(sg.end > sg.start && sg.end <= t.durationSec, `${t.id} segment in range`);
     assert.equal(sg.status, 'asr-draft'); // machine alignment is never labelled human-verified

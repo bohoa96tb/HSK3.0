@@ -519,3 +519,8 @@
 - QA độc lập: ĐẠT CÓ ĐIỀU KIỆN (0 HIGH / 2 MEDIUM / 3 LOW); phán quyết giữ đáp án Đoạn 2 = B 阴， Workbook Q22 = C 能做想做的事； sửa trong nhánh (bỏ ghi chú chờ QA, vẽ lại 2 hình trời âm u), vòng 2 ĐẠT. Báo cáo: workspace hsk3-work/hsk2/QA_L12_REPORT.md.
 - Kiểm thử: validate OK; npm run check 425/425; tra từ 41/41. Mốc asr-draft, chưa nghe bằng tai/thiết bị thật.
 - nextTask: HSK 2 Bài 13 《我们爱上中文课》 trọn gói theo D44 (kiểm kê L13_AUDIT.md đã xong).
+
+## 2026-12-11 — HSK 2 Bài 13 《我们爱上中文课》 trọn gói ĐÃ PHÁT HÀNH (D50)
+
+- TB in 112–120, WB in 121–130, viết 都/那/教 (10/6/11 nét), nghe ôn nhanh 39 / chi tiết 199, 28 hình WebP, contentVersion `20261211-hsk2-l13-wb`, test 436/436, validate OK. QA độc lập vòng 1 đạt có điều kiện (2 hình vẽ lại), vòng 2 đạt. Chưa summaryAudio (chờ Hoa duyệt kịch bản); mốc asr-draft.
+- nextTask: HSK 2 Bài 14 《一个人过年多没意思啊》 trọn gói (TB in 121–129, WB in 131–140, viết 眼/睡/站） theo D44, rồi Bài 15.

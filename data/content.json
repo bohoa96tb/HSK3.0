@@ -1,5 +1,5 @@
 {
- "contentVersion": "20261211-hsk2-l12-wb",
+ "contentVersion": "20261211-hsk2-l13-wb",
  "generatedNote": "Dữ liệu đã duyệt thủ công từ nguồn Baulchino ngày 2026-10-31. Không có nội dung tự sinh.",
  "sources": [
   {
@@ -1325,11 +1325,17 @@
      "section": "Bài 13 · 我们爱上中文课"
     }
    ],
-   "textbookAudioTrackCount": null,
-   "workbookAudioTrackCount": null,
-   "publicationStatus": "catalogued",
-   "publicationNote": "Đã có trong mục lục đã đối chiếu bản in (Textbook HSK 2). Nội dung chưa biên soạn.",
-   "grammarIds": [],
+   "textbookAudioTrackCount": 8,
+   "workbookAudioTrackCount": 1,
+   "publicationStatus": "pilot-ready",
+   "publicationNote": "Bài 13 trọn gói theo chuẩn Bài 8: câu hai tân ngữ (2) với 拿/送/卖 + 给, câu so sánh “比” (7) chênh lệch cụ thể và (8) chênh lệch nhỏ, mẹo đoán nghĩa 咖啡杯； 10 câu hỏi in kèm nằm tại hội thoại theo D28; Workbook 模拟测练 đủ 30 câu (nghe 10, đọc 14, viết 6), bộ viết 都/那/教 và nghe ôn nhanh/chi tiết. Mốc audio asr-draft, chưa nghe kiểm chứng bởi người.",
+   "grammarIds": [
+    "kp-hsk2-l13-shuangbin2",
+    "kp-hsk2-l13-bi7",
+    "kp-hsk2-l13-bi8",
+    "kp-hsk2-l13-tip-kafeibei",
+    "kp-hsk2-l13-characters"
+   ],
    "sectionIds": [
     "intro",
     "prep",
@@ -103279,6 +103285,4267 @@
      }
     ]
    }
+  },
+  {
+   "lessonId": "hsk2-l13",
+   "intro": {
+    "goalVi": "Học cách dùng câu so sánh “比” nói chênh lệch cụ thể (hơn kém bao nhiêu) và chênh lệch nhỏ (hơn kém một chút); nắm vững câu hai tân ngữ để diễn đạt ý cho/tặng (mục tiêu in tại Textbook tr.112).",
+    "estimatedMinutes": 75,
+    "sections": [
+     {
+      "id": "intro",
+      "titleVi": "Bắt đầu"
+     },
+     {
+      "id": "prep",
+      "titleVi": "Từ cần biết"
+     },
+     {
+      "id": "knowledge",
+      "titleVi": "Hiểu cách dùng"
+     },
+     {
+      "id": "reader",
+      "titleVi": "Nghe & đọc"
+     },
+     {
+      "id": "exercises",
+      "titleVi": "Luyện tập"
+     },
+     {
+      "id": "apply",
+      "titleVi": "Tự nói"
+     },
+     {
+      "id": "summary",
+      "titleVi": "Tổng kết"
+     }
+    ],
+    "leadVi": "Năm mới sắp đến: Gia Nguyệt và Thiên Trung bàn tặng hoa cho cô Vương; trong giờ học, cô Nhất Phi nhắc cả lớp chữ “间” trong “洗手间” viết sai — bên trong là “日” chứ không phải “口”; An Ni tặng Gia Nguyệt cuốn vở mua trên mạng, Gia Nguyệt tặng lại cốc cà phê. Cả bài luyện tặng quà bằng câu hai tân ngữ và so sánh hơn kém cụ thể, hơn kém một chút bằng “比”.",
+    "outcomesVi": [
+     "Dùng “A比B + tính từ + cụm số lượng” nói chênh lệch cụ thể: hơn mười từ, hơn ba tuổi, nhanh hơn năm tiếng.",
+     "Dùng “A比B + tính từ + 一点儿/一些” nói chênh lệch nhỏ: đắt hơn một chút, cao hơn một chút.",
+     "Dùng câu hai tân ngữ với “拿/送/卖 + 给 + người + vật” để nói cho, tặng, bán cho ai cái gì.",
+     "Dùng 13 từ mới của bài （新年/教/花/希望/上面/洗手间/里面/笔/可能/上网/那样/告诉/班） trong chuyện tặng quà năm mới.",
+     "Nhận diện bộ Hữu nhĩ bàng 阝 (bên phải) và bộ Phản văn bàng 攵, viết được 都/那/教."
+    ],
+    "contextImage": {
+     "src": "assets/hsk2-lesson-13/context-classroom.webp",
+     "alt": "Tranh minh họa: lớp học tiếng Trung ấm áp, cô giáo đứng trước bảng, học sinh ngồi bàn học",
+     "caption": "Tranh vẽ minh họa theo bối cảnh bài học (Textbook tr.112–113): giờ học tiếng Trung mà cả lớp đều yêu thích, sắp đến năm mới.",
+     "width": 1280,
+     "height": 853
+    },
+    "studyTipVi": "Ba điểm dễ nhầm của bài: (1) chênh lệch cụ thể đặt cụm số lượng ngay sau tính từ — “比昨天多了十个”, không đặt trước tính từ; (2) chênh lệch nhỏ dùng “一点儿/一些” sau tính từ, khác hẳn “多了/得多” của Bài 12; (3) câu hai tân ngữ thứ tự là động từ + 给 + người + vật — “送给她花”, không đảo vật lên trước người.",
+    "foundationSummaryVi": "Phần Hán tự (Workbook tr.121–122 + sách viết Bài 13): hai bộ 右耳旁 阝 (bên phải) và 反文旁 攵 với ba chữ luyện viết 都/那/教； chữ 教 là chữ đa âm (jiāo dạy / jiào trong 教室）.",
+    "courseTagsVi": "HSK 2 · Bài 13 · 我们爱上中文课",
+    "priorLessonNoteVi": "Nối tiếp Bài 12 (câu so sánh “比” chênh lệch lớn với 多了/得多）: bài này học tiếp hai mẫu so sánh — chênh lệch cụ thể bằng cụm số lượng và chênh lệch nhỏ bằng 一点儿/一些 — cùng câu hai tân ngữ (2) với 拿/送/卖 + 给.",
+    "priorLessonId": "hsk2-l12"
+   },
+   "prepWords": [
+    {
+     "id": "h2l13-w01",
+     "zh": "新年",
+     "pinyin": "xīnnián",
+     "vi": "năm mới",
+     "hanViet": "TÂN NIÊN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 129,
+       "printedPage": 113,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-2",
+      "start": 0.38,
+      "end": 2.06,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l13-w02",
+     "zh": "教",
+     "pinyin": "jiāo",
+     "vi": "dạy",
+     "hanViet": "GIÁO",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 129,
+       "printedPage": 113,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-2",
+      "start": 3.32,
+      "end": 4.61,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l13-w03",
+     "zh": "花",
+     "pinyin": "huā",
+     "vi": "hoa",
+     "hanViet": "HOA",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 129,
+       "printedPage": 113,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-2",
+      "start": 5.46,
+      "end": 6.65,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l13-w04",
+     "zh": "希望",
+     "pinyin": "xīwàng",
+     "vi": "hi vọng; mong",
+     "hanViet": "HI VỌNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 129,
+       "printedPage": 113,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-2",
+      "start": 7.55,
+      "end": 8.98,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l13-w05",
+     "zh": "上面",
+     "pinyin": "shàngmiàn",
+     "vi": "bề mặt; phía trên",
+     "hanViet": "THƯỢNG DIỆN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 131,
+       "printedPage": 115,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-4",
+      "start": 0.05,
+      "end": 1.51,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l13-w06",
+     "zh": "洗手间",
+     "pinyin": "xǐshǒujiān",
+     "vi": "nhà vệ sinh",
+     "hanViet": "TẨY THỦ GIAN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 131,
+       "printedPage": 115,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-4",
+      "start": 2.74,
+      "end": 4.6,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l13-w07",
+     "zh": "里面",
+     "pinyin": "lǐmiàn",
+     "vi": "bên trong",
+     "hanViet": "LÝ DIỆN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 131,
+       "printedPage": 115,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-4",
+      "start": 6.08,
+      "end": 7.51,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l13-w08",
+     "zh": "笔",
+     "pinyin": "bǐ",
+     "vi": "nét (bút)",
+     "hanViet": "BÚT",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 131,
+       "printedPage": 115,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-4",
+      "start": 8.77,
+      "end": 10.1,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l13-w09",
+     "zh": "可能",
+     "pinyin": "kěnéng",
+     "vi": "có thể; có lẽ",
+     "hanViet": "KHẢ NĂNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 133,
+       "printedPage": 117,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-6",
+      "start": 0.05,
+      "end": 1.71,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l13-w10",
+     "zh": "上网",
+     "pinyin": "shàngwǎng",
+     "vi": "lên mạng",
+     "hanViet": "THƯỢNG VÕNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 133,
+       "printedPage": 117,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-6",
+      "start": 3.04,
+      "end": 4.76,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l13-w11",
+     "zh": "那样",
+     "pinyin": "nàyàng",
+     "vi": "như vậy; thế thì",
+     "hanViet": "NA DẠNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 133,
+       "printedPage": 117,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-6",
+      "start": 6.01,
+      "end": 7.51,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l13-w12",
+     "zh": "告诉",
+     "pinyin": "gàosu",
+     "vi": "nói cho biết; bảo",
+     "hanViet": "CÁO TỐ",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 135,
+       "printedPage": 119,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-8",
+      "start": 0.05,
+      "end": 1.24,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    },
+    {
+     "id": "h2l13-w13",
+     "zh": "班",
+     "pinyin": "bān",
+     "vi": "lớp (học)",
+     "hanViet": "BAN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 135,
+       "printedPage": 119,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l13-8",
+      "start": 2.67,
+      "end": 3.87,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    }
+   ],
+   "prepGroups": [
+    {
+     "id": "h2l13-g1",
+     "dialogueId": "h2l13-text-1",
+     "titleVi": "Từ mới Đoạn 1 · Bàn tặng quà cho cô Vương",
+     "trackId": "trk-tb2-l13-2",
+     "trackLabelVi": "Track 13-2 · Từ mới Đoạn 1"
+    },
+    {
+     "id": "h2l13-g2",
+     "dialogueId": "h2l13-text-2",
+     "titleVi": "Từ mới Đoạn 2 · Chữ “间” viết sai",
+     "trackId": "trk-tb2-l13-4",
+     "trackLabelVi": "Track 13-4 · Từ mới Đoạn 2"
+    },
+    {
+     "id": "h2l13-g3",
+     "dialogueId": "h2l13-text-3",
+     "titleVi": "Từ mới Đoạn 3 · Vở mua trên mạng và cốc cà phê",
+     "trackId": "trk-tb2-l13-6",
+     "trackLabelVi": "Track 13-6 · Từ mới Đoạn 3"
+    },
+    {
+     "id": "h2l13-g4",
+     "dialogueId": "h2l13-text-4",
+     "titleVi": "Từ mới Đoạn 4 · Nhật ký quà năm mới",
+     "trackId": "trk-tb2-l13-8",
+     "trackLabelVi": "Track 13-8 · Từ mới Đoạn 4"
+    }
+   ],
+   "knowledgePoints": [
+    {
+     "id": "kp-hsk2-l13-shuangbin2",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu hai tân ngữ (2): “拿 / 送 / 卖 + 给 + người + vật”",
+     "explanationVi": "Câu hai tân ngữ là câu một động từ mang hai tân ngữ: tân ngữ trước chỉ người, tân ngữ sau chỉ vật. Bài này học câu hai tân ngữ tạo bởi động từ “拿、送、卖” kết hợp với “给” (Textbook tr.114).",
+     "pattern": "Chủ ngữ + 拿/送/卖 + 给 + người + vật",
+     "useWhenVi": "Dùng khi nói đưa/tặng/bán cho ai cái gì: tặng cô giáo hoa, đưa tôi cốc nước, bán cho tôi cuốn sách tiếng Trung.",
+     "positionVi": "“给” đứng ngay sau động từ 拿/送/卖, rồi đến người nhận, cuối cùng là vật; không đảo vật lên trước người.",
+     "examples": [
+      {
+       "zh": "王老师喜欢花，就送给她花吧。",
+       "pinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+       "noteVi": "Cô Vương thích hoa, tặng cô ấy hoa đi. (ví dụ trong sách, tr.114 — cũng là câu Đoạn 1)"
+      },
+      {
+       "zh": "她拿给我一杯水。",
+       "pinyin": "Tā ná gěi wǒ yì bēi shuǐ.",
+       "noteVi": "Cô ấy đưa cho tôi một cốc nước. (ví dụ trong sách, tr.114)"
+      },
+      {
+       "zh": "他卖给我一本中文书。",
+       "pinyin": "Tā mài gěi wǒ yì běn Zhōngwén shū.",
+       "noteVi": "Anh ấy bán cho tôi một cuốn sách tiếng Trung. (ví dụ trong sách, tr.114)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “tặng cô ấy hoa”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "送花给她吧。",
+        "vi": "đặt vật trước người — sai thứ tự của mẫu này"
+       },
+       {
+        "zh": "送给她花吧。",
+        "vi": "送 + 给 + người + vật — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.114): mẫu là 拿/送/卖 + 给 + người + vật, như “送给她花”. "
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 130,
+       "printedPage": 114,
+       "section": "小语讲堂 · 双宾语句（2）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l13-s5"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l13-bi7",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu so sánh “比” (7): chênh lệch cụ thể bằng cụm số lượng",
+     "explanationVi": "Trong câu so sánh dùng “比”, cụm số lượng đặt sau tính từ để biểu thị chênh lệch cụ thể. Cấu trúc cơ bản: A比B + tính từ + cụm số lượng (Textbook tr.116).",
+     "pattern": "A + 比 + B + Tính từ + cụm số lượng",
+     "useWhenVi": "Dùng khi nói rõ hơn kém bao nhiêu: nhiều hơn mười từ, lớn hơn ba tuổi, nhanh hơn năm tiếng.",
+     "positionVi": "Cụm số lượng （十个/三岁/五个多小时） đứng ngay sau tính từ, cuối câu.",
+     "examples": [
+      {
+       "zh": "今天的词比昨天多了十个。",
+       "pinyin": "Jīntiān de cí bǐ zuótiān duōle shí gè.",
+       "noteVi": "Từ hôm nay nhiều hơn hôm qua mười từ. (ví dụ trong sách, tr.116 — cũng là câu Đoạn 2)"
+      },
+      {
+       "zh": "姐姐比我大三岁。",
+       "pinyin": "Jiějie bǐ wǒ dà sān suì.",
+       "noteVi": "Chị gái hơn tôi ba tuổi. (ví dụ trong sách, tr.116)"
+      },
+      {
+       "zh": "坐飞机比坐火车快五个多小时。",
+       "pinyin": "Zuò fēijī bǐ zuò huǒchē kuài wǔ gè duō xiǎoshí.",
+       "noteVi": "Đi máy bay nhanh hơn đi tàu hỏa hơn năm tiếng. (ví dụ trong sách, tr.116)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “chị hơn tôi ba tuổi”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "姐姐比我三岁大。",
+        "vi": "cụm số lượng trước tính từ — sai"
+       },
+       {
+        "zh": "姐姐比我大三岁。",
+        "vi": "tính từ + cụm số lượng — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.116): A比B + tính từ + cụm số lượng, như “大三岁”. "
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 132,
+       "printedPage": 116,
+       "section": "小语讲堂 · 比较句（7）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l13-s7"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l13-bi8",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu so sánh “比” (8): chênh lệch nhỏ với “一点儿 / 一些”",
+     "explanationVi": "Trong câu so sánh dùng “比”, “一点儿” hoặc “一些” dùng sau tính từ, biểu thị chênh lệch không lớn. Cấu trúc cơ bản: A比B + tính từ + 一点儿/一些 (Textbook tr.118).",
+     "pattern": "A + 比 + B + Tính từ + 一点儿 / 一些",
+     "useWhenVi": "Dùng khi hai sự vật chỉ hơn kém nhau một chút: đắt hơn một chút, cao hơn một chút, to hơn một chút.",
+     "positionVi": "“一点儿/一些” đứng ngay sau tính từ, cuối câu; khác với “多了/得多” (chênh lệch lớn, Bài 12).",
+     "examples": [
+      {
+       "zh": "比我们一起买的那个本子贵一点儿。",
+       "pinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+       "noteVi": "Đắt hơn cuốn vở chúng mình cùng mua một chút. (ví dụ trong sách, tr.118 — cũng là câu Đoạn 3)"
+      },
+      {
+       "zh": "姐姐比我高一点儿。",
+       "pinyin": "Jiějie bǐ wǒ gāo yìdiǎnr.",
+       "noteVi": "Chị gái cao hơn tôi một chút. (ví dụ trong sách, tr.118)"
+      },
+      {
+       "zh": "那间教室比这间大一些。",
+       "pinyin": "Nà jiān jiàoshì bǐ zhè jiān dà yìxiē.",
+       "noteVi": "Phòng học kia to hơn phòng này một chút. (ví dụ trong sách, tr.118)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “cuốn vở này đắt hơn một chút”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "这个本子比那个本子一点儿贵。",
+        "vi": "一点儿 trước tính từ — sai"
+       },
+       {
+        "zh": "这个本子比那个本子贵一点儿。",
+        "vi": "tính từ + 一点儿 — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.118): A比B + tính từ + 一点儿/一些, như “贵一点儿”. "
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 134,
+       "printedPage": 118,
+       "section": "小语讲堂 · 比较句（8）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l13-s16"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l13-tip-kafeibei",
+     "kind": "grammar",
+     "kindLabel": "Mẹo · 小语助力",
+     "title": "Mẹo đoán nghĩa: “咖啡杯” — cốc cà phê",
+     "explanationVi": "Tiểu Ngữ trợ lực của sách (tr.116) gợi ý: đã học “咖啡” (cà phê) và “杯子” (cốc), hãy đoán “咖啡杯” nghĩa là gì — đó là cốc dùng để uống cà phê. Nhiều từ ghép tiếng Trung đoán được nghĩa từ các chữ đã biết.",
+     "pattern": "咖啡 + 杯 = 咖啡杯 (cốc cà phê)",
+     "useWhenVi": "Dùng khi gặp từ ghép mới: tách các chữ đã học rồi ghép nghĩa lại, như 咖啡杯， 网名， 红花， 大楼.",
+     "positionVi": "Chữ sau thường là danh từ chính （杯 cốc), chữ trước bổ nghĩa （咖啡 cà phê).",
+     "examples": [
+      {
+       "zh": "咖啡杯吧，我最喜欢喝咖啡了。",
+       "pinyin": "Kāfēibēi ba, wǒ zuì xǐhuan hē kāfēi le.",
+       "noteVi": "Cốc cà phê đi, mình thích uống cà phê nhất. (Đoạn 3, Textbook tr.117)"
+      }
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 132,
+       "printedPage": 116,
+       "section": "小语助力 · 咖啡杯"
+      }
+     ],
+     "sentenceIds": [
+      "h2l13-s20"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l13-characters",
+     "kind": "foundation-characters",
+     "kindLabel": "Hán tự nền tảng",
+     "title": "Hán tự nền tảng: bộ Hữu nhĩ bàng 右耳旁 （阝） và bộ Phản văn bàng 反文旁 （攵）",
+     "explanationVi": "Workbook (tr.121) giới thiệu hai bộ thủ: 右耳旁 (yòu'ěrpáng — bộ Phụ bên phải) với chữ ví dụ 都、那； và 反文旁 (fǎnwénpáng) với chữ ví dụ 教. Mẹo của Workbook: “教” là chữ đa âm, cách đọc khác nhau gắn với từ loại, nghĩa và cách dùng khác nhau (jiāo = dạy; jiào trong 教室 = phòng học).",
+     "pattern": "者 + 阝 = 都 · 彐 + 阝 = 那 · 孝 + 攵 = 教",
+     "useWhenVi": "Gặp bộ 阝 bên phải trong 都 (đều; tất cả) và 那 (kia; đó); gặp bộ 攵 bên phải trong 教 (dạy). Lưu ý 阝 bên phải khác 阝 bên trái của Bài 12 （阴/院）.",
+     "positionVi": "Cả hai bộ đều nằm ở nửa bên phải của chữ: 阝 viết 2 nét, 攵 viết 4 nét.",
+     "examples": [
+      {
+       "zh": "都来了",
+       "pinyin": "dōu lái le",
+       "noteVi": "đều đến rồi — chữ mẫu 都 có bộ 阝 bên phải (Workbook tr.121)"
+      },
+      {
+       "zh": "那件",
+       "pinyin": "nà jiàn",
+       "noteVi": "chiếc kia — chữ mẫu 那 có bộ 阝 bên phải (Workbook tr.121)"
+      },
+      {
+       "zh": "教中文",
+       "pinyin": "jiāo Zhōngwén",
+       "noteVi": "dạy tiếng Trung — chữ mẫu 教 có bộ 攵, đọc jiāo (Workbook tr.122)"
+      },
+      {
+       "zh": "教室",
+       "pinyin": "jiàoshì",
+       "noteVi": "phòng học — chữ 教 đọc jiào, khác cách đọc jiāo (Workbook tr.122)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chữ nào sau đây mang bộ 反文旁 （攵）?",
+      "stemZh": "选有“反文旁”的字：",
+      "options": [
+       {
+        "zh": "那",
+        "vi": "彐 + 阝 — mang bộ 右耳旁"
+       },
+       {
+        "zh": "教",
+        "vi": "孝 + 攵 — đúng, mang bộ 反文旁"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "教 = 孝 + 攵 （反文旁）; còn 那 mang bộ 右耳旁 阝 bên phải (Workbook tr.121)."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-workbook-pdf",
+       "pdfPage": 128,
+       "printedPage": 121,
+       "section": "汉字 · 右耳旁 / 反文旁"
+      }
+     ],
+     "sentenceIds": [],
+     "exerciseIds": []
+    }
+   ],
+   "reader": {
+    "passageId": "reader-hsk2-l13",
+    "titleVi": "Nghe và đọc bốn đoạn của bài",
+    "headingVi": "Bốn đoạn: bàn tặng hoa cho cô Vương — chữ “间” viết sai trong giờ học — vở mua trên mạng và cốc cà phê — nhật ký quà năm mới.",
+    "noteVi": "Mỗi đoạn có track riêng của sách; từ mới của đoạn đọc ở track chẵn ngay sau đó. Câu hỏi in trong sách nằm ngay dưới đoạn theo chuẩn D28.",
+    "sentences": [
+     {
+      "id": "h2l13-s1",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "时间过得真快啊！新年就要到了。",
+      "pinyin": "Shíjiān guò de zhēn kuài a! Xīnnián jiù yào dào le.",
+      "vi": "Thời gian trôi nhanh thật! Năm mới sắp đến rồi.",
+      "passageId": "h2l13-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 113,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-1",
+       "start": 0.05,
+       "end": 4.67,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s2",
+      "speaker": "Trần Thiên Trung",
+      "zh": "这一年王老师教我们中文，每天工作都很累。",
+      "pinyin": "Zhè yì nián Wáng lǎoshī jiāo wǒmen Zhōngwén, měi tiān gōngzuò dōu hěn lèi.",
+      "vi": "Năm nay cô Vương dạy chúng mình tiếng Trung, mỗi ngày làm việc đều rất mệt.",
+      "passageId": "h2l13-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 113,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-1",
+       "start": 5.65,
+       "end": 11.07,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s3",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "是啊，她教得很好。因为她，我们都非常爱上中文课。",
+      "pinyin": "Shì a, tā jiāo de hěn hǎo. Yīnwèi tā, wǒmen dōu fēicháng ài shàng Zhōngwén kè.",
+      "vi": "Đúng vậy, cô dạy rất tốt. Nhờ cô, chúng mình đều rất yêu thích giờ học tiếng Trung.",
+      "passageId": "h2l13-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 113,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-1",
+       "start": 11.53,
+       "end": 18.67,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s4",
+      "speaker": "Trần Thiên Trung",
+      "zh": "我们给她准备个新年礼物吧。你觉得送给她什么好呢？",
+      "pinyin": "Wǒmen gěi tā zhǔnbèi gè xīnnián lǐwù ba. Nǐ juéde sòng gěi tā shénme hǎo ne?",
+      "vi": "Chúng mình chuẩn bị cho cô một món quà năm mới đi. Bạn thấy tặng cô cái gì thì tốt?",
+      "passageId": "h2l13-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 113,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-1",
+       "start": 20.09,
+       "end": 25.75,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s5",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "王老师喜欢花，就送给她花吧。",
+      "pinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+      "vi": "Cô Vương thích hoa, tặng cô ấy hoa đi.",
+      "passageId": "h2l13-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 113,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-1",
+       "start": 26.35,
+       "end": 30.81,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s6",
+      "speaker": "Trần Thiên Trung",
+      "zh": "那我们去花店看看，现在买花的人多，希望花店还有漂亮的花。",
+      "pinyin": "Nà wǒmen qù huādiàn kànkan, xiànzài mǎi huā de rén duō, xīwàng huādiàn hái yǒu piàoliang de huā.",
+      "vi": "Vậy chúng mình đến tiệm hoa xem thử, bây giờ người mua hoa đông, hi vọng tiệm hoa vẫn còn hoa đẹp.",
+      "passageId": "h2l13-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 113,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-1",
+       "start": 31.49,
+       "end": 38.77,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s7",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "王老师，今天的词比昨天多了十个。",
+      "pinyin": "Wáng lǎoshī, jīntiān de cí bǐ zuótiān duōle shí gè.",
+      "vi": "Cô Vương, từ hôm nay nhiều hơn hôm qua mười từ.",
+      "passageId": "h2l13-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-3",
+       "start": 0.05,
+       "end": 5.11,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s8",
+      "speaker": "Vương Nhất Phi",
+      "zh": "是啊！你们都学会了吗？",
+      "pinyin": "Shì a! Nǐmen dōu xuéhuìle ma?",
+      "vi": "Đúng vậy! Các em đều học được rồi chứ?",
+      "passageId": "h2l13-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-3",
+       "start": 5.73,
+       "end": 8.85,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s9",
+      "speaker": "An Ni",
+      "zh": "学会了，没有问题。",
+      "pinyin": "Xuéhuìle, méiyǒu wèntí.",
+      "vi": "Học được rồi ạ, không có vấn đề gì.",
+      "passageId": "h2l13-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-3",
+       "start": 9.93,
+       "end": 12.37,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s10",
+      "speaker": "Vương Nhất Phi",
+      "zh": "好。现在我来说，你们在本子上面写。",
+      "pinyin": "Hǎo. Xiànzài wǒ lái shuō, nǐmen zài běnzi shàngmiàn xiě.",
+      "vi": "Tốt. Bây giờ cô đọc, các em viết vào vở.",
+      "passageId": "h2l13-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-3",
+       "start": 13.43,
+       "end": 18.25,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s11",
+      "speaker": "Vương Nhất Phi",
+      "zh": "同学们，“洗手间”的“间”字写错了，它的里面是“日”，不是“口”。",
+      "pinyin": "Tóngxuémen, “xǐshǒujiān” de “jiān” zì xiěcuò le, tā de lǐmiàn shì “rì”, bú shì “kǒu”.",
+      "vi": "Các em, chữ “间” trong “洗手间” viết sai rồi, bên trong của nó là “日”, không phải “口”.",
+      "passageId": "h2l13-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-3",
+       "start": 19.25,
+       "end": 26.95,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s12",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "“日”比“口”多一笔，写“口”就是“问题”的“问”了。",
+      "pinyin": "“Rì” bǐ “kǒu” duō yì bǐ, xiě “kǒu” jiù shì “wèntí” de “wèn” le.",
+      "vi": "“日” nhiều hơn “口” một nét, viết “口” thì thành chữ “问” trong “问题” rồi.",
+      "passageId": "h2l13-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-3",
+       "start": 27.89,
+       "end": 34.01,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s13",
+      "speaker": "Vương Nhất Phi",
+      "zh": "没错，你说得很对。",
+      "pinyin": "Méi cuò, nǐ shuō de hěn duì.",
+      "vi": "Không sai, em nói rất đúng.",
+      "passageId": "h2l13-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-3",
+       "start": 35.03,
+       "end": 37.87,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s14",
+      "speaker": "An Ni",
+      "zh": "家月，你觉得这个本子怎么样？",
+      "pinyin": "Jiāyuè, nǐ juéde zhège běnzi zěnmeyàng?",
+      "vi": "Gia Nguyệt, bạn thấy cuốn vở này thế nào?",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 0.05,
+       "end": 3.85,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s15",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "很漂亮，多少钱一个？",
+      "pinyin": "Hěn piàoliang, duōshao qián yí gè?",
+      "vi": "Rất đẹp, bao nhiêu tiền một cuốn?",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 4.53,
+       "end": 7.85,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s16",
+      "speaker": "An Ni",
+      "zh": "比我们一起买的那个本子贵一点儿。",
+      "pinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+      "vi": "Đắt hơn cuốn vở chúng mình cùng mua một chút.",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 8.75,
+       "end": 12.21,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s17",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "这么漂亮的本子，不可能贵一点儿吧？",
+      "pinyin": "Zhème piàoliang de běnzi, bù kěnéng guì yìdiǎnr ba?",
+      "vi": "Cuốn vở đẹp thế này, không thể chỉ đắt hơn một chút chứ?",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 13.11,
+       "end": 17.27,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s18",
+      "speaker": "An Ni",
+      "zh": "我是上网买的，真没那么贵。我买了两个，送你一个。",
+      "pinyin": "Wǒ shì shàngwǎng mǎi de, zhēn méi nàme guì. Wǒ mǎile liǎng gè, sòng nǐ yí gè.",
+      "vi": "Mình mua trên mạng, thật sự không đắt như vậy. Mình mua hai cuốn, tặng bạn một cuốn.",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 18.27,
+       "end": 24.57,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s19",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "谢谢！那我送给你什么呢？",
+      "pinyin": "Xièxie! Nà wǒ sòng gěi nǐ shénme ne?",
+      "vi": "Cảm ơn! Vậy mình tặng bạn cái gì đây?",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 25.45,
+       "end": 28.93,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s20",
+      "speaker": "An Ni",
+      "zh": "咖啡杯吧，我最喜欢喝咖啡了。",
+      "pinyin": "Kāfēibēi ba, wǒ zuì xǐhuan hē kāfēi le.",
+      "vi": "Cốc cà phê đi, mình thích uống cà phê nhất.",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 29.25,
+       "end": 33.19,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s21",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "好，那样我们就都有新年礼物了！",
+      "pinyin": "Hǎo, nàyàng wǒmen jiù dōu yǒu xīnnián lǐwù le!",
+      "vi": "Được, như vậy chúng mình đều có quà năm mới rồi!",
+      "passageId": "h2l13-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-5",
+       "start": 33.69,
+       "end": 38.05,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s22",
+      "speaker": "Bạch Gia Nguyệt (nhật ký)",
+      "zh": "新年就要到了，安妮送给我一个新本子。",
+      "pinyin": "Xīnnián jiù yào dào le, Ānnī sòng gěi wǒ yí gè xīn běnzi.",
+      "vi": "Năm mới sắp đến rồi, An Ni tặng mình một cuốn vở mới.",
+      "passageId": "h2l13-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-7",
+       "start": 0.05,
+       "end": 5.17,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s23",
+      "speaker": "Bạch Gia Nguyệt (nhật ký)",
+      "zh": "她告诉我是在网上买的，比我的本子贵一点儿。",
+      "pinyin": "Tā gàosu wǒ shì zài wǎngshàng mǎi de, bǐ wǒ de běnzi guì yìdiǎnr.",
+      "vi": "Bạn ấy nói với mình là mua trên mạng, đắt hơn vở của mình một chút.",
+      "passageId": "h2l13-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-7",
+       "start": 5.33,
+       "end": 10.87,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l13-s24",
+      "speaker": "Bạch Gia Nguyệt (nhật ký)",
+      "zh": "我们班同学也送了王老师漂亮的花，希望她高高兴兴地过个新年。",
+      "pinyin": "Wǒmen bān tóngxué yě sòngle Wáng lǎoshī piàoliang de huā, xīwàng tā gāogāoxìngxìng de guò gè xīnnián.",
+      "vi": "Các bạn lớp mình cũng tặng cô Vương hoa đẹp, hi vọng cô đón năm mới thật vui vẻ.",
+      "passageId": "h2l13-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l13-7",
+       "start": 11.35,
+       "end": 19.15,
+       "status": "asr-draft"
+      }
+     }
+    ],
+    "vocab": [],
+    "audioTracks": [
+     {
+      "id": "trk-tb2-l13-1",
+      "label": "Track 13-1 · Đoạn 1 (bàn tặng quà cho cô Vương)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-1.mp3",
+      "durationSec": 39.77,
+      "bookRef": "Textbook HSK 2 track 13-1",
+      "segments": [
+       {
+        "sentenceId": "h2l13-s1",
+        "start": 0.05,
+        "end": 4.67,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s2",
+        "start": 5.65,
+        "end": 11.07,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s3",
+        "start": 11.53,
+        "end": 18.67,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s4",
+        "start": 20.09,
+        "end": 25.75,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s5",
+        "start": 26.35,
+        "end": 30.81,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s6",
+        "start": 31.49,
+        "end": 38.77,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l13-2",
+      "label": "Track 13-2 · Từ mới Đoạn 1",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-2.mp3",
+      "durationSec": 11.09,
+      "bookRef": "Textbook HSK 2 track 13-2",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l13-3",
+      "label": "Track 13-3 · Đoạn 2 (chữ “间” viết sai)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-3.mp3",
+      "durationSec": 38.86,
+      "bookRef": "Textbook HSK 2 track 13-3",
+      "segments": [
+       {
+        "sentenceId": "h2l13-s7",
+        "start": 0.05,
+        "end": 5.11,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s8",
+        "start": 5.73,
+        "end": 8.85,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s9",
+        "start": 9.93,
+        "end": 12.37,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s10",
+        "start": 13.43,
+        "end": 18.25,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s11",
+        "start": 19.25,
+        "end": 26.95,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s12",
+        "start": 27.89,
+        "end": 34.01,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s13",
+        "start": 35.03,
+        "end": 37.87,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l13-4",
+      "label": "Track 13-4 · Từ mới Đoạn 2",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-4.mp3",
+      "durationSec": 11.93,
+      "bookRef": "Textbook HSK 2 track 13-4",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l13-5",
+      "label": "Track 13-5 · Đoạn 3 (vở mua trên mạng)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-5.mp3",
+      "durationSec": 38.74,
+      "bookRef": "Textbook HSK 2 track 13-5",
+      "segments": [
+       {
+        "sentenceId": "h2l13-s14",
+        "start": 0.05,
+        "end": 3.85,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s15",
+        "start": 4.53,
+        "end": 7.85,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s16",
+        "start": 8.75,
+        "end": 12.21,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s17",
+        "start": 13.11,
+        "end": 17.27,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s18",
+        "start": 18.27,
+        "end": 24.57,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s19",
+        "start": 25.45,
+        "end": 28.93,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s20",
+        "start": 29.25,
+        "end": 33.19,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s21",
+        "start": 33.69,
+        "end": 38.05,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l13-6",
+      "label": "Track 13-6 · Từ mới Đoạn 3",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-6.mp3",
+      "durationSec": 9.34,
+      "bookRef": "Textbook HSK 2 track 13-6",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l13-7",
+      "label": "Track 13-7 · Đoạn 4 (nhật ký của Gia Nguyệt)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-7.mp3",
+      "durationSec": 22.3,
+      "bookRef": "Textbook HSK 2 track 13-7",
+      "segments": [
+       {
+        "sentenceId": "h2l13-s22",
+        "start": 0.05,
+        "end": 5.17,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s23",
+        "start": 5.33,
+        "end": 10.87,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l13-s24",
+        "start": 11.35,
+        "end": 19.15,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l13-8",
+      "label": "Track 13-8 · Từ mới Đoạn 4",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-13/13-8.mp3",
+      "durationSec": 5.31,
+      "bookRef": "Textbook HSK 2 track 13-8",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-wb2-l13-1",
+      "label": "Track Workbook 13-1 · 模拟测练 phần Nghe (câu 1–10)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-workbook/lesson-13/13-1.mp3",
+      "durationSec": 579.66,
+      "bookRef": "Workbook HSK 2 track 13-1",
+      "segmentsStatus": "unverified"
+     }
+    ],
+    "passages": [
+     {
+      "id": "h2l13-text-1",
+      "title": "课文 1 · Bàn tặng quà năm mới cho cô Vương",
+      "context": "Trong phòng học, Bạch Gia Nguyệt và Trần Thiên Trung đang trò chuyện (Textbook tr.113).",
+      "audioTrackId": "trk-tb2-l13-1",
+      "sentenceIds": [
+       "h2l13-s1",
+       "h2l13-s2",
+       "h2l13-s3",
+       "h2l13-s4",
+       "h2l13-s5",
+       "h2l13-s6"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 113,
+        "section": "课文 1"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l13-text1-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (in trong sách, Textbook tr.113, track 13-1): Các bạn học sinh muốn tặng cô Vương cái gì?",
+        "promptZh": "同学们想送给王老师什么？",
+        "promptPinyin": "Tóngxuémen xiǎng sòng gěi Wáng lǎoshī shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "花",
+          "pinyin": "huā",
+          "vi": "hoa"
+         },
+         {
+          "id": "2",
+          "zh": "衣服",
+          "pinyin": "yīfu",
+          "vi": "quần áo"
+         },
+         {
+          "id": "3",
+          "zh": "中文书",
+          "pinyin": "Zhōngwén shū",
+          "vi": "sách tiếng Trung"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.113. Đáp án A 花： Gia Nguyệt nói “王老师喜欢花，就送给她花吧” (Đoạn 1, câu 5).",
+        "grammarIds": [
+         "kp-hsk2-l13-shuangbin2"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 129,
+          "printedPage": 113,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-1",
+         "start": 26.35,
+         "end": 30.81,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l13-text1-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (Textbook tr.113): Hôm nay các bạn học sinh muốn đi đâu xem thử?",
+        "promptZh": "同学们今天要去哪儿看看？",
+        "promptPinyin": "Tóngxuémen jīntiān yào qù nǎr kànkan?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "教室",
+          "pinyin": "jiàoshì",
+          "vi": "phòng học"
+         },
+         {
+          "id": "2",
+          "zh": "花店",
+          "pinyin": "huādiàn",
+          "vi": "tiệm hoa"
+         },
+         {
+          "id": "3",
+          "zh": "商店",
+          "pinyin": "shāngdiàn",
+          "vi": "cửa hàng"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án B 花店： Thiên Trung nói “那我们去花店看看” (Đoạn 1, câu 6).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 129,
+          "printedPage": 113,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-1",
+         "start": 31.49,
+         "end": 38.77,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l13-text-2",
+      "title": "课文 2 · Chữ “间” viết sai trong giờ học",
+      "context": "Trong phòng học, Vương Nhất Phi đang dạy học (Textbook tr.114–115).",
+      "audioTrackId": "trk-tb2-l13-3",
+      "sentenceIds": [
+       "h2l13-s7",
+       "h2l13-s8",
+       "h2l13-s9",
+       "h2l13-s10",
+       "h2l13-s11",
+       "h2l13-s12",
+       "h2l13-s13"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 131,
+        "printedPage": 115,
+        "section": "课文 2"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l13-text2-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.114, track 13-3): Từ hôm nay nhiều hơn hôm qua bao nhiêu?",
+        "promptZh": "今天的词比昨天多多少？",
+        "promptPinyin": "Jīntiān de cí bǐ zuótiān duō duōshao?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "四个",
+          "pinyin": "sì gè",
+          "vi": "bốn từ"
+         },
+         {
+          "id": "2",
+          "zh": "七个",
+          "pinyin": "qī gè",
+          "vi": "bảy từ"
+         },
+         {
+          "id": "3",
+          "zh": "十个",
+          "pinyin": "shí gè",
+          "vi": "mười từ"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 十个： Gia Nguyệt nói “今天的词比昨天多了十个” (Đoạn 2, câu 7) — mẫu so sánh chênh lệch cụ thể.",
+        "grammarIds": [
+         "kp-hsk2-l13-bi7"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 130,
+          "printedPage": 114,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-3",
+         "start": 0.05,
+         "end": 5.11,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l13-text2-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.114): Các bạn học sinh viết sai chữ nào?",
+        "promptZh": "同学们写错了哪个字？",
+        "promptPinyin": "Tóngxuémen xiěcuòle nǎge zì?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "口",
+          "pinyin": "kǒu",
+          "vi": "chữ khẩu"
+         },
+         {
+          "id": "2",
+          "zh": "日",
+          "pinyin": "rì",
+          "vi": "chữ nhật"
+         },
+         {
+          "id": "3",
+          "zh": "间",
+          "pinyin": "jiān",
+          "vi": "chữ gian"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 间： cô Nhất Phi nói “‘洗手间’的‘间’字写错了，它的里面是‘日’，不是‘口’” (Đoạn 2, câu 11).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 130,
+          "printedPage": 114,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-3",
+         "start": 19.25,
+         "end": 26.95,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l13-text-3",
+      "title": "课文 3 · Vở mua trên mạng và cốc cà phê",
+      "context": "Trong phòng học, An Ni và Bạch Gia Nguyệt đang trò chuyện (Textbook tr.116–117).",
+      "audioTrackId": "trk-tb2-l13-5",
+      "sentenceIds": [
+       "h2l13-s14",
+       "h2l13-s15",
+       "h2l13-s16",
+       "h2l13-s17",
+       "h2l13-s18",
+       "h2l13-s19",
+       "h2l13-s20",
+       "h2l13-s21"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 133,
+        "printedPage": 117,
+        "section": "课文 3"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l13-text3-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.116, track 13-5): Cuốn vở này mua ở đâu?",
+        "promptZh": "这个本子是在哪儿买的？",
+        "promptPinyin": "Zhège běnzi shì zài nǎr mǎi de?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "商店",
+          "pinyin": "shāngdiàn",
+          "vi": "cửa hàng"
+         },
+         {
+          "id": "2",
+          "zh": "超市",
+          "pinyin": "chāoshì",
+          "vi": "siêu thị"
+         },
+         {
+          "id": "3",
+          "zh": "网上",
+          "pinyin": "wǎngshàng",
+          "vi": "trên mạng"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 网上： An Ni nói “我是上网买的” (Đoạn 3, câu 18).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 132,
+          "printedPage": 116,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-5",
+         "start": 18.27,
+         "end": 24.57,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l13-text3-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.116): An Ni bảo Gia Nguyệt tặng cô ấy món quà gì?",
+        "promptZh": "安妮让白家月送给她什么礼物？",
+        "promptPinyin": "Ānnī ràng Bái Jiāyuè sòng gěi tā shénme lǐwù?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "本子",
+          "pinyin": "běnzi",
+          "vi": "cuốn vở"
+         },
+         {
+          "id": "2",
+          "zh": "咖啡",
+          "pinyin": "kāfēi",
+          "vi": "cà phê"
+         },
+         {
+          "id": "3",
+          "zh": "咖啡杯",
+          "pinyin": "kāfēibēi",
+          "vi": "cốc cà phê"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 咖啡杯： An Ni nói “咖啡杯吧，我最喜欢喝咖啡了” (Đoạn 3, câu 20).",
+        "grammarIds": [
+         "kp-hsk2-l13-tip-kafeibei"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 132,
+          "printedPage": 116,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-5",
+         "start": 29.25,
+         "end": 33.19,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l13-text-4",
+      "title": "课文 4 · Nhật ký quà năm mới của Gia Nguyệt",
+      "context": "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký (Textbook tr.118–119).",
+      "audioTrackId": "trk-tb2-l13-7",
+      "sentenceIds": [
+       "h2l13-s22",
+       "h2l13-s23",
+       "h2l13-s24"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "课文 4"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l13-text4-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.118, track 13-7): An Ni tặng Gia Nguyệt một món quà năm mới.",
+        "promptZh": "安妮送了白家月一个新年礼物。",
+        "promptPinyin": "Ānnī sòngle Bái Jiāyuè yí gè xīnnián lǐwù.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "ĐÚNG: nhật ký viết “安妮送给我一个新本子” và Đoạn 3 kết “那样我们就都有新年礼物了” (Đoạn 4, câu 22).",
+        "grammarIds": [
+         "kp-hsk2-l13-shuangbin2"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 134,
+          "printedPage": 118,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-7",
+         "start": 0.05,
+         "end": 5.17,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l13-text4-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.118): Gia Nguyệt tặng cô Vương hoa đẹp.",
+        "promptZh": "白家月送了王老师漂亮的花。",
+        "promptPinyin": "Bái Jiāyuè sòngle Wáng lǎoshī piàoliang de huā.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "SAI: nhật ký viết “我们班同学也送了王老师漂亮的花” — cả lớp tặng cô Vương, không phải riêng Gia Nguyệt (Đoạn 4, câu 24).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 134,
+          "printedPage": 118,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-7",
+         "start": 11.35,
+         "end": 19.15,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l13-text4-3",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.119): Cuốn vở mới này có đắt không?",
+        "promptZh": "这个新本子贵不贵？",
+        "promptPinyin": "Zhège xīn běnzi guì bú guì?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "没有白家月的本子贵",
+          "pinyin": "méiyǒu Bái Jiāyuè de běnzi guì",
+          "vi": "không đắt bằng vở của Gia Nguyệt"
+         },
+         {
+          "id": "2",
+          "zh": "比白家月的本子贵多了",
+          "pinyin": "bǐ Bái Jiāyuè de běnzi guìduō le",
+          "vi": "đắt hơn vở của Gia Nguyệt nhiều"
+         },
+         {
+          "id": "3",
+          "zh": "比白家月的本子贵一点儿",
+          "pinyin": "bǐ Bái Jiāyuè de běnzi guì yìdiǎnr",
+          "vi": "đắt hơn vở của Gia Nguyệt một chút"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 比白家月的本子贵一点儿： nhật ký viết “比我的本子贵一点儿” (Đoạn 4, câu 23) — mẫu chênh lệch nhỏ.",
+        "grammarIds": [
+         "kp-hsk2-l13-bi8"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 135,
+          "printedPage": 119,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-7",
+         "start": 5.33,
+         "end": 10.87,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l13-text4-4",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.119): Vì sao các bạn học sinh tặng hoa cho cô Vương?",
+        "promptZh": "同学们为什么送王老师花？",
+        "promptPinyin": "Tóngxuémen wèi shénme sòng Wáng lǎoshī huā?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "她很漂亮",
+          "pinyin": "tā hěn piàoliang",
+          "vi": "cô ấy rất xinh"
+         },
+         {
+          "id": "2",
+          "zh": "她要回国了",
+          "pinyin": "tā yào huí guó le",
+          "vi": "cô ấy sắp về nước"
+         },
+         {
+          "id": "3",
+          "zh": "新年就要到了",
+          "pinyin": "xīnnián jiù yào dào le",
+          "vi": "năm mới sắp đến rồi"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 新年就要到了： quà tặng nhân dịp năm mới — “我们给她准备个新年礼物吧” (Đoạn 1) và “希望她高高兴兴地过个新年” (Đoạn 4, câu 24).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 135,
+          "printedPage": 119,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l13-7",
+         "start": 11.35,
+         "end": 19.15,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exerciseSet": {
+    "id": "exercises-hsk2-l13-main",
+    "title": "Luyện tập chính · Bài 13",
+    "items": [
+     {
+      "id": "tb2l13-warm-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.112): chọn HÌNH đúng cho từ “教” (dạy).",
+      "promptZh": "教",
+      "promptPinyin": "jiāo",
+      "options": [
+       {
+        "id": "1",
+        "zh": "教",
+        "pinyin": "jiāo",
+        "vi": "dạy",
+        "image": "assets/hsk2-lesson-13/warm-teach.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "花",
+        "pinyin": "huā",
+        "vi": "hoa",
+        "image": "assets/hsk2-lesson-13/warm-roses.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "新年",
+        "pinyin": "xīnnián",
+        "vi": "năm mới",
+        "image": "assets/hsk2-lesson-13/warm-newyear.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "希望",
+        "pinyin": "xīwàng",
+        "vi": "hi vọng",
+        "image": "assets/hsk2-lesson-13/warm-wish.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       },
+       {
+        "id": "5",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết",
+        "image": "assets/hsk2-lesson-13/warm-whisper.webp",
+        "imageAlt": "Tranh minh họa lựa chọn E"
+       },
+       {
+        "id": "6",
+        "zh": "洗手间",
+        "pinyin": "xǐshǒujiān",
+        "vi": "nhà vệ sinh",
+        "image": "assets/hsk2-lesson-13/warm-restroom.webp",
+        "imageAlt": "Tranh minh họa lựa chọn F"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.112: 6 hình lần lượt là hai bạn thì thầm / nữ chắp tay hi vọng / hoa hồng cam / cửa nhà vệ sinh / gia đình đón năm mới / mẹ dạy con học; 6 từ in dưới hình là A 教 B 花 C 新年 D 希望 E 告诉 F 洗手间. Mỗi từ khớp hình của chính nó trong bộ 6 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 128,
+        "printedPage": 112,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-warm-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.112): chọn HÌNH đúng cho từ “花” (hoa).",
+      "promptZh": "花",
+      "promptPinyin": "huā",
+      "options": [
+       {
+        "id": "1",
+        "zh": "教",
+        "pinyin": "jiāo",
+        "vi": "dạy",
+        "image": "assets/hsk2-lesson-13/warm-teach.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "花",
+        "pinyin": "huā",
+        "vi": "hoa",
+        "image": "assets/hsk2-lesson-13/warm-roses.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "新年",
+        "pinyin": "xīnnián",
+        "vi": "năm mới",
+        "image": "assets/hsk2-lesson-13/warm-newyear.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "希望",
+        "pinyin": "xīwàng",
+        "vi": "hi vọng",
+        "image": "assets/hsk2-lesson-13/warm-wish.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       },
+       {
+        "id": "5",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết",
+        "image": "assets/hsk2-lesson-13/warm-whisper.webp",
+        "imageAlt": "Tranh minh họa lựa chọn E"
+       },
+       {
+        "id": "6",
+        "zh": "洗手间",
+        "pinyin": "xǐshǒujiān",
+        "vi": "nhà vệ sinh",
+        "image": "assets/hsk2-lesson-13/warm-restroom.webp",
+        "imageAlt": "Tranh minh họa lựa chọn F"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.112: 6 hình lần lượt là hai bạn thì thầm / nữ chắp tay hi vọng / hoa hồng cam / cửa nhà vệ sinh / gia đình đón năm mới / mẹ dạy con học; 6 từ in dưới hình là A 教 B 花 C 新年 D 希望 E 告诉 F 洗手间. Mỗi từ khớp hình của chính nó trong bộ 6 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 128,
+        "printedPage": 112,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-warm-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.112): chọn HÌNH đúng cho từ “新年” (năm mới).",
+      "promptZh": "新年",
+      "promptPinyin": "xīnnián",
+      "options": [
+       {
+        "id": "1",
+        "zh": "教",
+        "pinyin": "jiāo",
+        "vi": "dạy",
+        "image": "assets/hsk2-lesson-13/warm-teach.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "花",
+        "pinyin": "huā",
+        "vi": "hoa",
+        "image": "assets/hsk2-lesson-13/warm-roses.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "新年",
+        "pinyin": "xīnnián",
+        "vi": "năm mới",
+        "image": "assets/hsk2-lesson-13/warm-newyear.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "希望",
+        "pinyin": "xīwàng",
+        "vi": "hi vọng",
+        "image": "assets/hsk2-lesson-13/warm-wish.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       },
+       {
+        "id": "5",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết",
+        "image": "assets/hsk2-lesson-13/warm-whisper.webp",
+        "imageAlt": "Tranh minh họa lựa chọn E"
+       },
+       {
+        "id": "6",
+        "zh": "洗手间",
+        "pinyin": "xǐshǒujiān",
+        "vi": "nhà vệ sinh",
+        "image": "assets/hsk2-lesson-13/warm-restroom.webp",
+        "imageAlt": "Tranh minh họa lựa chọn F"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.112: 6 hình lần lượt là hai bạn thì thầm / nữ chắp tay hi vọng / hoa hồng cam / cửa nhà vệ sinh / gia đình đón năm mới / mẹ dạy con học; 6 từ in dưới hình là A 教 B 花 C 新年 D 希望 E 告诉 F 洗手间. Mỗi từ khớp hình của chính nó trong bộ 6 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 128,
+        "printedPage": 112,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-warm-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.112): chọn HÌNH đúng cho từ “希望” (hi vọng).",
+      "promptZh": "希望",
+      "promptPinyin": "xīwàng",
+      "options": [
+       {
+        "id": "1",
+        "zh": "教",
+        "pinyin": "jiāo",
+        "vi": "dạy",
+        "image": "assets/hsk2-lesson-13/warm-teach.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "花",
+        "pinyin": "huā",
+        "vi": "hoa",
+        "image": "assets/hsk2-lesson-13/warm-roses.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "新年",
+        "pinyin": "xīnnián",
+        "vi": "năm mới",
+        "image": "assets/hsk2-lesson-13/warm-newyear.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "希望",
+        "pinyin": "xīwàng",
+        "vi": "hi vọng",
+        "image": "assets/hsk2-lesson-13/warm-wish.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       },
+       {
+        "id": "5",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết",
+        "image": "assets/hsk2-lesson-13/warm-whisper.webp",
+        "imageAlt": "Tranh minh họa lựa chọn E"
+       },
+       {
+        "id": "6",
+        "zh": "洗手间",
+        "pinyin": "xǐshǒujiān",
+        "vi": "nhà vệ sinh",
+        "image": "assets/hsk2-lesson-13/warm-restroom.webp",
+        "imageAlt": "Tranh minh họa lựa chọn F"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.112: 6 hình lần lượt là hai bạn thì thầm / nữ chắp tay hi vọng / hoa hồng cam / cửa nhà vệ sinh / gia đình đón năm mới / mẹ dạy con học; 6 từ in dưới hình là A 教 B 花 C 新年 D 希望 E 告诉 F 洗手间. Mỗi từ khớp hình của chính nó trong bộ 6 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 128,
+        "printedPage": 112,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-warm-5",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.112): chọn HÌNH đúng cho từ “告诉” (nói cho biết).",
+      "promptZh": "告诉",
+      "promptPinyin": "gàosu",
+      "options": [
+       {
+        "id": "1",
+        "zh": "教",
+        "pinyin": "jiāo",
+        "vi": "dạy",
+        "image": "assets/hsk2-lesson-13/warm-teach.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "花",
+        "pinyin": "huā",
+        "vi": "hoa",
+        "image": "assets/hsk2-lesson-13/warm-roses.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "新年",
+        "pinyin": "xīnnián",
+        "vi": "năm mới",
+        "image": "assets/hsk2-lesson-13/warm-newyear.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "希望",
+        "pinyin": "xīwàng",
+        "vi": "hi vọng",
+        "image": "assets/hsk2-lesson-13/warm-wish.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       },
+       {
+        "id": "5",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết",
+        "image": "assets/hsk2-lesson-13/warm-whisper.webp",
+        "imageAlt": "Tranh minh họa lựa chọn E"
+       },
+       {
+        "id": "6",
+        "zh": "洗手间",
+        "pinyin": "xǐshǒujiān",
+        "vi": "nhà vệ sinh",
+        "image": "assets/hsk2-lesson-13/warm-restroom.webp",
+        "imageAlt": "Tranh minh họa lựa chọn F"
+       }
+      ],
+      "answer": "5",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.112: 6 hình lần lượt là hai bạn thì thầm / nữ chắp tay hi vọng / hoa hồng cam / cửa nhà vệ sinh / gia đình đón năm mới / mẹ dạy con học; 6 từ in dưới hình là A 教 B 花 C 新年 D 希望 E 告诉 F 洗手间. Mỗi từ khớp hình của chính nó trong bộ 6 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 128,
+        "printedPage": 112,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-warm-6",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.112): chọn HÌNH đúng cho từ “洗手间” (nhà vệ sinh).",
+      "promptZh": "洗手间",
+      "promptPinyin": "xǐshǒujiān",
+      "options": [
+       {
+        "id": "1",
+        "zh": "教",
+        "pinyin": "jiāo",
+        "vi": "dạy",
+        "image": "assets/hsk2-lesson-13/warm-teach.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "花",
+        "pinyin": "huā",
+        "vi": "hoa",
+        "image": "assets/hsk2-lesson-13/warm-roses.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "新年",
+        "pinyin": "xīnnián",
+        "vi": "năm mới",
+        "image": "assets/hsk2-lesson-13/warm-newyear.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "希望",
+        "pinyin": "xīwàng",
+        "vi": "hi vọng",
+        "image": "assets/hsk2-lesson-13/warm-wish.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       },
+       {
+        "id": "5",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết",
+        "image": "assets/hsk2-lesson-13/warm-whisper.webp",
+        "imageAlt": "Tranh minh họa lựa chọn E"
+       },
+       {
+        "id": "6",
+        "zh": "洗手间",
+        "pinyin": "xǐshǒujiān",
+        "vi": "nhà vệ sinh",
+        "image": "assets/hsk2-lesson-13/warm-restroom.webp",
+        "imageAlt": "Tranh minh họa lựa chọn F"
+       }
+      ],
+      "answer": "6",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.112: 6 hình lần lượt là hai bạn thì thầm / nữ chắp tay hi vọng / hoa hồng cam / cửa nhà vệ sinh / gia đình đón năm mới / mẹ dạy con học; 6 từ in dưới hình là A 教 B 花 C 新年 D 希望 E 告诉 F 洗手间. Mỗi từ khớp hình của chính nó trong bộ 6 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 128,
+        "printedPage": 112,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-fill-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.119): chọn từ trong khung A 上网 / B 可能 / C 班 / D 告诉 / E 里面 để điền vào chỗ trống.",
+      "promptZh": "你们（）有多少学生？",
+      "promptPinyin": "Nǐmen ( ) yǒu duōshao xuéshēng?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "上网",
+        "pinyin": "shàngwǎng",
+        "vi": "lên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "可能",
+        "pinyin": "kěnéng",
+        "vi": "có thể"
+       },
+       {
+        "id": "3",
+        "zh": "班",
+        "pinyin": "bān",
+        "vi": "lớp"
+       },
+       {
+        "id": "4",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết"
+       },
+       {
+        "id": "5",
+        "zh": "里面",
+        "pinyin": "lǐmiàn",
+        "vi": "bên trong"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.119. Đáp án: “你们班有多少学生” — lớp các bạn có bao nhiêu học sinh; đáp án C 班.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-fill-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.119): chọn từ trong khung A 上网 / B 可能 / C 班 / D 告诉 / E 里面 để điền vào chỗ trống.",
+      "promptZh": "我经常（）听歌、看电影。",
+      "promptPinyin": "Wǒ jīngcháng ( ) tīng gē, kàn diànyǐng.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "上网",
+        "pinyin": "shàngwǎng",
+        "vi": "lên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "可能",
+        "pinyin": "kěnéng",
+        "vi": "có thể"
+       },
+       {
+        "id": "3",
+        "zh": "班",
+        "pinyin": "bān",
+        "vi": "lớp"
+       },
+       {
+        "id": "4",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết"
+       },
+       {
+        "id": "5",
+        "zh": "里面",
+        "pinyin": "lǐmiàn",
+        "vi": "bên trong"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.119. Đáp án: “上网听歌、看电影” — lên mạng nghe nhạc, xem phim; đáp án A 上网.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-fill-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.119): chọn từ trong khung A 上网 / B 可能 / C 班 / D 告诉 / E 里面 để điền vào chỗ trống.",
+      "promptZh": "教室的门开着，但是（）没有人。",
+      "promptPinyin": "Jiàoshì de mén kāizhe, dànshì ( ) méiyǒu rén.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "上网",
+        "pinyin": "shàngwǎng",
+        "vi": "lên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "可能",
+        "pinyin": "kěnéng",
+        "vi": "có thể"
+       },
+       {
+        "id": "3",
+        "zh": "班",
+        "pinyin": "bān",
+        "vi": "lớp"
+       },
+       {
+        "id": "4",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết"
+       },
+       {
+        "id": "5",
+        "zh": "里面",
+        "pinyin": "lǐmiàn",
+        "vi": "bên trong"
+       }
+      ],
+      "answer": "5",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.119. Đáp án: “教室里面没有人” — bên trong phòng học không có người; đáp án E 里面.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-fill-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.119): chọn từ trong khung A 上网 / B 可能 / C 班 / D 告诉 / E 里面 để điền vào chỗ trống.",
+      "promptZh": "小李呢？我找她有点儿事。——（）去洗手间了。她回来后，我让她去找你。",
+      "promptPinyin": "Xiǎo Lǐ ne? Wǒ zhǎo tā yǒu diǎnr shì. —— ( ) qù xǐshǒujiān le. Tā huílái hòu, wǒ ràng tā qù zhǎo nǐ.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "上网",
+        "pinyin": "shàngwǎng",
+        "vi": "lên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "可能",
+        "pinyin": "kěnéng",
+        "vi": "có thể"
+       },
+       {
+        "id": "3",
+        "zh": "班",
+        "pinyin": "bān",
+        "vi": "lớp"
+       },
+       {
+        "id": "4",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết"
+       },
+       {
+        "id": "5",
+        "zh": "里面",
+        "pinyin": "lǐmiàn",
+        "vi": "bên trong"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.119. Đáp án: “可能去洗手间了” — có lẽ đã đi nhà vệ sinh; đáp án B 可能.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l13-fill-5",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.119): chọn từ trong khung A 上网 / B 可能 / C 班 / D 告诉 / E 里面 để điền vào chỗ trống.",
+      "promptZh": "姐姐，家月（）我你已经接到她们了。谢谢你！",
+      "promptPinyin": "Jiějie, Jiāyuè ( ) wǒ nǐ yǐjīng jiēdào tāmen le. Xièxie nǐ!",
+      "options": [
+       {
+        "id": "1",
+        "zh": "上网",
+        "pinyin": "shàngwǎng",
+        "vi": "lên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "可能",
+        "pinyin": "kěnéng",
+        "vi": "có thể"
+       },
+       {
+        "id": "3",
+        "zh": "班",
+        "pinyin": "bān",
+        "vi": "lớp"
+       },
+       {
+        "id": "4",
+        "zh": "告诉",
+        "pinyin": "gàosu",
+        "vi": "nói cho biết"
+       },
+       {
+        "id": "5",
+        "zh": "里面",
+        "pinyin": "lǐmiàn",
+        "vi": "bên trong"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.119. Đáp án: “家月告诉我…” — Gia Nguyệt nói cho tôi biết; đáp án D 告诉.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 135,
+        "printedPage": 119,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "wb2l13-ext-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.122, 字词拓展 · 做一做）: chọn từ ghép 网名 / 红花 / 大楼 để hoàn thành câu.",
+      "promptZh": "这些（）真漂亮，你想不想买一些？",
+      "promptPinyin": "Zhèxiē ( ) zhēn piàoliang, nǐ xiǎng bu xiǎng mǎi yìxiē?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "网名",
+        "pinyin": "wǎngmíng",
+        "vi": "tên trên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "红花",
+        "pinyin": "hóng huā",
+        "vi": "hoa đỏ"
+       },
+       {
+        "id": "3",
+        "zh": "大楼",
+        "pinyin": "dàlóu",
+        "vi": "tòa nhà lớn"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“这些红花真漂亮” — những bông hoa đỏ này đẹp thật; đáp án 红花 (Workbook tr.122, 做一做 1).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 122,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l13-ext-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.122, 字词拓展 · 做一做）: chọn từ ghép 网名 / 红花 / 大楼 để hoàn thành câu.",
+      "promptZh": "你的（）叫什么？是“小月”吗？",
+      "promptPinyin": "Nǐ de ( ) jiào shénme? Shì “Xiǎoyuè” ma?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "网名",
+        "pinyin": "wǎngmíng",
+        "vi": "tên trên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "红花",
+        "pinyin": "hóng huā",
+        "vi": "hoa đỏ"
+       },
+       {
+        "id": "3",
+        "zh": "大楼",
+        "pinyin": "dàlóu",
+        "vi": "tòa nhà lớn"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“你的网名叫什么” — tên trên mạng của bạn là gì; đáp án 网名 (Workbook tr.122, 做一做 2).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 122,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l13-ext-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.122, 字词拓展 · 做一做）: chọn từ ghép 网名 / 红花 / 大楼 để hoàn thành câu.",
+      "promptZh": "旁边那个（）里可能有洗手间，你去那里找找吧。",
+      "promptPinyin": "Pángbiān nàge ( ) li kěnéng yǒu xǐshǒujiān, nǐ qù nàli zhǎozhao ba.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "网名",
+        "pinyin": "wǎngmíng",
+        "vi": "tên trên mạng"
+       },
+       {
+        "id": "2",
+        "zh": "红花",
+        "pinyin": "hóng huā",
+        "vi": "hoa đỏ"
+       },
+       {
+        "id": "3",
+        "zh": "大楼",
+        "pinyin": "dàlóu",
+        "vi": "tòa nhà lớn"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“旁边那个大楼里…” — trong tòa nhà lớn bên cạnh; đáp án 大楼 (Workbook tr.122, 做一做 3).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 129,
+        "printedPage": 122,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     }
+    ]
+   },
+   "selfCheckTasks": [
+    {
+     "id": "st-h2l13-01",
+     "kind": "speaking",
+     "titleVi": "Hoạt động lớp: tặng quà năm mới theo cặp (Textbook tr.120)",
+     "instructionVi": "Làm việc theo cặp như hoạt động lớp ở Textbook tr.120: năm mới sắp đến, hai người tặng quà cho nhau và mời bạn đến nhà dự tiệc, cố gắng dùng từ mới và ngữ pháp của bài (mẫu của Tiểu Ngữ: “A：就要过新年了，我送你一个小礼物。 B：这么好啊，你还给我准备了礼物。……”）. Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "A：就要过新年了，我送你一个小礼物。",
+      "B：这么好啊，你还给我准备了礼物。",
+      "A：希望你喜欢。明天来我家玩儿吧！"
+     ],
+     "draftPromptVi": "Gợi ý: viết nháp 5–6 lượt thoại (tặng quà bằng “送给你…”, cảm ơn, mời đến nhà, chúc năm mới).",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 136,
+       "printedPage": 120,
+       "section": "课堂活动 · 双人活动"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l13-02",
+     "kind": "speaking",
+     "titleVi": "Nhìn hình, hoàn thành câu (Textbook tr.120)",
+     "instructionVi": "Dùng từ mới và điểm ngôn ngữ của bài để hoàn thành 4 câu dưới mỗi hình như bài tập mô tả hình ở Textbook tr.120. Nói to câu hoàn chỉnh rồi tự đối chiếu gợi ý trong caption từng hình. Đây là bài tự luyện, app không chấm tự động.",
+     "prompts": [
+      "老师______我们新的汉字。",
+      "哥哥比我大______，我喜欢跟他玩。",
+      "妻子游得______丈夫快______。",
+      "我们一起高高兴兴地过______。"
+     ],
+     "promptImages": [
+      {
+       "src": "assets/hsk2-lesson-13/desc-teacher-board.webp",
+       "alt": "Tranh vẽ minh họa: thầy giáo viết nét phấn lớn trên bảng đen trong lớp học",
+       "captionVi": "Tranh vẽ lại (Textbook tr.120, hình 1): thầy viết chữ trên bảng — gợi ý đáp án: 教 （老师教我们新的汉字).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 136,
+         "printedPage": 120,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-13/desc-brothers-plane.webp",
+       "alt": "Tranh vẽ minh họa: hai anh em cầm máy bay mô hình đứng trên bãi cỏ",
+       "captionVi": "Tranh vẽ lại (Textbook tr.120, hình 2): hai anh em cầm máy bay mô hình — gợi ý đáp án: 一岁/两岁 （哥哥比我大一岁，我喜欢跟他玩).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 136,
+         "printedPage": 120,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-13/desc-swimming-couple.webp",
+       "alt": "Tranh vẽ minh họa: vợ chồng bơi trong bể bơi, người vợ bơi phía trước",
+       "captionVi": "Tranh vẽ lại (Textbook tr.120, hình 3): vợ chồng bơi — gợi ý đáp án: 比 / 一点儿 （妻子游得比丈夫快一点儿).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 136,
+         "printedPage": 120,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-13/desc-newyear-family.webp",
+       "alt": "Tranh vẽ minh họa: gia đình nhiều thế hệ treo đồ trang trí đỏ đón năm mới trong phòng khách",
+       "captionVi": "Tranh vẽ lại (Textbook tr.120, hình 4): gia đình đón năm mới — gợi ý đáp án: 新年 （我们一起高高兴兴地过新年).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 136,
+         "printedPage": 120,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      }
+     ],
+     "draftPromptVi": "Gợi ý đáp án tự đối chiếu: ①教 ②一岁/两岁 (tự luyện, tùy hình) ③比 / 一点儿 ④新年. Đọc lại câu hoàn chỉnh và tự ghi âm nếu muốn.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 136,
+       "printedPage": 120,
+       "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l13-03",
+     "kind": "speaking",
+     "titleVi": "Khởi động 2: nói khác biệt giữa các cặp từ (Textbook tr.112)",
+     "instructionVi": "Bài khởi động 2 ở Textbook tr.112: nói sự khác biệt giữa mỗi cặp từ dưới đây — chú ý vị trí của “上/下” và “里面/上面” đổi nghĩa thế nào. Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "① 上楼 / 楼上",
+      "② 下楼 / 楼下",
+      "③ 上网 / 网上"
+     ],
+     "draftPromptVi": "Gợi ý: 上楼 = đi lên lầu (động từ), 楼上 = trên lầu (nơi chốn); 下楼 = đi xuống lầu, 楼下 = dưới lầu; 上网 = lên mạng (động từ), 网上 = trên mạng (nơi chốn, như 在网上买的).",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 128,
+       "printedPage": 112,
+       "section": "热身 2 · 说一说下面每组词语的差别"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l13-04",
+     "kind": "speaking",
+     "titleVi": "Tiểu Ngữ giảng đường: hoàn thành đối thoại (Textbook tr.114, 116, 118)",
+     "instructionVi": "Hoàn thành 9 đối thoại của ba điểm ngữ pháp: câu hai tân ngữ (tr.114), so sánh chênh lệch cụ thể (tr.116), so sánh chênh lệch nhỏ (tr.118). Nói/viết câu hoàn chỉnh rồi tự đối chiếu gợi ý. Không chấm tự động.",
+     "prompts": [
+      "（1）A：我想送给______，她会喜欢吗？ B：没问题，她的爱好就是读书。",
+      "（2）A：昨天过生日，爸爸送______。 B：我看看。这个手机很好啊！",
+      "（3）A：小雪，你爸爸回来了吗？ B：回来了，他还拿______。",
+      "（4）A：今天你是几点起床的？ B：七点半，比昨天早______。",
+      "（5）A：这一课的汉字真多啊！ B：是啊，比第十课多______。",
+      "（6）A：你比弟弟大几岁？ B：______。",
+      "（7）A：你觉得这条白色的裤子长不长？ B：______那条黑色的______，还是买那条吧。",
+      "（8）A：今天的苹果______昨天的______。 B：便宜的也很好吃。",
+      "（9）A：姐姐的书和本子比我多，所以她的书包______。 B：也比你的书包贵一点儿。"
+     ],
+     "draftPromptVi": "Gợi ý tự đối chiếu: (1) 她一本书 (2) 给我一个手机 (3) 给我一个礼物 (4) 半个小时 (5) 十个 (6) 我比弟弟大两岁 (7) 比 / 长一点儿 (8) 比 / 便宜一些 (9) 比我的大一点儿. Đáp án mở, miễn đúng mẫu câu của bài.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 130,
+       "printedPage": 114,
+       "section": "小语讲堂 · 双宾语句（2）· 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 132,
+       "printedPage": 116,
+       "section": "小语讲堂 · 比较句（7）· 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 134,
+       "printedPage": 118,
+       "section": "小语讲堂 · 比较句（8）· 完成对话"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l13-05",
+     "kind": "speaking",
+     "titleVi": "Đọc hội thoại và trả lời câu hỏi mở (Textbook tr.114, 115, 117)",
+     "instructionVi": "Đọc phân vai ba đoạn hội thoại rồi trả lời 6 câu hỏi mở in sau mỗi đoạn. Tự đối chiếu với nội dung đoạn, không chấm tự động.",
+     "prompts": [
+      "（1）同学们为什么爱上中文课？",
+      "（2）陈天中希望花店现在还有什么？",
+      "（3）王老师让同学们在哪儿写字？",
+      "（4）“间”比“问”多几笔？",
+      "（5）白家月觉得这个本子怎么样？",
+      "（6）白家月和安妮都有新年礼物了吗？"
+     ],
+     "draftPromptVi": "Gợi ý tự đối chiếu: (1) 因为王老师教得很好 (2) 漂亮的花 (3) 在本子上面写 (4) 多一笔 (5) 很漂亮 (6) 都有了.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 130,
+       "printedPage": 114,
+       "section": "课文 1 · 分角色朗读对话，读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 131,
+       "printedPage": 115,
+       "section": "课文 2 · 分角色朗读对话，读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 133,
+       "printedPage": 117,
+       "section": "课文 3 · 分角色朗读对话，读后回答问题"
+      }
+     ]
+    }
+   ],
+   "selfCheckIntroVi": "Năm bài tự luyện dưới đây bám đúng các hoạt động của sách (hoạt động lớp tặng quà năm mới, nhìn hình hoàn thành câu, khởi động nói khác biệt cặp từ, hoàn thành đối thoại và trả lời câu hỏi sau đoạn). Chúng không được chấm tự động — hãy nói/viết ra rồi tự đối chiếu với gợi ý.",
+   "selfCheckListenVi": null,
+   "apply": {
+    "titleVi": "Dùng ngay: tặng quà năm mới và so sánh hơn kém",
+    "instructionVi": "Hai nhiệm vụ nói dùng đúng tình huống trọng tâm của bài: tặng quà bằng câu hai tân ngữ và so sánh chênh lệch cụ thể/nhỏ bằng “比”.",
+    "audioTrackId": "trk-tb2-l13-1",
+    "noteVi": "Câu mẫu lấy từ chính Đoạn 1 và Đoạn 3 của sách (tr.113, 117).",
+    "sourceRefs": [
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 129,
+      "printedPage": 113,
+      "section": "课文 1"
+     },
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 133,
+      "printedPage": 117,
+      "section": "课文 3"
+     }
+    ],
+    "samplePassageIds": [
+     "h2l13-text-1",
+     "h2l13-text-3"
+    ],
+    "tasks": [
+     {
+      "id": "speak-h2l13-gift",
+      "kind": "speaking",
+      "titleVi": "Tặng quà cho thầy cô, bạn bè",
+      "promptVi": "Đọc to câu mẫu (Đoạn 1), rồi tự nói 2–3 câu tặng quà cho một người bằng mẫu “送给 + người + vật”.",
+      "sampleZh": "王老师喜欢花，就送给她花吧。",
+      "samplePinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+      "sampleVi": "Cô Vương thích hoa, tặng cô ấy hoa đi. (Đoạn 1, tr.113)"
+     },
+     {
+      "id": "speak-h2l13-compare",
+      "kind": "speaking",
+      "titleVi": "So sánh hơn kém một chút, hơn kém bao nhiêu",
+      "promptVi": "Dựa vào Đoạn 2–3 (tr.115, 117), nói hai câu so sánh: một câu chênh lệch cụ thể (hơn kém bao nhiêu), một câu chênh lệch nhỏ với 一点儿/一些.",
+      "sampleZh": "比我们一起买的那个本子贵一点儿。",
+      "samplePinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+      "sampleVi": "Đắt hơn cuốn vở chúng mình cùng mua một chút. (Đoạn 3, tr.117)"
+     }
+    ]
+   },
+   "foundationWords": [],
+   "prepSummaryVi": "13 từ mới xếp theo 4 đoạn: bàn tặng quà cho cô Vương （新年/教/花/希望）, chữ “间” viết sai （上面/洗手间/里面/笔）, vở mua trên mạng （可能/上网/那样）, nhật ký quà năm mới （告诉/班）.",
+   "learningPath": [
+    {
+     "step": 1,
+     "titleVi": "Xem bối cảnh lớp học tiếng Trung và mục tiêu bài",
+     "descVi": "Bắt đầu: 3 mục tiêu của sách — so sánh chênh lệch cụ thể, chênh lệch nhỏ, câu hai tân ngữ cho/tặng.",
+     "sectionId": "intro"
+    },
+    {
+     "step": 2,
+     "titleVi": "Học 13 từ mới theo 4 đoạn",
+     "descVi": "新年/教/花/希望， 上面/洗手间/里面/笔， 可能/上网/那样， 告诉/班 — nghe track từ mới của từng đoạn.",
+     "sectionId": "prep"
+    },
+    {
+     "step": 3,
+     "titleVi": "Hiểu câu hai tân ngữ và hai mẫu so sánh “比” (7)(8)",
+     "descVi": "拿/送/卖 + 给 + người + vật; chênh lệch cụ thể bằng cụm số lượng; chênh lệch nhỏ với 一点儿/一些 — kèm mẹo 咖啡杯 và hai bộ chữ 阝/攵.",
+     "sectionId": "knowledge"
+    },
+    {
+     "step": 4,
+     "titleVi": "Nghe & đọc 4 đoạn, làm câu hỏi tại đoạn",
+     "descVi": "Bàn tặng quà, giờ học chữ “间”, vở mua trên mạng và nhật ký; 10 câu hỏi in trong sách đặt ngay dưới đoạn.",
+     "sectionId": "reader"
+    },
+    {
+     "step": 5,
+     "titleVi": "Luyện tập chính và Workbook 模拟测练 30 câu",
+     "descVi": "Nối hình khởi động 6 từ, điền từ tổng hợp, từ ghép mở rộng; rồi nghe 10 — đọc 14 — viết 6 theo Workbook.",
+     "sectionId": "exercises"
+    },
+    {
+     "step": 6,
+     "titleVi": "Tự nói: tặng quà năm mới, so sánh hơn kém",
+     "descVi": "Dùng ngay mẫu câu của bài trong hai tình huống nói; nghe ôn nhanh/chi tiết ở Tổng kết.",
+     "sectionId": "apply"
+    }
+   ],
+   "summaryPoints": [
+    {
+     "titleVi": "1. Câu hai tân ngữ (2): 拿/送/卖 + 给",
+     "bodyVi": "Công thức: động từ + 给 + người + vật. ⚠ Người đứng trước vật.",
+     "exampleZh": "王老师喜欢花，就送给她花吧。",
+     "examplePinyin": "Wáng lǎoshī xǐhuan huā, jiù sòng gěi tā huā ba.",
+     "exampleVi": "Cô Vương thích hoa, tặng cô ấy hoa đi. (sách tr.114 — Đoạn 1)"
+    },
+    {
+     "titleVi": "2. Câu so sánh “比” (7): chênh lệch cụ thể",
+     "bodyVi": "Công thức: A比B + tính từ + cụm số lượng （十个/三岁/五个多小时）.",
+     "exampleZh": "今天的词比昨天多了十个。",
+     "examplePinyin": "Jīntiān de cí bǐ zuótiān duōle shí gè.",
+     "exampleVi": "Từ hôm nay nhiều hơn hôm qua mười từ. (sách tr.116 — Đoạn 2)"
+    },
+    {
+     "titleVi": "3. Câu so sánh “比” (8): chênh lệch nhỏ",
+     "bodyVi": "Công thức: A比B + tính từ + 一点儿/一些 — chỉ hơn kém một chút.",
+     "exampleZh": "比我们一起买的那个本子贵一点儿。",
+     "examplePinyin": "Bǐ wǒmen yìqǐ mǎi de nàge běnzi guì yìdiǎnr.",
+     "exampleVi": "Đắt hơn cuốn vở chúng mình cùng mua một chút. (sách tr.118 — Đoạn 3)"
+    },
+    {
+     "titleVi": "4. Mẹo đoán nghĩa từ ghép: 咖啡杯",
+     "bodyVi": "咖啡 + 杯 = 咖啡杯 (cốc cà phê); tách chữ đã học để đoán nghĩa từ ghép mới.",
+     "exampleZh": "咖啡杯吧，我最喜欢喝咖啡了。",
+     "examplePinyin": "Kāfēibēi ba, wǒ zuì xǐhuan hē kāfēi le.",
+     "exampleVi": "Cốc cà phê đi, mình thích uống cà phê nhất. (sách tr.116–117 — Đoạn 3)"
+    },
+    {
+     "titleVi": "5. Mở rộng từ ghép và hai bộ chữ 阝 / 攵",
+     "bodyVi": "上网+名字→网名， 红色+花→红花， 大+楼→大楼； bộ 阝 bên phải trong 都/那， bộ 攵 trong 教 (đa âm jiāo/jiào).",
+     "exampleZh": "你的网名叫什么？",
+     "examplePinyin": "Nǐ de wǎngmíng jiào shénme?",
+     "exampleVi": "Tên trên mạng của bạn là gì? (Workbook tr.122)"
+    }
+   ],
+   "lookup": {
+    "introVi": "Chạm vào một từ trong câu (ở Nghe & đọc và các ví dụ) để xem pinyin, âm Hán–Việt và nghĩa tiếng Việt. Từ mới của bài nằm ở mục Từ cần biết; dưới đây là từ bổ trợ xuất hiện trong bài.",
+    "extras": [
+     {
+      "zh": "一",
+      "pinyin": "yī",
+      "hanViet": "NHẤT",
+      "vi": "số 1"
+     },
+     {
+      "zh": "花店",
+      "pinyin": "huādiàn",
+      "hanViet": "HOA ĐIẾM",
+      "vi": "tiệm hoa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "看看",
+      "pinyin": "kànkan",
+      "hanViet": "KHÁN KHÁN",
+      "vi": "xem qua một chút (dạng lặp lại của 看， chỉ hành động ngắn, nhẹ)"
+     },
+     {
+      "zh": "十",
+      "pinyin": "shí",
+      "hanViet": "THẬP",
+      "vi": "số 10"
+     },
+     {
+      "zh": "家月",
+      "pinyin": "Jiāyuè",
+      "hanViet": "GIA NGUYỆT",
+      "vi": "Gia Nguyệt — cách gọi ngắn tên Bạch Gia Nguyệt trong hội thoại"
+     },
+     {
+      "zh": "一个",
+      "pinyin": "yí gè",
+      "hanViet": "NHẤT CÁ",
+      "vi": "một (cái, chiếc)"
+     },
+     {
+      "zh": "两",
+      "pinyin": "liǎng",
+      "hanViet": "LƯỠNG",
+      "vi": "hai — dùng trước lượng từ, thay cho 二"
+     },
+     {
+      "zh": "咖啡杯",
+      "pinyin": "kāfēibēi",
+      "hanViet": "CÀ PHÊ BÔI",
+      "vi": "cốc cà phê",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "安妮",
+      "pinyin": "Ānnī",
+      "hanViet": "AN NI",
+      "vi": "An Ni — học sinh (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "高高兴兴",
+      "pinyin": "gāogāoxìngxìng",
+      "hanViet": "CAO CAO HƯNG HƯNG",
+      "vi": "vui vẻ; hớn hở",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "中文书",
+      "pinyin": "Zhōngwén shū",
+      "hanViet": "TRUNG VĂN THƯ",
+      "vi": "sách tiếng Trung"
+     },
+     {
+      "zh": "三",
+      "pinyin": "sān",
+      "hanViet": "TAM",
+      "vi": "số 3"
+     },
+     {
+      "zh": "五",
+      "pinyin": "wǔ",
+      "hanViet": "NGŨ",
+      "vi": "số 5"
+     },
+     {
+      "zh": "网名",
+      "pinyin": "wǎngmíng",
+      "hanViet": "VÕNG DANH",
+      "vi": "tên trên mạng",
+      "status": "verified-editorial"
+     }
+    ],
+    "phrases": []
+   },
+   "wbListening": {
+    "titleZh": "一、听力",
+    "titleEn": "Listening",
+    "titleVi": "Nghe theo Workbook",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 13 — 模拟测练 · 一、听力， trang in 123–125.",
+    "trackId": "trk-wb2-l13-1",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án được đối chiếu từ audio của sách: ghi lại lời đọc, rà soát với hình và lựa chọn in trong Workbook. Đây không phải đáp án chính thức của nhà xuất bản.",
+    "segmentNoteVi": "Mốc đoạn theo nhận dạng giọng nói máy (ASR), chưa nghe kiểm chứng bởi người; mỗi câu phát lượt đọc đầu tiên.",
+    "introVi": "Toàn bộ phần nghe của Bài 13 trong sách bài tập, tái dựng đúng bố cục in: Phần I chọn hình, Phần II nối hình chung, Phần III chọn đáp án.",
+    "parts": [
+     {
+      "id": "wb2-l13-p1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第1—3题：听一句话，选择正确图片。每题听两次。",
+      "instructionVi": "Câu 1–3: nghe một câu, chọn hình đúng. Mỗi câu nghe hai lần.",
+      "kind": "picture",
+      "example": {
+       "id": "wb2-l13-p1-ex",
+       "audio": {
+        "trackId": "trk-wb2-l13-1",
+        "start": 57.5,
+        "end": 62.0,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "我每天坐公交车去上班。",
+         "pinyin": "Wǒ měi tiān zuò gōngjiāochē qù shàngbān."
+        }
+       ],
+       "options": [
+        {
+         "id": "A",
+         "image": "assets/hsk2-lesson-01/wb-ex-bus.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn A"
+        },
+        {
+         "id": "B",
+         "image": "assets/hsk2-lesson-01/wb-ex-plane.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn B"
+        },
+        {
+         "id": "C",
+         "image": "assets/hsk2-lesson-01/wb-ex-bike.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn C"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-p1-q1",
+        "no": 1,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 81.5,
+         "end": 85.6,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "我很喜欢朋友送给我的花。",
+          "pinyin": "Wǒ hěn xǐhuan péngyou sòng gěi wǒ de huā."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-13/wb-q1-flowers.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-13/wb-q1-coffee.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-13/wb-q1-gift.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Câu nghe nói rất thích hoa bạn tặng (“朋友送给我的花”), khớp hình A (bó hoa)."
+       },
+       {
+        "id": "wb2-l13-p1-q2",
+        "no": 2,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 99.5,
+         "end": 107.7,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "虽然哥哥比弟弟大两岁，但是弟弟个子比哥哥高一些。",
+          "pinyin": "Suīrán gēge bǐ dìdi dà liǎng suì, dànshì dìdi gèzi bǐ gēge gāo yìxiē."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-13/wb-q2-brothers.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-13/wb-q2-sisters-bed.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-13/wb-q2-toys.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Câu nghe so sánh anh trai hơn em trai hai tuổi nhưng em cao hơn một chút (“弟弟个子比哥哥高一些”), khớp hình A (hai anh em)."
+       },
+       {
+        "id": "wb2-l13-p1-q3",
+        "no": 3,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 126.1,
+         "end": 133.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "大楼里面就有洗手间，你去吧，我在这儿等你。",
+          "pinyin": "Dàlóu lǐmiàn jiù yǒu xǐshǒujiān, nǐ qù ba, wǒ zài zhèr děng nǐ."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-13/wb-q3-elevator.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-13/wb-q3-restroom-sign.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-13/wb-q3-gym.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Câu nghe nói trong tòa nhà lớn có nhà vệ sinh (“大楼里面就有洗手间”), khớp hình B (biển nhà vệ sinh nam/nữ)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l13-p2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第4—6题：听对话，选择最匹配的图片。每题听两次。",
+      "instructionVi": "Câu 4–6: nghe hội thoại, chọn hình khớp nhất trong bộ 4 hình chung. Mỗi hội thoại nghe hai lần.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-13/wb-p2-busstop.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-13/wb-p2-building.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-13/wb-p2-painting.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-13/wb-p2-juggling.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "id": "wb2-l13-p2-ex",
+       "audio": {
+        "trackId": "trk-wb2-l13-1",
+        "start": 161.0,
+        "end": 167.5,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "你喜欢什么运动？",
+         "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "我最喜欢踢足球。",
+         "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "answer": "D"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-p2-q4",
+        "no": 4,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 192.8,
+         "end": 201.2,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "公交站比地铁站近一些。",
+          "pinyin": "Gōngjiāozhàn bǐ dìtiězhàn jìn yìxiē."
+         },
+         {
+          "zh": "那我们就去坐公交车吧。",
+          "pinyin": "Nà wǒmen jiù qù zuò gōngjiāochē ba."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Hội thoại nói trạm xe buýt gần hơn ga tàu điện ngầm một chút, quyết định đi xe buýt (“去坐公交车吧”), khớp hình A (trạm xe buýt)."
+       },
+       {
+        "id": "wb2-l13-p2-q5",
+        "no": 5,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 223.0,
+         "end": 232.8,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "请问，这儿有洗手间吗？",
+          "pinyin": "Qǐngwèn, zhèr yǒu xǐshǒujiān ma?"
+         },
+         {
+          "zh": "有，你从这儿往前走，前面就有一个。",
+          "pinyin": "Yǒu, nǐ cóng zhèr wǎng qián zǒu, qiánmiàn jiù yǒu yí gè."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Hội thoại hỏi đường đến nhà vệ sinh trong tòa nhà (“这儿有洗手间吗…前面就有一个”), khớp hình B (biển nhà vệ sinh nam/nữ trong sảnh tòa nhà)."
+       },
+       {
+        "id": "wb2-l13-p2-q6",
+        "no": 6,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 256.1,
+         "end": 265.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "老师，您看我画的画。",
+          "pinyin": "Lǎoshī, nín kàn wǒ huà de huà."
+         },
+         {
+          "zh": "画得很好，颜色很漂亮。",
+          "pinyin": "Huà de hěn hǎo, yánsè hěn piàoliang."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Hội thoại khen bức tranh vẽ đẹp, màu sắc đẹp (“我画的画…颜色很漂亮”), khớp hình C (vẽ tranh)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l13-p3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第7—10题：听对话，选择正确答案。每题听两次。",
+      "instructionVi": "Câu 7–10: nghe hội thoại, chọn đáp án đúng. Mỗi hội thoại nghe hai lần.",
+      "kind": "choice",
+      "example": {
+       "id": "wb2-l13-p3-ex",
+       "audio": {
+        "trackId": "trk-wb2-l13-1",
+        "start": 297.4,
+        "end": 310.1,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "给您笔，请在这儿写一下您的姓名。",
+         "pinyin": "Gěi nín bǐ, qǐng zài zhèr xiě yíxià nín de xìngmíng.",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "好的，是这儿吗？",
+         "pinyin": "Hǎo de, shì zhèr ma?",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "questionZh": "女的要写什么？",
+       "questionPinyin": "Nǚ de yào xiě shénme?",
+       "options": [
+        {
+         "id": "1",
+         "zh": "姓名",
+         "pinyin": "xìngmíng",
+         "vi": "họ tên"
+        },
+        {
+         "id": "2",
+         "zh": "时间",
+         "pinyin": "shíjiān",
+         "vi": "thời gian"
+        },
+        {
+         "id": "3",
+         "zh": "问题",
+         "pinyin": "wèntí",
+         "vi": "vấn đề"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-p3-q7",
+        "no": 7,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 343.7,
+         "end": 364.4,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "奶茶很好喝，你是在楼下商场里面那家奶茶店买的吗？",
+          "pinyin": "Nǎichá hěn hǎohē, nǐ shì zài lóu xià shāngchǎng lǐmiàn nà jiā nǎichádiàn mǎi de ma?"
+         },
+         {
+          "zh": "是啊，它旁边还新开了一家水果店，吃完饭我们可以去看看。",
+          "pinyin": "Shì a, tā pángbiān hái xīn kāile yì jiā shuǐguǒdiàn, chīwán fàn wǒmen kěyǐ qù kànkan."
+         }
+        ],
+        "questionZh": "男的买了什么？",
+        "questionPinyin": "Nán de mǎile shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "水果",
+          "pinyin": "shuǐguǒ",
+          "vi": "hoa quả"
+         },
+         {
+          "id": "2",
+          "zh": "奶茶",
+          "pinyin": "nǎichá",
+          "vi": "trà sữa"
+         },
+         {
+          "id": "3",
+          "zh": "晚饭",
+          "pinyin": "wǎnfàn",
+          "vi": "bữa tối"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Người nữ khen trà sữa ngon và hỏi có phải mua ở tiệm trà sữa dưới lầu không (“奶茶很好喝”), nên người nam đã mua B 奶茶."
+       },
+       {
+        "id": "wb2-l13-p3-q8",
+        "no": 8,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 401.3,
+         "end": 416.3,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "桌子上面的花真漂亮，是男朋友送的吧？",
+          "pinyin": "Zhuōzi shàngmiàn de huā zhēn piàoliang, shì nánpéngyou sòng de ba?"
+         },
+         {
+          "zh": "不是，是我们班的学生送的。",
+          "pinyin": "Bú shì, shì wǒmen bān de xuéshēng sòng de."
+         }
+        ],
+        "questionZh": "谁送给女的花了？",
+        "questionPinyin": "Shéi sòng gěi nǚ de huā le?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "学生",
+          "pinyin": "xuéshēng",
+          "vi": "học sinh"
+         },
+         {
+          "id": "2",
+          "zh": "朋友",
+          "pinyin": "péngyou",
+          "vi": "bạn bè"
+         },
+         {
+          "id": "3",
+          "zh": "男朋友",
+          "pinyin": "nánpéngyou",
+          "vi": "bạn trai"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Người nữ nói không phải bạn trai, là học sinh lớp mình tặng (“是我们班的学生送的”), nên đáp án là A 学生."
+       },
+       {
+        "id": "wb2-l13-p3-q9",
+        "no": 9,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 447.3,
+         "end": 475.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你今天还坐公交车去上班吗？",
+          "pinyin": "Nǐ jīntiān hái zuò gōngjiāochē qù shàngbān ma?"
+         },
+         {
+          "zh": "今天有点晚了，还是打车吧。",
+          "pinyin": "Jīntiān yǒudiǎn wǎn le, háishi dǎchē ba."
+         },
+         {
+          "zh": "打车比坐公交车快一点儿，现在是上班时间，路上车多，出租车也开得很慢。",
+          "pinyin": "Dǎchē bǐ zuò gōngjiāochē kuài yìdiǎnr, xiànzài shì shàngbān shíjiān, lùshang chē duō, chūzūchē yě kāi de hěn màn."
+         },
+         {
+          "zh": "那就坐地铁吧。",
+          "pinyin": "Nà jiù zuò dìtiě ba."
+         }
+        ],
+        "questionZh": "男的今天怎么去上班？",
+        "questionPinyin": "Nán de jīntiān zěnme qù shàngbān?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "打车",
+          "pinyin": "dǎchē",
+          "vi": "bắt taxi"
+         },
+         {
+          "id": "2",
+          "zh": "坐地铁",
+          "pinyin": "zuò dìtiě",
+          "vi": "đi tàu điện ngầm"
+         },
+         {
+          "id": "3",
+          "zh": "坐公交车",
+          "pinyin": "zuò gōngjiāochē",
+          "vi": "đi xe buýt"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Cuối hội thoại chốt “那就坐地铁吧” (vậy đi tàu điện ngầm đi), nên đáp án là B 坐地铁."
+       },
+       {
+        "id": "wb2-l13-p3-q10",
+        "no": 10,
+        "audio": {
+         "trackId": "trk-wb2-l13-1",
+         "start": 519.0,
+         "end": 542.2,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "老师，您回国过新年吗？",
+          "pinyin": "Lǎoshī, nín huí guó guò xīnnián ma?"
+         },
+         {
+          "zh": "今年不回去了，我想去旅游。",
+          "pinyin": "Jīnnián bù huíqù le, wǒ xiǎng qù lǚyóu."
+         },
+         {
+          "zh": "您想去哪儿玩？",
+          "pinyin": "Nín xiǎng qù nǎr wán?"
+         },
+         {
+          "zh": "我上网看了看，这个时候去泰国很不错。",
+          "pinyin": "Wǒ shàngwǎng kànlekan, zhège shíhou qù Tàiguó hěn búcuò."
+         }
+        ],
+        "questionZh": "女的过新年时要做什么？",
+        "questionPinyin": "Nǚ de guò xīnnián shí yào zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "旅游",
+          "pinyin": "lǚyóu",
+          "vi": "du lịch"
+         },
+         {
+          "id": "2",
+          "zh": "回国",
+          "pinyin": "huí guó",
+          "vi": "về nước"
+         },
+         {
+          "id": "3",
+          "zh": "上网",
+          "pinyin": "shàngwǎng",
+          "vi": "lên mạng"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Người nữ nói năm nay không về nước, muốn đi du lịch (“今年不回去了，我想去旅游”), nên đáp án là A 旅游."
+       }
+      ]
+     }
+    ]
+   },
+   "wbReading": {
+    "titleZh": "阅读",
+    "titleEn": "Reading",
+    "titleVi": "Đọc",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 13 — 模拟测练 · 二、阅读， trang in 126–129.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần đọc giữ nguyên bố cục sách in: câu, đoạn và lựa chọn đề in kèm pinyin như bản gốc.",
+    "parts": [
+     {
+      "id": "wb2-l13-r1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第11—13题：选择与句子最匹配的图片。",
+      "instructionVi": "Câu 11–13: Chọn hình phù hợp nhất với câu.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-13/wb-r1-restroom-hall.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-13/wb-r1-flowerbasket.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-13/wb-r1-classroom.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-13/wb-r1-basketball.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "sentenceZh": "每个星期六，我都去打篮球。",
+       "sentencePinyin": "Měi gè Xīngqīliù, wǒ dōu qù dǎ lánqiú.",
+       "sentenceEn": "I go to play basketball every Saturday.",
+       "answer": "D",
+       "id": "wb2-l13-r1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-r1-q11",
+        "no": 11,
+        "sentenceZh": "学生们都在教室里面坐着。",
+        "sentencePinyin": "Xuéshēngmen dōu zài jiàoshì lǐmiàn zuòzhe.",
+        "answer": "C",
+        "explainVi": "Câu nói học sinh đều ngồi trong phòng học (“都在教室里面坐着”), khớp hình C (lớp học)."
+       },
+       {
+        "id": "wb2-l13-r1-q12",
+        "no": 12,
+        "sentenceZh": "左边是男洗手间，右边是女洗手间。",
+        "sentencePinyin": "Zuǒbian shì nán xǐshǒujiān, yòubian shì nǚ xǐshǒujiān.",
+        "answer": "A",
+        "explainVi": "Câu nói bên trái là nhà vệ sinh nam, bên phải là nhà vệ sinh nữ, khớp hình A (hành lang nhà vệ sinh hai phía)."
+       },
+       {
+        "id": "wb2-l13-r1-q13",
+        "no": 13,
+        "sentenceZh": "桌子上的花好漂亮，是谁送的？",
+        "sentencePinyin": "Zhuōzi shàng de huā hǎo piàoliang, shì shéi sòng de?",
+        "answer": "B",
+        "explainVi": "Câu hỏi hoa trên bàn đẹp quá, ai tặng vậy (“桌子上的花好漂亮”), khớp hình B (giỏ hoa trên bàn)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l13-r2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第14—17题：选词填空。",
+      "instructionVi": "Câu 14–17: Chọn từ trong khung điền vào chỗ trống; mỗi từ chỉ dùng một lần.",
+      "kind": "word-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "教",
+        "pinyin": "jiāo"
+       },
+       {
+        "id": "B",
+        "zh": "那样",
+        "pinyin": "nàyàng"
+       },
+       {
+        "id": "C",
+        "zh": "上面",
+        "pinyin": "shàngmiàn"
+       },
+       {
+        "id": "D",
+        "zh": "新年",
+        "pinyin": "xīnnián"
+       },
+       {
+        "id": "E",
+        "zh": "完",
+        "pinyin": "wán"
+       }
+      ],
+      "example": {
+       "id": "wb2-l13-r2-ex",
+       "lines": [
+        {
+         "zh": "题太多了，所以我没做（　）。",
+         "pinyin": "Tí tài duō le, suǒyǐ wǒ méi zuò ( )."
+        }
+       ],
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-r2-q14",
+        "no": 14,
+        "lines": [
+         {
+          "zh": "我送你一个本子，（　）你就可以写字了。",
+          "pinyin": "Wǒ sòng nǐ yí gè běnzi, ( ) nǐ jiù kěyǐ xiě zì le."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "“那样你就可以写字了” — như vậy bạn có thể viết chữ rồi; đáp án B 那样."
+       },
+       {
+        "id": "wb2-l13-r2-q15",
+        "no": 15,
+        "lines": [
+         {
+          "zh": "桌子（　）的咖啡和奶茶都是我点的。",
+          "pinyin": "Zhuōzi ( ) de kāfēi hé nǎichá dōu shì wǒ diǎn de."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "“桌子上面的咖啡和奶茶” — cà phê và trà sữa trên bàn; đáp án C 上面."
+       },
+       {
+        "id": "wb2-l13-r2-q16",
+        "no": 16,
+        "lines": [
+         {
+          "zh": "女：你们喜欢上谁的课？",
+          "pinyin": "Nǚ: Nǐmen xǐhuan shàng shéi de kè?"
+         },
+         {
+          "zh": "男：我们都喜欢上王老师的课，因为她（　）得很好。",
+          "pinyin": "Nán: Wǒmen dōu xǐhuan shàng Wáng lǎoshī de kè, yīnwèi tā ( ) de hěn hǎo."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "“因为她教得很好” — vì cô dạy rất tốt; đáp án A 教."
+       },
+       {
+        "id": "wb2-l13-r2-q17",
+        "no": 17,
+        "lines": [
+         {
+          "zh": "男：你下午要去商场吗？",
+          "pinyin": "Nán: Nǐ xiàwǔ yào qù shāngchǎng ma?"
+         },
+         {
+          "zh": "女：对，（　）快要到了，我想给奶奶准备一个礼物。",
+          "pinyin": "Nǚ: Duì, ( ) kuàiyào dào le, wǒ xiǎng gěi nǎinai zhǔnbèi yí gè lǐwù."
+         }
+        ],
+        "answer": "D",
+        "explainVi": "“新年快要到了” — năm mới sắp đến rồi; đáp án D 新年."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l13-r3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第18—21题：匹配句子。",
+      "instructionVi": "Câu 18–21: Chọn câu trả lời trong khung phù hợp với mỗi câu hỏi/câu nói.",
+      "kind": "match-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "但是我没有女朋友，找谁一起去看电影呢？",
+        "pinyin": "Dànshì wǒ méiyǒu nǚpéngyou, zhǎo shéi yìqǐ qù kàn diànyǐng ne?"
+       },
+       {
+        "id": "B",
+        "zh": "可能会下雨。",
+        "pinyin": "Kěnéng huì xià yǔ."
+       },
+       {
+        "id": "C",
+        "zh": "没有，我还比他高一点儿呢。",
+        "pinyin": "Méiyǒu, wǒ hái bǐ tā gāo yìdiǎnr ne."
+       },
+       {
+        "id": "D",
+        "zh": "我就是想告诉你，我要去上海旅游了。",
+        "pinyin": "Wǒ jiù shì xiǎng gàosu nǐ, wǒ yào qù Shànghǎi lǚyóu le."
+       },
+       {
+        "id": "E",
+        "zh": "他出去了，一会儿就回来。",
+        "pinyin": "Tā chūqù le, yíhuìr jiù huílái."
+       }
+      ],
+      "example": {
+       "id": "wb2-l13-r3-ex",
+       "zh": "请问李老师在吗？",
+       "pinyin": "Qǐngwèn Lǐ lǎoshī zài ma?",
+       "en": "Excuse me, is Mr. Li here?",
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-r3-q18",
+        "no": 18,
+        "zh": "你找我有什么事情吗？",
+        "pinyin": "Nǐ zhǎo wǒ yǒu shénme shìqing ma?",
+        "answer": "D",
+        "explainVi": "Hỏi “tìm tôi có việc gì” — đáp “tôi chỉ muốn nói cho bạn biết, tôi sắp đi Thượng Hải du lịch” (D)."
+       },
+       {
+        "id": "wb2-l13-r3-q19",
+        "no": 19,
+        "zh": "明天天气怎么样？",
+        "pinyin": "Míngtiān tiānqì zěnmeyàng?",
+        "answer": "B",
+        "explainVi": "Hỏi thời tiết ngày mai — đáp “có thể sẽ mưa” (B 可能会下雨）."
+       },
+       {
+        "id": "wb2-l13-r3-q20",
+        "no": 20,
+        "zh": "你儿子现在比你高了吧？",
+        "pinyin": "Nǐ érzi xiànzài bǐ nǐ gāole ba?",
+        "answer": "C",
+        "explainVi": "Hỏi con trai bây giờ cao hơn bạn rồi chứ — đáp “chưa, tôi còn cao hơn nó một chút” (C)."
+       },
+       {
+        "id": "wb2-l13-r3-q21",
+        "no": 21,
+        "zh": "家月送了我两张电影票。",
+        "pinyin": "Jiāyuè sòngle wǒ liǎng zhāng diànyǐngpiào.",
+        "answer": "A",
+        "explainVi": "Gia Nguyệt tặng hai vé xem phim — đáp “nhưng tôi không có bạn gái, tìm ai đi xem cùng đây” (A)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l13-r4",
+      "no": 4,
+      "titleZh": "第四部分",
+      "titleEn": "Part IV",
+      "instructionZh": "第22—24题：选择正确答案。",
+      "instructionVi": "Câu 22–24: Đọc đoạn ngắn rồi chọn đáp án đúng.",
+      "kind": "passage-choice",
+      "example": {
+       "passageZh": "我爱跳舞，但跳得不太好。",
+       "passagePinyin": "Wǒ ài tiàowǔ, dàn tiào de bú tài hǎo.",
+       "passageEn": "I love dancing, but I’m not good at it.",
+       "questionZh": "他：",
+       "questionPinyin": "Tā:",
+       "questionEn": "He:",
+       "options": [
+        {
+         "id": "A",
+         "zh": "下课了",
+         "pinyin": "xiàkè le",
+         "en": "finished class",
+         "vi": "đã tan học"
+        },
+        {
+         "id": "B",
+         "zh": "喜欢跳舞",
+         "pinyin": "xǐhuan tiàowǔ",
+         "en": "likes dancing",
+         "vi": "thích nhảy múa"
+        },
+        {
+         "id": "C",
+         "zh": "是小学生",
+         "pinyin": "shì xiǎoxuéshēng",
+         "en": "is a primary school student",
+         "vi": "là học sinh tiểu học"
+        }
+       ],
+       "answer": "B",
+       "id": "wb2-l13-r4-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-r4-q22",
+        "no": 22,
+        "passageZh": "我教会奶奶上网买东西了，她很高兴。她说：“在家就能买东西，还比去商场买便宜一些，真不错！”",
+        "passagePinyin": "Wǒ jiāohuì nǎinai shàngwǎng mǎi dōngxi le, tā hěn gāoxìng. Tā shuō: “Zài jiā jiù néng mǎi dōngxi, hái bǐ qù shāngchǎng mǎi piányi yìxiē, zhēn búcuò!”",
+        "questionZh": "奶奶为什么很高兴？",
+        "questionPinyin": "Nǎinai wèi shénme hěn gāoxìng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "买的东西好",
+          "pinyin": "mǎi de dōngxi hǎo",
+          "vi": "đồ mua tốt"
+         },
+         {
+          "id": "2",
+          "zh": "能去商场了",
+          "pinyin": "néng qù shāngchǎng le",
+          "vi": "đi trung tâm thương mại được rồi"
+         },
+         {
+          "id": "3",
+          "zh": "会上网买东西了",
+          "pinyin": "huì shàngwǎng mǎi dōngxi le",
+          "vi": "biết mua đồ trên mạng rồi"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nói tôi dạy bà biết mua đồ trên mạng, bà rất vui vì ở nhà cũng mua được, còn rẻ hơn đi trung tâm thương mại một chút — đáp án C 会上网买东西了."
+       },
+       {
+        "id": "wb2-l13-r4-q23",
+        "no": 23,
+        "passageZh": "过完新年，我们就要开学了。陈天中告诉我，李老师要回国了，我们班会有一个新老师。他说新老师比李老师小两岁，个子高高的，还很爱笑。",
+        "passagePinyin": "Guòwán xīnnián, wǒmen jiù yào kāixué le. Chén Tiānzhōng gàosu wǒ, Lǐ lǎoshī yào huí guó le, wǒmen bān huì yǒu yí gè xīn lǎoshī. Tā shuō xīn lǎoshī bǐ Lǐ lǎoshī xiǎo liǎng suì, gèzi gāogāo de, hái hěn ài xiào.",
+        "questionZh": "新老师：",
+        "questionPinyin": "Xīn lǎoshī:",
+        "options": [
+         {
+          "id": "1",
+          "zh": "回国了",
+          "pinyin": "huí guó le",
+          "vi": "đã về nước"
+         },
+         {
+          "id": "2",
+          "zh": "个子高",
+          "pinyin": "gèzi gāo",
+          "vi": "vóc dáng cao"
+         },
+         {
+          "id": "3",
+          "zh": "比我们大两岁",
+          "pinyin": "bǐ wǒmen dà liǎng suì",
+          "vi": "hơn chúng tôi hai tuổi"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Đoạn văn nói giáo viên mới nhỏ hơn cô Lý hai tuổi, vóc dáng cao cao (“个子高高的”) — đáp án B 个子高. A là cô Lý về nước, C sai đối tượng so sánh."
+       },
+       {
+        "id": "wb2-l13-r4-q24",
+        "no": 24,
+        "passageZh": "今天下班回到家，我一开门，丈夫就送给我一个礼物。没想到，他记得我的生日，早早地回来做了生日面，还给我准备了生日礼物。",
+        "passagePinyin": "Jīntiān xiàbān huídào jiā, wǒ yì kāi mén, zhàngfu jiù sòng gěi wǒ yí gè lǐwù. Méi xiǎngdào, tā jìde wǒ de shēngrì, zǎozǎo de huílái zuòle shēngrìmiàn, hái gěi wǒ zhǔnbèile shēngrì lǐwù.",
+        "questionZh": "丈夫：",
+        "questionPinyin": "Zhàngfu:",
+        "options": [
+         {
+          "id": "1",
+          "zh": "没有去上班",
+          "pinyin": "méiyǒu qù shàngbān",
+          "vi": "không đi làm"
+         },
+         {
+          "id": "2",
+          "zh": "没有准备礼物",
+          "pinyin": "méiyǒu zhǔnbèi lǐwù",
+          "vi": "không chuẩn bị quà"
+         },
+         {
+          "id": "3",
+          "zh": "记得妻子生日",
+          "pinyin": "jìde qīzi shēngrì",
+          "vi": "nhớ sinh nhật vợ"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nói chồng nhớ sinh nhật của tôi, về sớm nấu mì sinh nhật và chuẩn bị quà — đáp án C 记得妻子生日."
+       }
+      ]
+     }
+    ]
+   },
+   "wbWriting": {
+    "titleZh": "书写",
+    "titleEn": "Writing",
+    "titleVi": "Viết",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 13 — 模拟测练 · 三、书写， trang in 130.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần viết giữ nguyên bố cục sách in: Phần I chọn bộ phận còn thiếu để ghép chữ, Phần II gõ chữ Hán theo pinyin.",
+    "parts": [
+     {
+      "id": "wb2-l13-w1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第25—27题：根据部件组字。",
+      "instructionVi": "Câu 25–27: Chọn bộ phận còn thiếu để ghép thành chữ đúng trong ô chữ.",
+      "kind": "component-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "讠"
+       },
+       {
+        "id": "B",
+        "zh": "阝"
+       },
+       {
+        "id": "C",
+        "zh": "⺮"
+       },
+       {
+        "id": "D",
+        "zh": "十"
+       }
+      ],
+      "example": {
+       "chars": [
+        {
+         "pinyin": "shén",
+         "full": "什",
+         "shown": "亻",
+         "gap": true
+        },
+        {
+         "pinyin": "me",
+         "full": "么",
+         "shown": "么"
+        }
+       ],
+       "answer": "D",
+       "id": "wb2-l13-w1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-w1-q25",
+        "no": 25,
+        "chars": [
+         {
+          "pinyin": "xiě",
+          "full": "写",
+          "shown": "写"
+         },
+         {
+          "pinyin": "yì",
+          "full": "一",
+          "shown": "一"
+         },
+         {
+          "pinyin": "bǐ",
+          "full": "笔",
+          "shown": "毛",
+          "gap": true
+         }
+        ],
+        "answer": "C",
+        "explainVi": "笔 ghép từ bộ Trúc ⺮ (phía trên) và 毛 (phía dưới); ô chữ 笔 đang hiện 毛 nên bộ phận thiếu là ⺮ — chọn C."
+       },
+       {
+        "id": "wb2-l13-w1-q26",
+        "no": 26,
+        "chars": [
+         {
+          "pinyin": "nà",
+          "full": "那",
+          "shown": "彐",
+          "gap": true
+         },
+         {
+          "pinyin": "yàng",
+          "full": "样",
+          "shown": "样"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "那 ghép từ 彐 (bên trái) và bộ Hữu nhĩ bàng 阝 (bên phải); ô chữ 那 đang hiện 彐 nên bộ phận thiếu là 阝 — chọn B."
+       },
+       {
+        "id": "wb2-l13-w1-q27",
+        "no": 27,
+        "chars": [
+         {
+          "pinyin": "gào",
+          "full": "告",
+          "shown": "告"
+         },
+         {
+          "pinyin": "su",
+          "full": "诉",
+          "shown": "斤",
+          "gap": true
+         }
+        ],
+        "answer": "A",
+        "explainVi": "诉 ghép từ bộ Ngôn 讠 (bên trái) và 斤 (bên phải); ô chữ 诉 đang hiện 斤 nên bộ phận thiếu là 讠 — chọn A."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l13-w2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第28—30题：根据拼音写汉字。",
+      "instructionVi": "Câu 28–30: Gõ chữ Hán theo pinyin in trên chỗ trống.",
+      "kind": "pinyin-write",
+      "example": {
+       "stemZh": "你想喝茶还（　）喝咖啡？",
+       "stemPinyin": "Nǐ xiǎng hē chá hái (shì) hē kāfēi?",
+       "stemEn": "Would you like tea or coffee?",
+       "blankPinyin": "shì",
+       "answerZh": "是",
+       "id": "wb2-l13-w2-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l13-w2-q28",
+        "no": 28,
+        "stemZh": "（　）望能再见到你。",
+        "stemPinyin": "(Xī)wàng néng zài jiàndào nǐ.",
+        "blankPinyin": "xī",
+        "answerZh": "希",
+        "explainVi": "Chỗ trống có pinyin “xī”, đứng trước 望 tạo thành 希望 (hi vọng); đáp án 希."
+       },
+       {
+        "id": "wb2-l13-w2-q29",
+        "no": 29,
+        "stemZh": "朋友送给我一个新（　）礼物。",
+        "stemPinyin": "Péngyou sòng gěi wǒ yí gè xīn (nián) lǐwù.",
+        "blankPinyin": "nián",
+        "answerZh": "年",
+        "explainVi": "Chỗ trống có pinyin “nián”, đứng sau 新 tạo thành 新年 (năm mới); đáp án 年."
+       },
+       {
+        "id": "wb2-l13-w2-q30",
+        "no": 30,
+        "stemZh": "我还不舒服，（　）能下周再去上班。",
+        "stemPinyin": "Wǒ hái bù shūfu, (kě)néng xiàzhōu zài qù shàngbān.",
+        "blankPinyin": "kě",
+        "answerZh": "可",
+        "explainVi": "Chỗ trống có pinyin “kě”, đứng trước 能 tạo thành 可能 (có thể); đáp án 可."
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "writingSets": [
@@ -104943,6 +109210,119 @@
        "pdfPage": 12,
        "printedPage": 12,
        "section": "院"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing-hsk2-l13",
+   "lessonId": "hsk2-l13",
+   "titleVi": "Luyện viết Bài 13 · 都 / 那 / 教",
+   "introVi": "Ba chữ của Bài 13 theo đúng thứ tự sách luyện viết chữ Hán HSK 2 (trang 13): mỗi chữ đi từ nhận diện nét, xem thứ tự nét, viết theo hướng dẫn, tự viết, đối chiếu, rồi ghi vào vở giấy. Hai bộ của bài — Hữu nhĩ bàng 阝 (bên phải) và Phản văn bàng 攵 — cũng là điểm Hán tự nền tảng trong Workbook tr.121. Chữ 教 là chữ đa âm (jiāo dạy / jiào trong 教室）.",
+   "sourceRefs": [
+    {
+     "sourceId": "src-hsk2-writing-pdf",
+     "pdfPage": 13,
+     "printedPage": 13,
+     "section": "Sách viết tr.13 (trang ảnh thứ 13)"
+    }
+   ],
+   "chars": [
+    {
+     "id": "w-h2l13-dou",
+     "char": "都",
+     "pinyin": "dōu",
+     "hanViet": "ĐÔ",
+     "meaningVi": "đều; tất cả",
+     "strokeCount": 10,
+     "radical": "阝",
+     "radicalNameVi": "Hữu nhĩ bàng",
+     "word": {
+      "zh": "都来了",
+      "pinyin": "dōu lái le",
+      "vi": "đều đến rồi"
+     },
+     "sentence": {
+      "zh": "我们班同学都来了。",
+      "pinyin": "Wǒmen bān tóngxué dōu lái le.",
+      "vi": "Các bạn lớp mình đều đến rồi."
+     },
+     "tipVi": "都 = 者 (8 nét bên trái) + 阝 (2 nét bên phải). Bộ Hữu nhĩ bàng 阝 nằm bên phải, viết cuối cùng.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 13,
+       "printedPage": 13,
+       "section": "都"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l13-na",
+     "char": "那",
+     "pinyin": "nà",
+     "hanViet": "NA",
+     "meaningVi": "kia; đó",
+     "strokeCount": 6,
+     "radical": "阝",
+     "radicalNameVi": "Hữu nhĩ bàng",
+     "word": {
+      "zh": "那件",
+      "pinyin": "nà jiàn",
+      "vi": "chiếc kia"
+     },
+     "sentence": {
+      "zh": "这件衣服比那件好看一些。",
+      "pinyin": "Zhè jiàn yīfu bǐ nà jiàn hǎokàn yìxiē.",
+      "vi": "Chiếc áo này đẹp hơn chiếc kia một chút."
+     },
+     "tipVi": "那 = 彐 (4 nét bên trái) + 阝 (2 nét bên phải). Câu mẫu dùng mẫu so sánh chênh lệch nhỏ của bài: 好看一些.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 13,
+       "printedPage": 13,
+       "section": "那"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l13-jiao",
+     "char": "教",
+     "pinyin": "jiāo",
+     "hanViet": "GIÁO",
+     "meaningVi": "dạy (jiāo); trong 教室 đọc jiào",
+     "strokeCount": 11,
+     "radical": "攵",
+     "radicalNameVi": "Phản văn bàng",
+     "word": {
+      "zh": "教中文",
+      "pinyin": "jiāo Zhōngwén",
+      "vi": "dạy tiếng Trung"
+     },
+     "sentence": {
+      "zh": "王老师教我们中文。",
+      "pinyin": "Wáng lǎoshī jiāo wǒmen Zhōngwén.",
+      "vi": "Cô Vương dạy chúng mình tiếng Trung."
+     },
+     "word2": {
+      "zh": "教室",
+      "pinyin": "jiàoshì",
+      "vi": "phòng học"
+     },
+     "sentence2": {
+      "zh": "这间教室比那间大一点儿。",
+      "pinyin": "Zhè jiān jiàoshì bǐ nà jiān dà yìdiǎnr.",
+      "vi": "Phòng học này to hơn phòng kia một chút."
+     },
+     "tipVi": "教 = 孝 (7 nét bên trái) + 攵 (4 nét bên phải). Chữ đa âm: jiāo nghĩa là dạy （教中文）, jiào trong 教室 (phòng học).",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 13,
+       "printedPage": 13,
+       "section": "教"
       }
      ]
     }

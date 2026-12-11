@@ -513,3 +513,9 @@
 - QA độc lập: vòng 1 CHƯA ĐẠT (2 HIGH: hình hộp thuốc vẽ thành hộp cơm; Q10 gán ngược người nói/câu hỏi — phán quyết pitch+ASR: câu hỏi 李明穿着什么颜色的裤子？, đáp án A 白色； Q8 người nữ lái xe, đáp án A 开车）; sửa trong nhánh (vẽ lại 2 hình, sửa transcript/lời giải/liên kết mẹo 开）; vòng 2 ĐẠT. Báo cáo đầy đủ: workspace hsk3-work/hsk2/QA_L11_REPORT.md.
 - Kiểm thử: validate OK; npm run check 414/414; audit-standard đủ cột, tra từ 47/47. Mốc audio asr-draft, chưa nghe bằng tai, chưa kiểm thiết bị thật. Hán–Việt 疼=ĐÔNG, 着=TRƯỚC được QA xác nhận chuẩn.
 - nextTask: HSK 2 Bài 12 《这里比北京冷多了》 trọn gói theo D44 (kiểm kê L12_AUDIT.md đã xong).
+
+## 2026-12-11 — HSK 2 Bài 12 《这里比北京冷多了》 trọn gói
+- Phạm vi: bài học (TB in 102–111) + Workbook 30 (WB in 111–120) + bộ viết 铁/钱/阴/院 + nghe ôn nhanh 33 / chi tiết 174; contentVersion `20261211-hsk2-l12-wb`. 24 câu/4 đoạn, 11 từ, KP 比较句（4)(5)(6) + mẹo 大晴天 + foundation 金字旁/左耳旁， 10 checkItems, exerciseSet 12, selfCheck 5. Chưa summaryAudio.
+- QA độc lập: ĐẠT CÓ ĐIỀU KIỆN (0 HIGH / 2 MEDIUM / 3 LOW); phán quyết giữ đáp án Đoạn 2 = B 阴， Workbook Q22 = C 能做想做的事； sửa trong nhánh (bỏ ghi chú chờ QA, vẽ lại 2 hình trời âm u), vòng 2 ĐẠT. Báo cáo: workspace hsk3-work/hsk2/QA_L12_REPORT.md.
+- Kiểm thử: validate OK; npm run check 425/425; tra từ 41/41. Mốc asr-draft, chưa nghe bằng tai/thiết bị thật.
+- nextTask: HSK 2 Bài 13 《我们爱上中文课》 trọn gói theo D44 (kiểm kê L13_AUDIT.md đã xong).

@@ -454,3 +454,8 @@ Hoa kiểm trên điện thoại và KHÔNG nghiệm thu: (1) ô chép hiện s�
 - Bài 11 làm trọn gói theo D44: bài học (TB in 093–101) + Workbook 30 (WB in 101–110) + bộ viết 他/体/病/疼 + nghe ôn (nhanh 41 / chi tiết 196). 26 câu/4 đoạn, 13 từ (5/2/5/1), KP 着（1)/着（2)/最 + 2 mẹo 小语助力 （没什么事； 开 = kê đơn) + foundation 单人旁/病字头. contentVersion `20261211-hsk2-l11-wb`. Chưa summaryAudio (chờ duyệt kịch bản).
 - QA độc lập vòng 1 CHƯA ĐẠT (2 HIGH): hình đáp án Nghe Q5 vẽ hộp cơm thay hộp thuốc; Q10 transcript gán ngược người nói — phán quyết bằng pitch F0 + ASR cắt đoạn: câu hỏi thật "李明穿着什么颜色的裤子？", Trần Tuyết mặc áo đỏ, Lý Minh mặc quần trắng, đáp án A 白色； Q8 người nữ lái xe (pitch 119/211/226 Hz), đáp án A 开车. Sửa trong nhánh, vòng 2 ĐẠT. Hán–Việt 疼=ĐÔNG, 着=TRƯỚC xác nhận chuẩn một âm.
 - Kiểm kê nhật ký Đoạn 4 là 4 câu (không phải 5 như ghi chép đầu). Mốc audio asr-draft; chưa nghe bằng tai, chưa kiểm thiết bị thật.
+
+## D49 — 2026-12-11 · HSK 2 Bài 12 《这里比北京冷多了》 trọn gói
+
+- Bài 12 trọn gói theo D44: TB in 102–111 + WB in 111–120 + viết 铁/钱/阴/院 + nghe ôn 33/174. 24 câu, 11 từ (3/2/3/3), KP 比较句（4)(5)(6) + mẹo 大晴天 + foundation 金字旁/左耳旁. contentVersion `20261211-hsk2-l12-wb`. Chưa summaryAudio.
+- QA phán quyết: thời tiết Đoạn 2 = B 阴 (hiện tại tuyết đã ngừng); Workbook Q22 = C 能做想做的事. Hai hình đáp án trời âm u vẽ lại mây xám dày sau QA M2. Mốc asr-draft; chưa nghe bằng tai/thiết bị thật.

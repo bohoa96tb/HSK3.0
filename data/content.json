@@ -1,5 +1,5 @@
 {
- "contentVersion": "20261211-hsk2-l13-wb",
+ "contentVersion": "20261211-hsk2-l14-wb",
  "generatedNote": "Dữ liệu đã duyệt thủ công từ nguồn Baulchino ngày 2026-10-31. Không có nội dung tự sinh.",
  "sources": [
   {
@@ -1364,11 +1364,17 @@
      "section": "Bài 14 · 一个人过年多没意思啊"
     }
    ],
-   "textbookAudioTrackCount": null,
-   "workbookAudioTrackCount": null,
-   "publicationStatus": "catalogued",
-   "publicationNote": "Đã có trong mục lục đã đối chiếu bản in (Textbook HSK 2). Nội dung chưa biên soạn.",
-   "grammarIds": [],
+   "textbookAudioTrackCount": 8,
+   "workbookAudioTrackCount": 1,
+   "publicationStatus": "pilot-ready",
+   "publicationNote": "Bài 14 trọn gói theo chuẩn Bài 8: câu tồn tại (2) với “着”, phó từ mức độ “多” cảm thán, bổ ngữ xu hướng phức hợp, mẹo “喜欢上”; 10 câu hỏi in kèm nằm tại hội thoại theo D28; Workbook 模拟测练 đủ 30 câu (nghe 10, đọc 14, viết 6), bộ viết 眼/睡/站 và nghe ôn nhanh/chi tiết. Mốc audio asr-draft, chưa nghe kiểm chứng bởi người.",
+   "grammarIds": [
+    "kp-hsk2-l14-cunxian2",
+    "kp-hsk2-l14-duo",
+    "kp-hsk2-l14-quxiang",
+    "kp-hsk2-l14-tip-xihuan-shang",
+    "kp-hsk2-l14-characters"
+   ],
    "sectionIds": [
     "intro",
     "prep",
@@ -107546,6 +107552,4223 @@
      }
     ]
    }
+  },
+  {
+   "lessonId": "hsk2-l14",
+   "intro": {
+    "goalVi": "Học cách mô tả người hoặc vật tồn tại ở một nơi bằng câu tồn tại với “着”; dùng bổ ngữ xu hướng phức hợp để nói hướng của hành động; nắm phó từ mức độ “多” trong câu cảm thán (mục tiêu in tại Textbook tr.121).",
+    "estimatedMinutes": 75,
+    "sections": [
+     {
+      "id": "intro",
+      "titleVi": "Bắt đầu"
+     },
+     {
+      "id": "prep",
+      "titleVi": "Từ cần biết"
+     },
+     {
+      "id": "knowledge",
+      "titleVi": "Hiểu cách dùng"
+     },
+     {
+      "id": "reader",
+      "titleVi": "Nghe & đọc"
+     },
+     {
+      "id": "exercises",
+      "titleVi": "Luyện tập"
+     },
+     {
+      "id": "apply",
+      "titleVi": "Tự nói"
+     },
+     {
+      "id": "summary",
+      "titleVi": "Tổng kết"
+     }
+    ],
+    "leadVi": "Sắp đến Tết, bạn trai của cô Vương — Dương Đồng Lạc — bất ngờ đến thăm vì sợ cô một mình đón Tết thì chán. Dưới lầu nhà cô còn có một gia đình người Trung Quốc tốt bụng, cô dạy tiếng Trung cho bé gái nhà họ, bé thường chạy lên tìm cô chơi. Cả bài luyện nói ai/cái gì đang ở đâu, hướng đi lên/xuống/vào/ra và cảm thán bằng “多…啊”.",
+    "outcomesVi": [
+     "Dùng câu tồn tại “nơi chốn + động từ + 着 + người/vật” mô tả ai/cái gì đang ở đâu: dưới lầu đứng một người, trong tay cầm chiếc túi.",
+     "Dùng phó từ mức độ “多” trong câu cảm thán: một mình ở đây chán biết bao, cùng đi thì tốt biết bao.",
+     "Dùng bổ ngữ xu hướng phức hợp （上来/上去/下来/出去/回来/过来/起来…) nói hướng của hành động, đặt tân ngữ đúng vị trí.",
+     "Dùng 12 từ mới của bài （站/包/过年/没意思/位/前面/房子/小孩儿/女孩儿/姓/眼睛/跳舞） trong chuyện đón Tết và thăm nhà.",
+     "Nhận diện bộ Mục tự bàng 目 và bộ Lập tự bàng 立， viết được 眼/睡/站."
+    ],
+    "contextImage": {
+     "src": "assets/hsk2-lesson-14/context-downstairs.webp",
+     "alt": "Tranh minh họa: người đàn ông mặc đồ đen cầm túi đứng dưới lầu tòa nhà chờ đợi",
+     "caption": "Tranh vẽ minh họa theo bối cảnh bài học (Textbook tr.122): dưới lầu nhà cô Vương có một người đang đứng chờ.",
+     "width": 1280,
+     "height": 853
+    },
+    "studyTipVi": "Ba điểm dễ nhầm của bài: (1) câu tồn tại đặt nơi chốn lên đầu câu — “楼下站着一个人”, không nói “一个人站着在楼下”; (2) “多” cảm thán đứng trước tính từ và thường có “啊” cuối câu — “多没意思啊”; (3) tân ngữ địa điểm đứng trước “来/去” — “走出教室去”, còn tân ngữ sự vật đứng trước hay sau đều được.",
+    "foundationSummaryVi": "Phần Hán tự (Workbook tr.131–132 + sách viết Bài 14): hai bộ 目字旁 （目） và 立字旁 （立） với ba chữ luyện viết 眼/睡/站； chữ 站 vừa là động từ vừa là danh từ.",
+    "courseTagsVi": "HSK 2 · Bài 14 · 一个人过年多没意思啊",
+    "priorLessonNoteVi": "Nối tiếp Bài 13 (câu hai tân ngữ và so sánh “比”): bài này học câu tồn tại (2) với “着” — mở rộng từ “着” chỉ tiếp diễn ở Bài 11 — cùng bổ ngữ xu hướng phức hợp và phó từ cảm thán “多”.",
+    "priorLessonId": "hsk2-l13"
+   },
+   "prepWords": [
+    {
+     "id": "h2l14-w01",
+     "zh": "站",
+     "pinyin": "zhàn",
+     "vi": "đứng",
+     "hanViet": "TRẠM",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 138,
+       "printedPage": 122,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-2",
+      "start": 0.27,
+      "end": 1.18,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l14-w02",
+     "zh": "包",
+     "pinyin": "bāo",
+     "vi": "túi; gói; bọc",
+     "hanViet": "BAO",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 138,
+       "printedPage": 122,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-2",
+      "start": 2.49,
+      "end": 3.56,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l14-w03",
+     "zh": "过年",
+     "pinyin": "guònián",
+     "vi": "đón Tết (Năm mới)",
+     "hanViet": "QUÁ NIÊN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 140,
+       "printedPage": 124,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-4",
+      "start": 0.18,
+      "end": 1.52,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l14-w04",
+     "zh": "没意思",
+     "pinyin": "méi yìsi",
+     "vi": "chán; vô vị",
+     "hanViet": "MỘT Ý TỨ",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 140,
+       "printedPage": 124,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-4",
+      "start": 3.06,
+      "end": 4.17,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l14-w05",
+     "zh": "位",
+     "pinyin": "wèi",
+     "vi": "vị (lượng từ tôn trọng cho người)",
+     "hanViet": "VỊ",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 140,
+       "printedPage": 124,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-4",
+      "start": 6.09,
+      "end": 6.95,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l14-w06",
+     "zh": "前面",
+     "pinyin": "qiánmiàn",
+     "vi": "phía trước; đằng trước",
+     "hanViet": "TIỀN DIỆN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 140,
+       "printedPage": 124,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-4",
+      "start": 8.07,
+      "end": 9.3,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l14-w07",
+     "zh": "房子",
+     "pinyin": "fángzi",
+     "vi": "nhà; căn nhà",
+     "hanViet": "PHÒNG TỬ",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 142,
+       "printedPage": 126,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-6",
+      "start": 0.26,
+      "end": 1.4,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l14-w08",
+     "zh": "小孩儿",
+     "pinyin": "xiǎoháir",
+     "vi": "trẻ con; đứa trẻ",
+     "hanViet": "TIỂU HÀI NHI",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 142,
+       "printedPage": 126,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-6",
+      "start": 3.07,
+      "end": 4.41,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l14-w09",
+     "zh": "女孩儿",
+     "pinyin": "nǚháir",
+     "vi": "bé gái; cô gái",
+     "hanViet": "NỮ HÀI NHI",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 142,
+       "printedPage": 126,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-6",
+      "start": 5.9,
+      "end": 7.32,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l14-w10",
+     "zh": "姓",
+     "pinyin": "xìng",
+     "vi": "họ (mang họ)",
+     "hanViet": "TÍNH",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 144,
+       "printedPage": 128,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-8",
+      "start": 0.32,
+      "end": 1.51,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    },
+    {
+     "id": "h2l14-w11",
+     "zh": "眼睛",
+     "pinyin": "yǎnjing",
+     "vi": "mắt; đôi mắt",
+     "hanViet": "NHÃN TINH",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 144,
+       "printedPage": 128,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-8",
+      "start": 3.14,
+      "end": 4.48,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    },
+    {
+     "id": "h2l14-w12",
+     "zh": "跳舞",
+     "pinyin": "tiàowǔ",
+     "vi": "nhảy múa; khiêu vũ",
+     "hanViet": "KHIÊU VŨ",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 144,
+       "printedPage": 128,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l14-8",
+      "start": 5.93,
+      "end": 7.38,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    }
+   ],
+   "prepGroups": [
+    {
+     "id": "h2l14-g1",
+     "dialogueId": "h2l14-text-1",
+     "titleVi": "Từ mới Đoạn 1 · Người đứng dưới lầu",
+     "trackId": "trk-tb2-l14-2",
+     "trackLabelVi": "Track 14-2 · Từ mới Đoạn 1"
+    },
+    {
+     "id": "h2l14-g2",
+     "dialogueId": "h2l14-text-2",
+     "titleVi": "Từ mới Đoạn 2 · Đồng Lạc đến đón Tết cùng",
+     "trackId": "trk-tb2-l14-4",
+     "trackLabelVi": "Track 14-4 · Từ mới Đoạn 2"
+    },
+    {
+     "id": "h2l14-g3",
+     "dialogueId": "h2l14-text-3",
+     "titleVi": "Từ mới Đoạn 3 · Gia đình dưới lầu",
+     "trackId": "trk-tb2-l14-6",
+     "trackLabelVi": "Track 14-6 · Từ mới Đoạn 3"
+    },
+    {
+     "id": "h2l14-g4",
+     "dialogueId": "h2l14-text-4",
+     "titleVi": "Từ mới Đoạn 4 · Nhật ký về Đồng Lạc",
+     "trackId": "trk-tb2-l14-8",
+     "trackLabelVi": "Track 14-8 · Từ mới Đoạn 4"
+    }
+   ],
+   "knowledgePoints": [
+    {
+     "id": "kp-hsk2-l14-cunxian2",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu tồn tại (2): “nơi chốn + động từ + 着 + người / vật”",
+     "explanationVi": "Trợ từ động thái “着” đặt sau động từ có thể tạo thành câu tồn tại: trước động từ là cụm từ chỉ nơi chốn, sau động từ thường là người hoặc sự vật không xác định. Cấu trúc cơ bản: nơi chốn + động từ + 着 + người/sự vật (Textbook tr.123).",
+     "pattern": "Nơi chốn + Động từ + 着 + người / vật",
+     "useWhenVi": "Dùng khi mô tả ở một nơi đang có ai/cái gì: dưới lầu đứng một người, trong tay cầm cốc cà phê, trong phòng học ngồi không ít học sinh.",
+     "positionVi": "Nơi chốn đứng đầu câu, “着” ngay sau động từ, người/vật không xác định đứng cuối câu.",
+     "examples": [
+      {
+       "zh": "你家楼下站着一个人。",
+       "pinyin": "Nǐ jiā lóu xià zhànzhe yí gè rén.",
+       "noteVi": "Dưới lầu nhà cô có một người đang đứng. (ví dụ trong sách, tr.123 — cũng là câu Đoạn 1)"
+      },
+      {
+       "zh": "爸爸手里拿着一杯咖啡。",
+       "pinyin": "Bàba shǒu li názhe yì bēi kāfēi.",
+       "noteVi": "Trong tay bố cầm một cốc cà phê. (ví dụ trong sách, tr.123)"
+      },
+      {
+       "zh": "那间教室里坐着不少学生。",
+       "pinyin": "Nà jiān jiàoshì li zuòzhe bù shǎo xuéshēng.",
+       "noteVi": "Trong phòng học kia ngồi không ít học sinh. (ví dụ trong sách, tr.123)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “dưới lầu đứng một người”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "一个人站着在楼下。",
+        "vi": "người đứng đầu câu — sai mẫu tồn tại"
+       },
+       {
+        "zh": "楼下站着一个人。",
+        "vi": "nơi chốn + động từ + 着 + người — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.123): câu tồn tại đặt nơi chốn trước động từ + 着, người/vật không xác định ở cuối."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 139,
+       "printedPage": 123,
+       "section": "小语讲堂 · 存现句（2）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l14-s1"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l14-duo",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Phó từ mức độ “多” trong câu cảm thán",
+     "explanationVi": "“多” dùng trong câu cảm thán, biểu thị mức độ rất cao (Textbook tr.125).",
+     "pattern": "Chủ ngữ + 多 + tính từ / cụm động từ + 啊！",
+     "useWhenVi": "Dùng khi cảm thán mức độ cao: chán biết bao, tốt biết bao, đẹp biết bao.",
+     "positionVi": "“多” đứng ngay trước tính từ/cụm được cảm thán, cuối câu thường có “啊”.",
+     "examples": [
+      {
+       "zh": "你一个人在这儿多没意思啊！",
+       "pinyin": "Nǐ yí gè rén zài zhèr duō méi yìsi a!",
+       "noteVi": "Em một mình ở đây chán biết bao! (ví dụ trong sách, tr.125 — cũng là câu Đoạn 2)"
+      },
+      {
+       "zh": "我们一起去多好啊！",
+       "pinyin": "Wǒmen yìqǐ qù duō hǎo a!",
+       "noteVi": "Chúng mình cùng đi thì tốt biết bao! (ví dụ trong sách, tr.125)"
+      },
+      {
+       "zh": "多好看啊！买这件吧。",
+       "pinyin": "Duō hǎokàn a! Mǎi zhè jiàn ba.",
+       "noteVi": "Đẹp biết bao! Mua chiếc này đi. (ví dụ trong sách, tr.125)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để cảm thán “đẹp biết bao!”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "好看多啊！",
+        "vi": "多 sau tính từ — sai"
+       },
+       {
+        "zh": "多好看啊！",
+        "vi": "多 + tính từ + 啊 — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.125): “多” đứng trước phần được cảm thán, như “多好看啊”."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 141,
+       "printedPage": 125,
+       "section": "小语讲堂 · 程度副词“多”"
+      }
+     ],
+     "sentenceIds": [
+      "h2l14-s7"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l14-quxiang",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Bổ ngữ xu hướng phức hợp: “上 / 下 / 进 / 出 / 回 / 过 + 来 / 去” và “起来”",
+     "explanationVi": "“上、下、进、出、回、过” kết hợp với “来/去”, cùng với “起来”, đặt sau động từ tạo thành bổ ngữ xu hướng phức hợp, biểu thị hướng của hành động. Khi động từ mang tân ngữ: tân ngữ là danh từ địa điểm thì đặt trước “来/去”; tân ngữ là danh từ sự vật thì đặt trước hay sau “来/去” đều được (Textbook tr.127).",
+     "pattern": "Động từ + 上/下/进/出/回/过 + 来/去 · Động từ + 起来",
+     "useWhenVi": "Dùng khi nói hướng di chuyển: chạy lên, đi lên, đứng dậy, đi ra khỏi phòng học, mua về, tìm ra.",
+     "positionVi": "Bổ ngữ xu hướng đứng ngay sau động từ; tân ngữ địa điểm đứng trước 来/去 （走出教室去）, tân ngữ sự vật đứng trước hoặc sau đều được （买回一些菜来 / 找出来一个本子）.",
+     "examples": [
+      {
+       "zh": "她经常跑上来找我玩。",
+       "pinyin": "Tā jīngcháng pǎo shànglái zhǎo wǒ wán.",
+       "noteVi": "Bé thường chạy lên tìm em chơi. (ví dụ trong sách, tr.127 — cũng là câu Đoạn 3)"
+      },
+      {
+       "zh": "楼不高，我们走上去吧。",
+       "pinyin": "Lóu bù gāo, wǒmen zǒu shàngqù ba.",
+       "noteVi": "Tòa nhà không cao, chúng mình đi bộ lên đi. (ví dụ trong sách, tr.127)"
+      },
+      {
+       "zh": "一听到老师叫他的名字，他就站起来了。",
+       "pinyin": "Yì tīngdào lǎoshī jiào tā de míngzi, tā jiù zhàn qǐlái le.",
+       "noteVi": "Vừa nghe giáo viên gọi tên mình, cậu ấy liền đứng dậy. (ví dụ trong sách, tr.127)"
+      },
+      {
+       "zh": "同学们都走出教室去了。",
+       "pinyin": "Tóngxuémen dōu zǒu chū jiàoshì qù le.",
+       "noteVi": "Các bạn học sinh đều đi ra khỏi phòng học rồi. (ví dụ trong sách, tr.127 — tân ngữ địa điểm trước 去）"
+      },
+      {
+       "zh": "妈妈让我买回一些菜来。",
+       "pinyin": "Māma ràng wǒ mǎi huí yìxiē cài lái.",
+       "noteVi": "Mẹ bảo tôi mua về ít rau. (ví dụ trong sách, tr.127 — tân ngữ sự vật trước 来）"
+      },
+      {
+       "zh": "白家月从书包里找出来一个漂亮的本子。",
+       "pinyin": "Bái Jiāyuè cóng shūbāo li zhǎo chūlái yí gè piàoliang de běnzi.",
+       "noteVi": "Bạch Gia Nguyệt từ trong cặp sách tìm ra một cuốn vở đẹp. (ví dụ trong sách, tr.127 — tân ngữ sự vật sau 来）"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “đi ra khỏi phòng học”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "走出去教室了。",
+        "vi": "tân ngữ địa điểm sau 去 — sai"
+       },
+       {
+        "zh": "走出教室去了。",
+        "vi": "tân ngữ địa điểm trước 去 — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.127): tân ngữ địa điểm đặt trước “来/去”, như “走出教室去了”."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 143,
+       "printedPage": 127,
+       "section": "小语讲堂 · 复合趋向补语"
+      }
+     ],
+     "sentenceIds": [
+      "h2l14-s18"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l14-tip-xihuan-shang",
+     "kind": "grammar",
+     "kindLabel": "Mẹo · 小语助力",
+     "title": "Mẹo ngữ cảnh: “喜欢上” — bắt đầu thích và thích mãi",
+     "explanationVi": "Tiểu Ngữ trợ lực của sách (tr.128) giải thích: “喜欢上” biểu thị bắt đầu thích và cứ thích mãi về sau.",
+     "pattern": "喜欢上 + người / vật",
+     "useWhenVi": "Dùng khi nói bắt đầu có tình cảm/thích một người hay một việc và vẫn tiếp tục thích.",
+     "positionVi": "“上” đứng ngay sau “喜欢”, tân ngữ đứng sau “喜欢上”.",
+     "examples": [
+      {
+       "zh": "从见到我的第一天开始，他就喜欢上我了。",
+       "pinyin": "Cóng jiàndào wǒ de dì-yī tiān kāishǐ, tā jiù xǐhuan shàng wǒ le.",
+       "noteVi": "Từ ngày đầu tiên gặp em, anh ấy đã thích em rồi. (Đoạn 4, Textbook tr.128)"
+      }
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 144,
+       "printedPage": 128,
+       "section": "小语助力 · 喜欢上"
+      }
+     ],
+     "sentenceIds": [
+      "h2l14-s23"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l14-characters",
+     "kind": "foundation-characters",
+     "kindLabel": "Hán tự nền tảng",
+     "title": "Hán tự nền tảng: bộ Mục tự bàng 目字旁 （目） và bộ Lập tự bàng 立字旁 （立）",
+     "explanationVi": "Workbook (tr.131) giới thiệu hai bộ thủ: 目字旁 (mùzìpáng) với chữ ví dụ 眼、睡； và 立字旁 (lìzìpáng) với chữ ví dụ 站. Mẹo của Workbook: “站” vừa là động từ vừa là danh từ, từ loại khác nhau gắn với nghĩa khác nhau (zhàn = đứng; trong 火车站 = ga).",
+     "pattern": "目 + 艮 = 眼 · 目 + 垂 = 睡 · 立 + 占 = 站",
+     "useWhenVi": "Gặp bộ 目 bên trái trong 眼 (mắt) và 睡 (ngủ); gặp bộ 立 bên trái trong 站 (đứng; ga).",
+     "positionVi": "Cả hai bộ đều nằm ở nửa bên trái của chữ: 目 viết 5 nét, 立 viết 5 nét.",
+     "examples": [
+      {
+       "zh": "眼睛",
+       "pinyin": "yǎnjing",
+       "noteVi": "mắt — chữ mẫu 眼 có bộ 目 (Workbook tr.131)"
+      },
+      {
+       "zh": "睡觉",
+       "pinyin": "shuìjiào",
+       "noteVi": "ngủ — chữ mẫu 睡 có bộ 目 (Workbook tr.131)"
+      },
+      {
+       "zh": "站着",
+       "pinyin": "zhànzhe",
+       "noteVi": "đang đứng — chữ mẫu 站 có bộ 立, là động từ (Workbook tr.132)"
+      },
+      {
+       "zh": "火车站",
+       "pinyin": "huǒchēzhàn",
+       "noteVi": "ga tàu hỏa — chữ 站 ở đây là danh từ (Workbook tr.132)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chữ nào sau đây mang bộ 立字旁 （立）?",
+      "stemZh": "选有“立字旁”的字：",
+      "options": [
+       {
+        "zh": "眼",
+        "vi": "目 + 艮 — mang bộ 目字旁"
+       },
+       {
+        "zh": "站",
+        "vi": "立 + 占 — đúng, mang bộ 立字旁"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "站 = 立 + 占 （立字旁）; còn 眼 mang bộ 目字旁 (Workbook tr.131)."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-workbook-pdf",
+       "pdfPage": 138,
+       "printedPage": 131,
+       "section": "汉字 · 目字旁 / 立字旁"
+      }
+     ],
+     "sentenceIds": [],
+     "exerciseIds": []
+    }
+   ],
+   "reader": {
+    "passageId": "reader-hsk2-l14",
+    "titleVi": "Nghe và đọc bốn đoạn của bài",
+    "headingVi": "Bốn đoạn: người đứng dưới lầu — Đồng Lạc đến đón Tết cùng — gia đình người Trung Quốc dưới lầu — nhật ký về bạn trai.",
+    "noteVi": "Mỗi đoạn có track riêng của sách; từ mới của đoạn đọc ở track chẵn ngay sau đó. Câu hỏi in trong sách nằm ngay dưới đoạn theo chuẩn D28.",
+    "sentences": [
+     {
+      "id": "h2l14-s1",
+      "speaker": "Lý Văn",
+      "zh": "王老师，你家楼下站着一个人。",
+      "pinyin": "Wáng lǎoshī, nǐ jiā lóu xià zhànzhe yí gè rén.",
+      "vi": "Cô Vương, dưới lầu nhà cô có một người đang đứng.",
+      "passageId": "h2l14-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 138,
+        "printedPage": 122,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-1",
+       "start": 0.69,
+       "end": 4.07,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s2",
+      "speaker": "Vương Nhất Phi",
+      "zh": "我家楼下？我看看。",
+      "pinyin": "Wǒ jiā lóu xià? Wǒ kànkan.",
+      "vi": "Dưới lầu nhà tôi? Tôi xem thử.",
+      "passageId": "h2l14-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 138,
+        "printedPage": 122,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-1",
+       "start": 5.03,
+       "end": 7.49,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s3",
+      "speaker": "Lý Văn",
+      "zh": "那个人穿着黑色的裤子，手里还拿着一个黑色的包。",
+      "pinyin": "Nàge rén chuānzhe hēisè de kùzi, shǒu li hái názhe yí gè hēisè de bāo.",
+      "vi": "Người đó mặc quần đen, trong tay còn cầm một chiếc túi đen.",
+      "passageId": "h2l14-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 138,
+        "printedPage": 122,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-1",
+       "start": 8.95,
+       "end": 13.73,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s4",
+      "speaker": "Vương Nhất Phi",
+      "zh": "我看见那个人了，他是我男朋友。",
+      "pinyin": "Wǒ kànjiàn nàge rén le, tā shì wǒ nánpéngyou.",
+      "vi": "Tôi nhìn thấy người đó rồi, anh ấy là bạn trai tôi.",
+      "passageId": "h2l14-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 138,
+        "printedPage": 122,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-1",
+       "start": 14.83,
+       "end": 18.43,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s5",
+      "speaker": "Lý Văn",
+      "zh": "那我们快过去吧。",
+      "pinyin": "Nà wǒmen kuài guòqù ba.",
+      "vi": "Vậy chúng ta mau qua đó đi.",
+      "passageId": "h2l14-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 138,
+        "printedPage": 122,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-1",
+       "start": 19.73,
+       "end": 21.93,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s6",
+      "speaker": "Vương Nhất Phi",
+      "zh": "同乐，真是你啊！上次打电话，你说有时间过来看我，没想到这么快就来了！",
+      "pinyin": "Tónglè, zhēn shì nǐ a! Shàng cì dǎ diànhuà, nǐ shuō yǒu shíjiān guòlái kàn wǒ, méi xiǎngdào zhème kuài jiù lái le!",
+      "vi": "Đồng Lạc, đúng là anh thật! Lần trước gọi điện, anh nói có thời gian sẽ qua thăm em, không ngờ nhanh vậy đã đến rồi!",
+      "passageId": "h2l14-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-3",
+       "start": 0.05,
+       "end": 8.93,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s7",
+      "speaker": "Dương Đồng Lạc",
+      "zh": "就要过年了，你一个人在这儿多没意思啊，所以我就早早过来了。",
+      "pinyin": "Jiù yào guònián le, nǐ yí gè rén zài zhèr duō méi yìsi a, suǒyǐ wǒ jiù zǎozǎo guòlái le.",
+      "vi": "Sắp đón Tết rồi, em một mình ở đây chán biết bao, nên anh đã qua sớm.",
+      "passageId": "h2l14-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-3",
+       "start": 9.99,
+       "end": 16.73,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s8",
+      "speaker": "Vương Nhất Phi",
+      "zh": "你能来，我太高兴了！",
+      "pinyin": "Nǐ néng lái, wǒ tài gāoxìng le!",
+      "vi": "Anh đến được, em vui quá!",
+      "passageId": "h2l14-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-3",
+       "start": 17.89,
+       "end": 20.81,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s9",
+      "speaker": "Dương Đồng Lạc",
+      "zh": "一飞，你旁边这位是？",
+      "pinyin": "Yīfēi, nǐ pángbiān zhè wèi shì?",
+      "vi": "Nhất Phi, vị này bên cạnh em là?",
+      "passageId": "h2l14-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-3",
+       "start": 22.15,
+       "end": 24.91,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s10",
+      "speaker": "Vương Nhất Phi",
+      "zh": "同乐，这是李文，他在我们学校学医。李文，这是我男朋友杨同乐。",
+      "pinyin": "Tónglè, zhè shì Lǐ Wén, tā zài wǒmen xuéxiào xué yī. Lǐ Wén, zhè shì wǒ nánpéngyou Yáng Tónglè.",
+      "vi": "Đồng Lạc, đây là Lý Văn, cậu ấy học y ở trường em. Lý Văn, đây là bạn trai tôi Dương Đồng Lạc.",
+      "passageId": "h2l14-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-3",
+       "start": 26.05,
+       "end": 34.99,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s11",
+      "speaker": "Dương Đồng Lạc",
+      "zh": "李文，很高兴认识你！",
+      "pinyin": "Lǐ Wén, hěn gāoxìng rènshi nǐ!",
+      "vi": "Lý Văn, rất vui được quen cậu!",
+      "passageId": "h2l14-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-3",
+       "start": 36.21,
+       "end": 38.97,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s12",
+      "speaker": "Lý Văn",
+      "zh": "认识你我也高兴！我家就在前面那个楼，有时间来玩。",
+      "pinyin": "Rènshi nǐ wǒ yě gāoxìng! Wǒ jiā jiù zài qiánmiàn nàge lóu, yǒu shíjiān lái wán.",
+      "vi": "Quen anh tôi cũng vui! Nhà tôi ở tòa nhà phía trước kia, có thời gian đến chơi nhé.",
+      "passageId": "h2l14-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-3",
+       "start": 39.77,
+       "end": 45.73,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s13",
+      "speaker": "Dương Đồng Lạc",
+      "zh": "一飞，你住的房子真不错，很大，离学校也不远。",
+      "pinyin": "Yīfēi, nǐ zhù de fángzi zhēn búcuò, hěn dà, lí xuéxiào yě bù yuǎn.",
+      "vi": "Nhất Phi, căn nhà em ở thật không tệ, rất rộng, cách trường cũng không xa.",
+      "passageId": "h2l14-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-5",
+       "start": 0.05,
+       "end": 5.91,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s14",
+      "speaker": "Vương Nhất Phi",
+      "zh": "是啊！我楼下还住着一家中国人，他们人很好。",
+      "pinyin": "Shì a! Wǒ lóu xià hái zhùzhe yì jiā Zhōngguó rén, tāmen rén hěn hǎo.",
+      "vi": "Đúng vậy! Dưới lầu em còn có một gia đình người Trung Quốc ở, họ rất tốt.",
+      "passageId": "h2l14-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-5",
+       "start": 6.33,
+       "end": 11.39,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s15",
+      "speaker": "Dương Đồng Lạc",
+      "zh": "这样你有事情就可以找他们帮忙。",
+      "pinyin": "Zhèyàng nǐ yǒu shìqing jiù kěyǐ zhǎo tāmen bāngmáng.",
+      "vi": "Như vậy em có việc là có thể nhờ họ giúp đỡ.",
+      "passageId": "h2l14-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-5",
+       "start": 12.33,
+       "end": 15.93,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s16",
+      "speaker": "Vương Nhất Phi",
+      "zh": "对，我也帮他们家的小孩儿学中文。",
+      "pinyin": "Duì, wǒ yě bāng tāmen jiā de xiǎoháir xué Zhōngwén.",
+      "vi": "Đúng, em cũng giúp đứa trẻ nhà họ học tiếng Trung.",
+      "passageId": "h2l14-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-5",
+       "start": 16.53,
+       "end": 20.23,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s17",
+      "speaker": "Dương Đồng Lạc",
+      "zh": "我记得你跟我说过，是个女孩儿，学得也很好。",
+      "pinyin": "Wǒ jìde nǐ gēn wǒ shuōguo, shì gè nǚháir, xué de yě hěn hǎo.",
+      "vi": "Anh nhớ em từng nói với anh, là một bé gái, học cũng rất tốt.",
+      "passageId": "h2l14-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-5",
+       "start": 21.33,
+       "end": 26.37,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s18",
+      "speaker": "Vương Nhất Phi",
+      "zh": "没错，她经常跑上来找我玩。",
+      "pinyin": "Méi cuò, tā jīngcháng pǎo shànglái zhǎo wǒ wán.",
+      "vi": "Không sai, bé thường chạy lên tìm em chơi.",
+      "passageId": "h2l14-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-5",
+       "start": 27.11,
+       "end": 30.45,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s19",
+      "speaker": "Dương Đồng Lạc",
+      "zh": "你问问他们什么时候有时间，我请他们吃个饭。",
+      "pinyin": "Nǐ wènwen tāmen shénme shíhou yǒu shíjiān, wǒ qǐng tāmen chī gè fàn.",
+      "vi": "Em hỏi họ khi nào có thời gian, anh mời họ ăn một bữa.",
+      "passageId": "h2l14-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-5",
+       "start": 31.31,
+       "end": 36.19,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s20",
+      "speaker": "Vương Nhất Phi (nhật ký)",
+      "zh": "我男朋友姓杨，叫杨同乐。",
+      "pinyin": "Wǒ nánpéngyou xìng Yáng, jiào Yáng Tónglè.",
+      "vi": "Bạn trai tôi họ Dương, tên là Dương Đồng Lạc.",
+      "passageId": "h2l14-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-7",
+       "start": 0.75,
+       "end": 4.69,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s21",
+      "speaker": "Vương Nhất Phi (nhật ký)",
+      "zh": "他高个子、大眼睛，唱歌唱得很好，跳舞跳得也不错。",
+      "pinyin": "Tā gāo gèzi, dà yǎnjing, chànggē chàng de hěn hǎo, tiàowǔ tiào de yě búcuò.",
+      "vi": "Anh ấy vóc dáng cao, mắt to, hát rất hay, nhảy múa cũng không tệ.",
+      "passageId": "h2l14-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-7",
+       "start": 5.15,
+       "end": 12.03,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s22",
+      "speaker": "Vương Nhất Phi (nhật ký)",
+      "zh": "他和我姐姐一起工作，是姐姐介绍我们认识的。",
+      "pinyin": "Tā hé wǒ jiějie yìqǐ gōngzuò, shì jiějie jièshào wǒmen rènshi de.",
+      "vi": "Anh ấy làm việc cùng chị gái tôi, là chị giới thiệu chúng tôi quen nhau.",
+      "passageId": "h2l14-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-7",
+       "start": 12.71,
+       "end": 17.69,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l14-s23",
+      "speaker": "Vương Nhất Phi (nhật ký)",
+      "zh": "他告诉我，从见到我的第一天开始，他就喜欢上我了。",
+      "pinyin": "Tā gàosu wǒ, cóng jiàndào wǒ de dì-yī tiān kāishǐ, tā jiù xǐhuan shàng wǒ le.",
+      "vi": "Anh ấy nói với tôi, từ ngày đầu tiên gặp tôi, anh ấy đã thích tôi rồi.",
+      "passageId": "h2l14-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l14-7",
+       "start": 18.51,
+       "end": 24.93,
+       "status": "asr-draft"
+      }
+     }
+    ],
+    "vocab": [],
+    "audioTracks": [
+     {
+      "id": "trk-tb2-l14-1",
+      "label": "Track 14-1 · Đoạn 1 (người đứng dưới lầu)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-1.mp3",
+      "durationSec": 22.66,
+      "bookRef": "Textbook HSK 2 track 14-1",
+      "segments": [
+       {
+        "sentenceId": "h2l14-s1",
+        "start": 0.69,
+        "end": 4.07,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s2",
+        "start": 5.03,
+        "end": 7.49,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s3",
+        "start": 8.95,
+        "end": 13.73,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s4",
+        "start": 14.83,
+        "end": 18.43,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s5",
+        "start": 19.73,
+        "end": 21.93,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l14-2",
+      "label": "Track 14-2 · Từ mới Đoạn 1",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-2.mp3",
+      "durationSec": 5.02,
+      "bookRef": "Textbook HSK 2 track 14-2",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l14-3",
+      "label": "Track 14-3 · Đoạn 2 (Đồng Lạc đến đón Tết cùng)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-3.mp3",
+      "durationSec": 46.49,
+      "bookRef": "Textbook HSK 2 track 14-3",
+      "segments": [
+       {
+        "sentenceId": "h2l14-s6",
+        "start": 0.05,
+        "end": 8.93,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s7",
+        "start": 9.99,
+        "end": 16.73,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s8",
+        "start": 17.89,
+        "end": 20.81,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s9",
+        "start": 22.15,
+        "end": 24.91,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s10",
+        "start": 26.05,
+        "end": 34.99,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s11",
+        "start": 36.21,
+        "end": 38.97,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s12",
+        "start": 39.77,
+        "end": 45.73,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l14-4",
+      "label": "Track 14-4 · Từ mới Đoạn 2",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-4.mp3",
+      "durationSec": 11.67,
+      "bookRef": "Textbook HSK 2 track 14-4",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l14-5",
+      "label": "Track 14-5 · Đoạn 3 (gia đình dưới lầu)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-5.mp3",
+      "durationSec": 36.87,
+      "bookRef": "Textbook HSK 2 track 14-5",
+      "segments": [
+       {
+        "sentenceId": "h2l14-s13",
+        "start": 0.05,
+        "end": 5.91,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s14",
+        "start": 6.33,
+        "end": 11.39,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s15",
+        "start": 12.33,
+        "end": 15.93,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s16",
+        "start": 16.53,
+        "end": 20.23,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s17",
+        "start": 21.33,
+        "end": 26.37,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s18",
+        "start": 27.11,
+        "end": 30.45,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s19",
+        "start": 31.31,
+        "end": 36.19,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l14-6",
+      "label": "Track 14-6 · Từ mới Đoạn 3",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-6.mp3",
+      "durationSec": 8.93,
+      "bookRef": "Textbook HSK 2 track 14-6",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l14-7",
+      "label": "Track 14-7 · Đoạn 4 (nhật ký của Vương Nhất Phi)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-7.mp3",
+      "durationSec": 26.43,
+      "bookRef": "Textbook HSK 2 track 14-7",
+      "segments": [
+       {
+        "sentenceId": "h2l14-s20",
+        "start": 0.75,
+        "end": 4.69,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s21",
+        "start": 5.15,
+        "end": 12.03,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s22",
+        "start": 12.71,
+        "end": 17.69,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l14-s23",
+        "start": 18.51,
+        "end": 24.93,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l14-8",
+      "label": "Track 14-8 · Từ mới Đoạn 4",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-14/14-8.mp3",
+      "durationSec": 8.93,
+      "bookRef": "Textbook HSK 2 track 14-8",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-wb2-l14-1",
+      "label": "Track Workbook 14-1 · 模拟测练 phần Nghe (câu 1–10)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-workbook/lesson-14/14-1.mp3",
+      "durationSec": 565.82,
+      "bookRef": "Workbook HSK 2 track 14-1",
+      "segmentsStatus": "unverified"
+     }
+    ],
+    "passages": [
+     {
+      "id": "h2l14-text-1",
+      "title": "课文 1 · Người đứng dưới lầu nhà cô Vương",
+      "context": "Trên đường về nhà, Lý Văn và Vương Nhất Phi vừa đi vừa trò chuyện (Textbook tr.122).",
+      "audioTrackId": "trk-tb2-l14-1",
+      "sentenceIds": [
+       "h2l14-s1",
+       "h2l14-s2",
+       "h2l14-s3",
+       "h2l14-s4",
+       "h2l14-s5"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 138,
+        "printedPage": 122,
+        "section": "课文 1"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l14-text1-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (in trong sách, Textbook tr.122, track 14-1): Lý Văn nhìn thấy ở đâu có một người?",
+        "promptZh": "李文看见哪儿有一个人？",
+        "promptPinyin": "Lǐ Wén kànjiàn nǎr yǒu yí gè rén?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "教室外面",
+          "pinyin": "jiàoshì wàimiàn",
+          "vi": "ngoài phòng học"
+         },
+         {
+          "id": "2",
+          "zh": "王一飞家里",
+          "pinyin": "Wáng Yīfēi jiā li",
+          "vi": "trong nhà Vương Nhất Phi"
+         },
+         {
+          "id": "3",
+          "zh": "王一飞家楼下",
+          "pinyin": "Wáng Yīfēi jiā lóu xià",
+          "vi": "dưới lầu nhà Vương Nhất Phi"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.122. Đáp án C 王一飞家楼下： Lý Văn nói “你家楼下站着一个人” (Đoạn 1, câu 1).",
+        "grammarIds": [
+         "kp-hsk2-l14-cunxian2"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 138,
+          "printedPage": 122,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-1",
+         "start": 0.69,
+         "end": 4.07,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l14-text1-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (Textbook tr.122): Người đó trong tay cầm cái gì?",
+        "promptZh": "那个人手里拿着什么？",
+        "promptPinyin": "Nàge rén shǒu li názhe shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "黑色的包",
+          "pinyin": "hēisè de bāo",
+          "vi": "chiếc túi đen"
+         },
+         {
+          "id": "2",
+          "zh": "黑色的裤子",
+          "pinyin": "hēisè de kùzi",
+          "vi": "chiếc quần đen"
+         },
+         {
+          "id": "3",
+          "zh": "黑色的本子",
+          "pinyin": "hēisè de běnzi",
+          "vi": "cuốn vở đen"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 黑色的包： Lý Văn nói “手里还拿着一个黑色的包” (Đoạn 1, câu 3); quần đen là mặc trên người, không phải cầm trong tay.",
+        "grammarIds": [
+         "kp-hsk2-l14-cunxian2"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 138,
+          "printedPage": 122,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-1",
+         "start": 8.95,
+         "end": 13.73,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l14-text-2",
+      "title": "课文 2 · Đồng Lạc đến đón Tết cùng",
+      "context": "Dưới lầu, Vương Nhất Phi gặp Dương Đồng Lạc (Textbook tr.123–124).",
+      "audioTrackId": "trk-tb2-l14-3",
+      "sentenceIds": [
+       "h2l14-s6",
+       "h2l14-s7",
+       "h2l14-s8",
+       "h2l14-s9",
+       "h2l14-s10",
+       "h2l14-s11",
+       "h2l14-s12"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 140,
+        "printedPage": 124,
+        "section": "课文 2"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l14-text2-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.123, track 14-3): Vì sao Dương Đồng Lạc đến tìm Vương Nhất Phi?",
+        "promptZh": "杨同乐为什么来找王一飞？",
+        "promptPinyin": "Yáng Tónglè wèi shénme lái zhǎo Wáng Yīfēi?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "跟她一起过年",
+          "pinyin": "gēn tā yìqǐ guònián",
+          "vi": "cùng cô ấy đón Tết"
+         },
+         {
+          "id": "2",
+          "zh": "来见她的朋友",
+          "pinyin": "lái jiàn tā de péngyou",
+          "vi": "đến gặp bạn của cô ấy"
+         },
+         {
+          "id": "3",
+          "zh": "送给她新年礼物",
+          "pinyin": "sòng gěi tā xīnnián lǐwù",
+          "vi": "tặng cô ấy quà năm mới"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 跟她一起过年： Đồng Lạc nói “就要过年了，你一个人在这儿多没意思啊，所以我就早早过来了” (Đoạn 2, câu 7).",
+        "grammarIds": [
+         "kp-hsk2-l14-duo"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 139,
+          "printedPage": 123,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-3",
+         "start": 9.99,
+         "end": 16.73,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l14-text2-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.123): Lý Văn ở đâu?",
+        "promptZh": "李文住在哪儿？",
+        "promptPinyin": "Lǐ Wén zhù zài nǎr?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "这个楼",
+          "pinyin": "zhège lóu",
+          "vi": "tòa nhà này"
+         },
+         {
+          "id": "2",
+          "zh": "前面那个楼",
+          "pinyin": "qiánmiàn nàge lóu",
+          "vi": "tòa nhà phía trước kia"
+         },
+         {
+          "id": "3",
+          "zh": "旁边那个楼",
+          "pinyin": "pángbiān nàge lóu",
+          "vi": "tòa nhà bên cạnh kia"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án B 前面那个楼： Lý Văn nói “我家就在前面那个楼” (Đoạn 2, câu 12).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 139,
+          "printedPage": 123,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-3",
+         "start": 39.77,
+         "end": 45.73,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l14-text-3",
+      "title": "课文 3 · Gia đình người Trung Quốc dưới lầu",
+      "context": "Trong nhà Vương Nhất Phi, Vương Nhất Phi và Dương Đồng Lạc trò chuyện ở phòng khách (Textbook tr.125–126).",
+      "audioTrackId": "trk-tb2-l14-5",
+      "sentenceIds": [
+       "h2l14-s13",
+       "h2l14-s14",
+       "h2l14-s15",
+       "h2l14-s16",
+       "h2l14-s17",
+       "h2l14-s18",
+       "h2l14-s19"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 142,
+        "printedPage": 126,
+        "section": "课文 3"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l14-text3-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.125, track 14-5): Căn nhà của Vương Nhất Phi thế nào?",
+        "promptZh": "王一飞的房子怎么样？",
+        "promptPinyin": "Wáng Yīfēi de fángzi zěnmeyàng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "很不错",
+          "pinyin": "hěn búcuò",
+          "vi": "rất không tệ"
+         },
+         {
+          "id": "2",
+          "zh": "不太大",
+          "pinyin": "bú tài dà",
+          "vi": "không lớn lắm"
+         },
+         {
+          "id": "3",
+          "zh": "离学校不近",
+          "pinyin": "lí xuéxiào bú jìn",
+          "vi": "cách trường không gần"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 很不错： Đồng Lạc nói “你住的房子真不错，很大，离学校也不远” (Đoạn 3, câu 13).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 141,
+          "printedPage": 125,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-5",
+         "start": 0.05,
+         "end": 5.91,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l14-text3-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.125): Vương Nhất Phi dạy đứa trẻ dưới lầu làm gì?",
+        "promptZh": "王一飞教楼下的小孩儿做什么？",
+        "promptPinyin": "Wáng Yīfēi jiāo lóu xià de xiǎoháir zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "打篮球",
+          "pinyin": "dǎ lánqiú",
+          "vi": "chơi bóng rổ"
+         },
+         {
+          "id": "2",
+          "zh": "学中文",
+          "pinyin": "xué Zhōngwén",
+          "vi": "học tiếng Trung"
+         },
+         {
+          "id": "3",
+          "zh": "做中国菜",
+          "pinyin": "zuò Zhōngguó cài",
+          "vi": "làm món ăn Trung Quốc"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án B 学中文： cô Nhất Phi nói “我也帮他们家的小孩儿学中文” (Đoạn 3, câu 16).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 141,
+          "printedPage": 125,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-5",
+         "start": 16.53,
+         "end": 20.23,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l14-text-4",
+      "title": "课文 4 · Nhật ký về bạn trai Đồng Lạc",
+      "context": "Trong phòng, Vương Nhất Phi đang viết nhật ký (Textbook tr.127–128).",
+      "audioTrackId": "trk-tb2-l14-7",
+      "sentenceIds": [
+       "h2l14-s20",
+       "h2l14-s21",
+       "h2l14-s22",
+       "h2l14-s23"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "课文 4"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l14-text4-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.127, track 14-7): Vương Nhất Phi rất thích hát và nhảy múa.",
+        "promptZh": "王一飞很喜欢唱歌跳舞。",
+        "promptPinyin": "Wáng Yīfēi hěn xǐhuan chànggē tiàowǔ.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "SAI: nhật ký nói Đồng Lạc hát hay, nhảy múa cũng không tệ — “唱歌唱得很好，跳舞跳得也不错” là nói về anh ấy (Đoạn 4, câu 21).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 143,
+          "printedPage": 127,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-7",
+         "start": 5.15,
+         "end": 12.03,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l14-text4-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.127): Vương Nhất Phi quen chị gái của Dương Đồng Lạc.",
+        "promptZh": "王一飞认识杨同乐的姐姐。",
+        "promptPinyin": "Wáng Yīfēi rènshi Yáng Tónglè de jiějie.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "SAI: nhật ký viết Đồng Lạc làm việc cùng chị gái của Vương Nhất Phi, chị ấy giới thiệu hai người quen nhau (Đoạn 4, câu 22).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 143,
+          "printedPage": 127,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-7",
+         "start": 12.71,
+         "end": 17.69,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l14-text4-3",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.128): Dương Đồng Lạc làm việc cùng ai?",
+        "promptZh": "杨同乐跟谁一起工作？",
+        "promptPinyin": "Yáng Tónglè gēn shéi yìqǐ gōngzuò?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "王一飞",
+          "pinyin": "Wáng Yīfēi",
+          "vi": "Vương Nhất Phi"
+         },
+         {
+          "id": "2",
+          "zh": "王一飞的姐姐",
+          "pinyin": "Wáng Yīfēi de jiějie",
+          "vi": "chị gái của Vương Nhất Phi"
+         },
+         {
+          "id": "3",
+          "zh": "王一飞的朋友",
+          "pinyin": "Wáng Yīfēi de péngyou",
+          "vi": "bạn của Vương Nhất Phi"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án B 王一飞的姐姐： nhật ký viết “他和我姐姐一起工作” (Đoạn 4, câu 22).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 144,
+          "printedPage": 128,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-7",
+         "start": 12.71,
+         "end": 17.69,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l14-text4-4",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.128): Ai giới thiệu Vương Nhất Phi và Dương Đồng Lạc quen nhau?",
+        "promptZh": "是谁介绍王一飞和杨同乐认识的？",
+        "promptPinyin": "Shì shéi jièshào Wáng Yīfēi hé Yáng Tónglè rènshi de?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "他们的朋友",
+          "pinyin": "tāmen de péngyou",
+          "vi": "bạn của họ"
+         },
+         {
+          "id": "2",
+          "zh": "王一飞的姐姐",
+          "pinyin": "Wáng Yīfēi de jiějie",
+          "vi": "chị gái của Vương Nhất Phi"
+         },
+         {
+          "id": "3",
+          "zh": "杨同乐的姐姐",
+          "pinyin": "Yáng Tónglè de jiějie",
+          "vi": "chị gái của Dương Đồng Lạc"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án B 王一飞的姐姐： nhật ký viết “是姐姐介绍我们认识的” (Đoạn 4, câu 22).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 144,
+          "printedPage": 128,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l14-7",
+         "start": 12.71,
+         "end": 17.69,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exerciseSet": {
+    "id": "exercises-hsk2-l14-main",
+    "title": "Luyện tập chính · Bài 14",
+    "items": [
+     {
+      "id": "tb2l14-warm-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.121): chọn HÌNH đúng cho từ “包” (túi xách).",
+      "promptZh": "包",
+      "promptPinyin": "bāo",
+      "options": [
+       {
+        "id": "1",
+        "zh": "包",
+        "pinyin": "bāo",
+        "vi": "túi xách",
+        "image": "assets/hsk2-lesson-14/warm-bag.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "女孩儿",
+        "pinyin": "nǚháir",
+        "vi": "bé gái",
+        "image": "assets/hsk2-lesson-14/warm-girl.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa",
+        "image": "assets/hsk2-lesson-14/warm-ballet.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt",
+        "image": "assets/hsk2-lesson-14/warm-eye.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.121: 4 hình lần lượt là vũ công ba lê / mắt cận cảnh / bé gái / túi xách đen; 4 từ in dưới hình là A 包 B 女孩儿 C 跳舞 D 眼睛. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 137,
+        "printedPage": 121,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-warm-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.121): chọn HÌNH đúng cho từ “女孩儿” (bé gái).",
+      "promptZh": "女孩儿",
+      "promptPinyin": "nǚháir",
+      "options": [
+       {
+        "id": "1",
+        "zh": "包",
+        "pinyin": "bāo",
+        "vi": "túi xách",
+        "image": "assets/hsk2-lesson-14/warm-bag.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "女孩儿",
+        "pinyin": "nǚháir",
+        "vi": "bé gái",
+        "image": "assets/hsk2-lesson-14/warm-girl.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa",
+        "image": "assets/hsk2-lesson-14/warm-ballet.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt",
+        "image": "assets/hsk2-lesson-14/warm-eye.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.121: 4 hình lần lượt là vũ công ba lê / mắt cận cảnh / bé gái / túi xách đen; 4 từ in dưới hình là A 包 B 女孩儿 C 跳舞 D 眼睛. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 137,
+        "printedPage": 121,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-warm-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.121): chọn HÌNH đúng cho từ “跳舞” (nhảy múa).",
+      "promptZh": "跳舞",
+      "promptPinyin": "tiàowǔ",
+      "options": [
+       {
+        "id": "1",
+        "zh": "包",
+        "pinyin": "bāo",
+        "vi": "túi xách",
+        "image": "assets/hsk2-lesson-14/warm-bag.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "女孩儿",
+        "pinyin": "nǚháir",
+        "vi": "bé gái",
+        "image": "assets/hsk2-lesson-14/warm-girl.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa",
+        "image": "assets/hsk2-lesson-14/warm-ballet.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt",
+        "image": "assets/hsk2-lesson-14/warm-eye.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.121: 4 hình lần lượt là vũ công ba lê / mắt cận cảnh / bé gái / túi xách đen; 4 từ in dưới hình là A 包 B 女孩儿 C 跳舞 D 眼睛. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 137,
+        "printedPage": 121,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-warm-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.121): chọn HÌNH đúng cho từ “眼睛” (mắt).",
+      "promptZh": "眼睛",
+      "promptPinyin": "yǎnjing",
+      "options": [
+       {
+        "id": "1",
+        "zh": "包",
+        "pinyin": "bāo",
+        "vi": "túi xách",
+        "image": "assets/hsk2-lesson-14/warm-bag.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "女孩儿",
+        "pinyin": "nǚháir",
+        "vi": "bé gái",
+        "image": "assets/hsk2-lesson-14/warm-girl.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa",
+        "image": "assets/hsk2-lesson-14/warm-ballet.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt",
+        "image": "assets/hsk2-lesson-14/warm-eye.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.121: 4 hình lần lượt là vũ công ba lê / mắt cận cảnh / bé gái / túi xách đen; 4 từ in dưới hình là A 包 B 女孩儿 C 跳舞 D 眼睛. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 137,
+        "printedPage": 121,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-fill-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.128–129): chọn từ trong khung A 位 / B 过年 / C 跳舞 / D 姓 / E 眼睛 để điền vào chỗ trống.",
+      "promptZh": "他儿子的（）大大的，很漂亮。",
+      "promptPinyin": "Tā érzi de ( ) dàdà de, hěn piàoliang.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "位",
+        "pinyin": "wèi",
+        "vi": "vị (lượng từ)"
+       },
+       {
+        "id": "2",
+        "zh": "过年",
+        "pinyin": "guònián",
+        "vi": "đón Tết"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa"
+       },
+       {
+        "id": "4",
+        "zh": "姓",
+        "pinyin": "xìng",
+        "vi": "họ"
+       },
+       {
+        "id": "5",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt"
+       }
+      ],
+      "answer": "5",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.128–129. Đáp án: “他儿子的眼睛大大的” — mắt con trai anh ấy to to, rất đẹp; đáp án E 眼睛.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-fill-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.128–129): chọn từ trong khung A 位 / B 过年 / C 跳舞 / D 姓 / E 眼睛 để điền vào chỗ trống.",
+      "promptZh": "他已经几年没回国了，今年想回国（）。",
+      "promptPinyin": "Tā yǐjīng jǐ nián méi huí guó le, jīnnián xiǎng huí guó ( ).",
+      "options": [
+       {
+        "id": "1",
+        "zh": "位",
+        "pinyin": "wèi",
+        "vi": "vị (lượng từ)"
+       },
+       {
+        "id": "2",
+        "zh": "过年",
+        "pinyin": "guònián",
+        "vi": "đón Tết"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa"
+       },
+       {
+        "id": "4",
+        "zh": "姓",
+        "pinyin": "xìng",
+        "vi": "họ"
+       },
+       {
+        "id": "5",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.128–129. Đáp án: “今年想回国过年” — năm nay muốn về nước đón Tết; đáp án B 过年.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-fill-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.128–129): chọn từ trong khung A 位 / B 过年 / C 跳舞 / D 姓 / E 眼睛 để điền vào chỗ trống.",
+      "promptZh": "我从小就跟老师学（），学了十多年了。",
+      "promptPinyin": "Wǒ cóngxiǎo jiù gēn lǎoshī xué ( ), xuéle shí duō nián le.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "位",
+        "pinyin": "wèi",
+        "vi": "vị (lượng từ)"
+       },
+       {
+        "id": "2",
+        "zh": "过年",
+        "pinyin": "guònián",
+        "vi": "đón Tết"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa"
+       },
+       {
+        "id": "4",
+        "zh": "姓",
+        "pinyin": "xìng",
+        "vi": "họ"
+       },
+       {
+        "id": "5",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.128–129. Đáp án: “跟老师学跳舞” — học nhảy múa với giáo viên; đáp án C 跳舞.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-fill-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.128–129): chọn từ trong khung A 位 / B 过年 / C 跳舞 / D 姓 / E 眼睛 để điền vào chỗ trống.",
+      "promptZh": "请你介绍一下自己。——我（）李，叫李明，是从上海来的。",
+      "promptPinyin": "Qǐng nǐ jièshào yíxià zìjǐ. —— Wǒ ( ) Lǐ, jiào Lǐ Míng, shì cóng Shànghǎi lái de.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "位",
+        "pinyin": "wèi",
+        "vi": "vị (lượng từ)"
+       },
+       {
+        "id": "2",
+        "zh": "过年",
+        "pinyin": "guònián",
+        "vi": "đón Tết"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa"
+       },
+       {
+        "id": "4",
+        "zh": "姓",
+        "pinyin": "xìng",
+        "vi": "họ"
+       },
+       {
+        "id": "5",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.128–129. Đáp án: “我姓李，叫李明” — tôi họ Lý, tên Lý Minh; đáp án D 姓.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 144,
+        "printedPage": 128,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l14-fill-5",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.128–129): chọn từ trong khung A 位 / B 过年 / C 跳舞 / D 姓 / E 眼睛 để điền vào chỗ trống.",
+      "promptZh": "您好！请问，就您一（）吗？——还有个朋友，他一来我们就点菜。",
+      "promptPinyin": "Nín hǎo! Qǐngwèn, jiù nín yí ( ) ma? —— Hái yǒu gè péngyou, tā yì lái wǒmen jiù diǎn cài.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "位",
+        "pinyin": "wèi",
+        "vi": "vị (lượng từ)"
+       },
+       {
+        "id": "2",
+        "zh": "过年",
+        "pinyin": "guònián",
+        "vi": "đón Tết"
+       },
+       {
+        "id": "3",
+        "zh": "跳舞",
+        "pinyin": "tiàowǔ",
+        "vi": "nhảy múa"
+       },
+       {
+        "id": "4",
+        "zh": "姓",
+        "pinyin": "xìng",
+        "vi": "họ"
+       },
+       {
+        "id": "5",
+        "zh": "眼睛",
+        "pinyin": "yǎnjing",
+        "vi": "mắt"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.128–129. Đáp án: “就您一位吗” — chỉ một vị thôi ạ (lượng từ tôn trọng); đáp án A 位.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 145,
+        "printedPage": 129,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "wb2l14-ext-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.132, 字词拓展 · 做一做）: chọn từ ghép 女生 / 楼前 / 钱包 để hoàn thành câu.",
+      "promptZh": "你们班有多少个（）？",
+      "promptPinyin": "Nǐmen bān yǒu duōshao gè ( )?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "女生",
+        "pinyin": "nǚshēng",
+        "vi": "học sinh nữ"
+       },
+       {
+        "id": "2",
+        "zh": "楼前",
+        "pinyin": "lóu qián",
+        "vi": "trước tòa nhà"
+       },
+       {
+        "id": "3",
+        "zh": "钱包",
+        "pinyin": "qiánbāo",
+        "vi": "ví tiền"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“你们班有多少个女生” — lớp các bạn có bao nhiêu học sinh nữ; đáp án 女生 (Workbook tr.132, 做一做 1).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 139,
+        "printedPage": 132,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l14-ext-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.132, 字词拓展 · 做一做）: chọn từ ghép 女生 / 楼前 / 钱包 để hoàn thành câu.",
+      "promptZh": "你看见我的（）了吗？",
+      "promptPinyin": "Nǐ kànjiàn wǒ de ( ) le ma?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "女生",
+        "pinyin": "nǚshēng",
+        "vi": "học sinh nữ"
+       },
+       {
+        "id": "2",
+        "zh": "楼前",
+        "pinyin": "lóu qián",
+        "vi": "trước tòa nhà"
+       },
+       {
+        "id": "3",
+        "zh": "钱包",
+        "pinyin": "qiánbāo",
+        "vi": "ví tiền"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“你看见我的钱包了吗” — bạn có thấy ví tiền của tôi không; đáp án 钱包 (Workbook tr.132, 做一做 2).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 139,
+        "printedPage": 132,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l14-ext-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.132, 字词拓展 · 做一做）: chọn từ ghép 女生 / 楼前 / 钱包 để hoàn thành câu.",
+      "promptZh": "你看，（）站着一个人，手里还拿着花。是来找你的吗？",
+      "promptPinyin": "Nǐ kàn, ( ) zhànzhe yí gè rén, shǒu li hái názhe huā. Shì lái zhǎo nǐ de ma?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "女生",
+        "pinyin": "nǚshēng",
+        "vi": "học sinh nữ"
+       },
+       {
+        "id": "2",
+        "zh": "楼前",
+        "pinyin": "lóu qián",
+        "vi": "trước tòa nhà"
+       },
+       {
+        "id": "3",
+        "zh": "钱包",
+        "pinyin": "qiánbāo",
+        "vi": "ví tiền"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“楼前站着一个人” — trước tòa nhà có một người đang đứng; đáp án 楼前 (Workbook tr.132, 做一做 3).",
+      "grammarIds": [
+       "kp-hsk2-l14-cunxian2"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 139,
+        "printedPage": 132,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     }
+    ]
+   },
+   "selfCheckTasks": [
+    {
+     "id": "st-h2l14-01",
+     "kind": "speaking",
+     "titleVi": "Hoạt động lớp: xem nhà giúp bạn theo cặp (Textbook tr.129)",
+     "instructionVi": "Làm việc theo cặp như hoạt động lớp ở Textbook tr.129: mô phỏng tình huống giúp bạn xem nhà, nói cho nhau ưu điểm, nhược điểm của căn nhà, cố gắng dùng từ mới và ngữ pháp của bài (mẫu của Tiểu Ngữ: “A：你帮我看看，这个房子怎么样？ B：不错，房子很大，还有两个洗手间。……”）. Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "A：你帮我看看，这个房子怎么样？",
+      "B：不错，房子很大，还有两个洗手间。",
+      "A：楼下住着什么人？前面有商店吗？"
+     ],
+     "draftPromptVi": "Gợi ý: viết nháp 5–6 lượt thoại (hỏi nhà thế nào, khen/chê bằng “多…啊”, hỏi dưới lầu/phía trước có gì bằng câu tồn tại).",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 145,
+       "printedPage": 129,
+       "section": "课堂活动 · 双人活动"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l14-02",
+     "kind": "speaking",
+     "titleVi": "Nhìn hình, hoàn thành câu (Textbook tr.129)",
+     "instructionVi": "Dùng từ mới và điểm ngôn ngữ của bài để hoàn thành 4 câu dưới mỗi hình như bài tập mô tả hình ở Textbook tr.129. Nói to câu hoàn chỉnh rồi tự đối chiếu gợi ý trong caption từng hình. Đây là bài tự luyện, app không chấm tự động.",
+     "prompts": [
+      "上课前，她______给大家唱了个歌。",
+      "跟好朋友一起玩，他______高兴啊！",
+      "他的本子上______一个房子。",
+      "房子______站着几个人。"
+     ],
+     "promptImages": [
+      {
+       "src": "assets/hsk2-lesson-14/desc-singing-girl.webp",
+       "alt": "Tranh vẽ minh họa: bé gái đứng hát trước lớp học",
+       "captionVi": "Tranh vẽ lại (Textbook tr.129, hình 1): bé gái hát trước lớp — gợi ý đáp án: 站起来 （上课前，她站起来给大家唱了个歌).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 145,
+         "printedPage": 129,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-14/desc-kids-running.webp",
+       "alt": "Tranh vẽ minh họa: trẻ em chạy chơi trên bãi cỏ",
+       "captionVi": "Tranh vẽ lại (Textbook tr.129, hình 2): trẻ chạy trên cỏ — gợi ý đáp án: 多 （跟好朋友一起玩，他多高兴啊！).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 145,
+         "printedPage": 129,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-14/desc-drawing-house.webp",
+       "alt": "Tranh vẽ minh họa: bé trai vẽ một ngôi nhà trong vở",
+       "captionVi": "Tranh vẽ lại (Textbook tr.129, hình 3): bé vẽ nhà — gợi ý đáp án: 画着 （他的本子上画着一个房子).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 145,
+         "printedPage": 129,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-14/desc-family-house.webp",
+       "alt": "Tranh vẽ minh họa: gia đình đứng trước ngôi nhà lớn",
+       "captionVi": "Tranh vẽ lại (Textbook tr.129, hình 4): gia đình trước nhà — gợi ý đáp án: 前面 （房子前面站着几个人).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 145,
+         "printedPage": 129,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      }
+     ],
+     "draftPromptVi": "Gợi ý đáp án tự đối chiếu: ①站起来 ②多 ③画着 ④前面/外边 (tự luyện). Đọc lại câu hoàn chỉnh và tự ghi âm nếu muốn.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 145,
+       "printedPage": 129,
+       "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l14-03",
+     "kind": "speaking",
+     "titleVi": "Khởi động 2: nhìn hình, nói trong hình có gì (Textbook tr.121)",
+     "instructionVi": "Bài khởi động 2 ở Textbook tr.121: nhìn 4 hình và nói trong mỗi cảnh có gì, dùng mẫu nơi chốn + động từ + 着. Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "① 车里：______",
+      "② 手里：______",
+      "③ 本子上：______",
+      "④ 门外：______"
+     ],
+     "promptImages": [
+      {
+       "src": "assets/hsk2-lesson-14/warm-car.webp",
+       "alt": "Tranh vẽ minh họa: mấy người ngồi trong ô tô",
+       "captionVi": "Tranh vẽ lại (Textbook tr.121, hình 1): người trong xe — gợi ý: 车里坐着几个人.",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 137,
+         "printedPage": 121,
+         "section": "热身 2 · 看图片，说一说画面中有什么"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-14/warm-laptop.webp",
+       "alt": "Tranh vẽ minh họa: nam thanh niên cầm máy tính xách tay",
+       "captionVi": "Tranh vẽ lại (Textbook tr.121, hình 2): nam cầm laptop — gợi ý: 手里拿着一个电脑.",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 137,
+         "printedPage": 121,
+         "section": "热身 2 · 看图片，说一说画面中有什么"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-14/warm-writing.webp",
+       "alt": "Tranh vẽ minh họa: bàn tay viết chữ trong vở",
+       "captionVi": "Tranh vẽ lại (Textbook tr.121, hình 3): tay viết chữ — gợi ý: 本子上写着汉字.",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 137,
+         "printedPage": 121,
+         "section": "热身 2 · 看图片，说一说画面中有什么"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-14/warm-door.webp",
+       "alt": "Tranh vẽ minh họa: người đàn ông đứng ngoài cửa nhà",
+       "captionVi": "Tranh vẽ lại (Textbook tr.121, hình 4): nam đứng ngoài cửa — gợi ý: 门外站着一个人.",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 137,
+         "printedPage": 121,
+         "section": "热身 2 · 看图片，说一说画面中有什么"
+        }
+       ]
+      }
+     ],
+     "draftPromptVi": "Gợi ý: ①车里坐着几个人 ②手里拿着一个电脑 ③本子上写着汉字 ④门外站着一个人.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 137,
+       "printedPage": 121,
+       "section": "热身 2 · 看图片，说一说画面中有什么"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l14-04",
+     "kind": "speaking",
+     "titleVi": "Tiểu Ngữ giảng đường: hoàn thành đối thoại (Textbook tr.123, 125, 127)",
+     "instructionVi": "Hoàn thành 9 đối thoại của ba điểm ngữ pháp: câu tồn tại (tr.123), phó từ mức độ “多” (tr.125), bổ ngữ xu hướng phức hợp (tr.127). Nói/viết câu hoàn chỉnh rồi tự đối chiếu gợi ý. Không chấm tự động.",
+     "prompts": [
+      "（1）A：楼下______，他说他是来找你的。 B：好，我下去看看。",
+      "（2）A：本子上面写着什么？ B：______。",
+      "（3）A：天中，你的椅子上______，你认识他吗？ B：不认识，我们过去问问他。",
+      "（4）A：你这本书______啊！ B：是很新，可能没人爱看吧。",
+      "（5）A：你看，孩子们______啊！ B：是啊，他们最喜欢在外边玩了。",
+      "（6）A：别买了，这块手表______！ B：没关系，你喜欢就买。",
+      "（7）A：小雪呢？她不去商场吗？ B：她早都______了，在楼下等我们呢。",
+      "（8）A：包里是什么东西，快______吧。 B：就是些吃的、喝的，还能有什么？",
+      "（9）A：家月病了，我买了点儿药，现在给她______。 B：你等我一下，我跟你一起过去。"
+     ],
+     "draftPromptVi": "Gợi ý tự đối chiếu: (1) 站着一个人 (2) 写着我的名字 (3) 坐着一个人 (4) 多新 (5) 多高兴 (6) 多贵 (7) 下去 (8) 拿出来 (9) 送过去. Đáp án mở, miễn đúng mẫu câu của bài.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 139,
+       "printedPage": 123,
+       "section": "小语讲堂 · 存现句（2）· 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 141,
+       "printedPage": 125,
+       "section": "小语讲堂 · 程度副词“多”· 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 143,
+       "printedPage": 127,
+       "section": "小语讲堂 · 复合趋向补语· 完成对话"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l14-05",
+     "kind": "speaking",
+     "titleVi": "Đọc hội thoại và trả lời câu hỏi mở (Textbook tr.123, 124, 126)",
+     "instructionVi": "Đọc phân vai ba đoạn hội thoại rồi trả lời 6 câu hỏi mở in sau mỗi đoạn. Tự đối chiếu với nội dung đoạn, không chấm tự động.",
+     "prompts": [
+      "（1）那个人穿着什么？",
+      "（2）那个人是来找谁的？",
+      "（3）杨同乐来了，王一飞高兴吗？",
+      "（4）王一飞是怎么给他们介绍的？",
+      "（5）王一飞家楼下住着什么人？",
+      "（6）杨同乐要请楼下的人做什么？"
+     ],
+     "draftPromptVi": "Gợi ý tự đối chiếu: (1) 黑色的裤子 (2) 来找王一飞的 (3) 太高兴了 (4) 她介绍李文和杨同乐认识 (5) 一家中国人 (6) 请他们吃个饭.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 139,
+       "printedPage": 123,
+       "section": "课文 1 · 分角色朗读对话，读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 140,
+       "printedPage": 124,
+       "section": "课文 2 · 分角色朗读对话，读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 142,
+       "printedPage": 126,
+       "section": "课文 3 · 分角色朗读对话，读后回答问题"
+      }
+     ]
+    }
+   ],
+   "selfCheckIntroVi": "Năm bài tự luyện dưới đây bám đúng các hoạt động của sách (hoạt động lớp xem nhà giúp bạn, nhìn hình hoàn thành câu, khởi động nhìn hình nói có gì, hoàn thành đối thoại và trả lời câu hỏi sau đoạn). Chúng không được chấm tự động — hãy nói/viết ra rồi tự đối chiếu với gợi ý.",
+   "selfCheckListenVi": null,
+   "apply": {
+    "titleVi": "Dùng ngay: mô tả người/vật ở một nơi và cảm thán bằng “多”",
+    "instructionVi": "Hai nhiệm vụ nói dùng đúng tình huống trọng tâm của bài: mô tả ai đang ở đâu bằng câu tồn tại và cảm thán mức độ bằng “多…啊”.",
+    "audioTrackId": "trk-tb2-l14-1",
+    "noteVi": "Câu mẫu lấy từ chính Đoạn 1 và Đoạn 2 của sách (tr.122, 124).",
+    "sourceRefs": [
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 138,
+      "printedPage": 122,
+      "section": "课文 1"
+     },
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 140,
+      "printedPage": 124,
+      "section": "课文 2"
+     }
+    ],
+    "samplePassageIds": [
+     "h2l14-text-1",
+     "h2l14-text-2"
+    ],
+    "tasks": [
+     {
+      "id": "speak-h2l14-exist",
+      "kind": "speaking",
+      "titleVi": "Mô tả ai/cái gì đang ở đâu",
+      "promptVi": "Đọc to câu mẫu (Đoạn 1), rồi tự nói 2–3 câu mô tả một nơi quen thuộc bằng mẫu “nơi chốn + động từ + 着 + người/vật”.",
+      "sampleZh": "王老师，你家楼下站着一个人。",
+      "samplePinyin": "Wáng lǎoshī, nǐ jiā lóu xià zhànzhe yí gè rén.",
+      "sampleVi": "Cô Vương, dưới lầu nhà cô có một người đang đứng. (Đoạn 1, tr.122)"
+     },
+     {
+      "id": "speak-h2l14-duo",
+      "kind": "speaking",
+      "titleVi": "Cảm thán bằng “多…啊”",
+      "promptVi": "Dựa vào Đoạn 2 (tr.124), nói hai câu cảm thán bằng “多”: một câu về đón Tết cùng gia đình/bạn bè, một câu về một món đồ đẹp.",
+      "sampleZh": "你一个人在这儿多没意思啊！",
+      "samplePinyin": "Nǐ yí gè rén zài zhèr duō méi yìsi a!",
+      "sampleVi": "Em một mình ở đây chán biết bao! (Đoạn 2, tr.124)"
+     }
+    ]
+   },
+   "foundationWords": [],
+   "prepSummaryVi": "12 từ mới xếp theo 4 đoạn: người đứng dưới lầu （站/包）, Đồng Lạc đến đón Tết cùng （过年/没意思/位/前面）, gia đình dưới lầu （房子/小孩儿/女孩儿）, nhật ký về Đồng Lạc （姓/眼睛/跳舞）.",
+   "learningPath": [
+    {
+     "step": 1,
+     "titleVi": "Xem bối cảnh người đứng dưới lầu và mục tiêu bài",
+     "descVi": "Bắt đầu: 3 mục tiêu của sách — mô tả người/vật tồn tại ở một nơi, bổ ngữ xu hướng phức hợp, phó từ mức độ “多”.",
+     "sectionId": "intro"
+    },
+    {
+     "step": 2,
+     "titleVi": "Học 12 từ mới theo 4 đoạn",
+     "descVi": "站/包， 过年/没意思/位/前面， 房子/小孩儿/女孩儿， 姓/眼睛/跳舞 — nghe track từ mới của từng đoạn.",
+     "sectionId": "prep"
+    },
+    {
+     "step": 3,
+     "titleVi": "Hiểu câu tồn tại (2), “多” cảm thán và bổ ngữ xu hướng phức hợp",
+     "descVi": "Nơi chốn + động từ + 着 + người/vật; 多 + tính từ + 啊; 上来/下去/出去/回来/起来 — kèm mẹo 喜欢上 và hai bộ chữ 目/立.",
+     "sectionId": "knowledge"
+    },
+    {
+     "step": 4,
+     "titleVi": "Nghe & đọc 4 đoạn, làm câu hỏi tại đoạn",
+     "descVi": "Người dưới lầu, Đồng Lạc đến đón Tết, gia đình dưới lầu và nhật ký; 10 câu hỏi in trong sách đặt ngay dưới đoạn.",
+     "sectionId": "reader"
+    },
+    {
+     "step": 5,
+     "titleVi": "Luyện tập chính và Workbook 模拟测练 30 câu",
+     "descVi": "Nối hình khởi động 4 từ, điền từ tổng hợp, từ ghép mở rộng; rồi nghe 10 — đọc 14 — viết 6 theo Workbook.",
+     "sectionId": "exercises"
+    },
+    {
+     "step": 6,
+     "titleVi": "Tự nói: mô tả nơi chốn, cảm thán bằng “多”",
+     "descVi": "Dùng ngay mẫu câu của bài trong hai tình huống nói; nghe ôn nhanh/chi tiết ở Tổng kết.",
+     "sectionId": "apply"
+    }
+   ],
+   "summaryPoints": [
+    {
+     "titleVi": "1. Câu tồn tại (2): nơi chốn + động từ + 着",
+     "bodyVi": "Công thức: nơi chốn + động từ + 着 + người/vật không xác định. ⚠ Nơi chốn đứng đầu câu.",
+     "exampleZh": "你家楼下站着一个人。",
+     "examplePinyin": "Nǐ jiā lóu xià zhànzhe yí gè rén.",
+     "exampleVi": "Dưới lầu nhà cô có một người đang đứng. (sách tr.123 — Đoạn 1)"
+    },
+    {
+     "titleVi": "2. Phó từ mức độ “多” cảm thán",
+     "bodyVi": "Công thức: 多 + tính từ/cụm + 啊 — mức độ rất cao.",
+     "exampleZh": "你一个人在这儿多没意思啊！",
+     "examplePinyin": "Nǐ yí gè rén zài zhèr duō méi yìsi a!",
+     "exampleVi": "Em một mình ở đây chán biết bao! (sách tr.125 — Đoạn 2)"
+    },
+    {
+     "titleVi": "3. Bổ ngữ xu hướng phức hợp",
+     "bodyVi": "Động từ + 上/下/进/出/回/过 + 来/去, hoặc + 起来. Tân ngữ địa điểm đứng trước 来/去.",
+     "exampleZh": "她经常跑上来找我玩。",
+     "examplePinyin": "Tā jīngcháng pǎo shànglái zhǎo wǒ wán.",
+     "exampleVi": "Bé thường chạy lên tìm em chơi. (sách tr.127 — Đoạn 3)"
+    },
+    {
+     "titleVi": "4. Mẹo ngữ cảnh: 喜欢上",
+     "bodyVi": "喜欢上 = bắt đầu thích và thích mãi về sau.",
+     "exampleZh": "从见到我的第一天开始，他就喜欢上我了。",
+     "examplePinyin": "Cóng jiàndào wǒ de dì-yī tiān kāishǐ, tā jiù xǐhuan shàng wǒ le.",
+     "exampleVi": "Từ ngày đầu tiên gặp em, anh ấy đã thích em rồi. (sách tr.128 — Đoạn 4)"
+    },
+    {
+     "titleVi": "5. Mở rộng từ ghép và hai bộ chữ 目 / 立",
+     "bodyVi": "女孩儿+学生→女生， 楼+前面→楼前， 钱+包→钱包； bộ 目 trong 眼/睡， bộ 立 trong 站 (động từ/danh từ).",
+     "exampleZh": "你看见我的钱包了吗？",
+     "examplePinyin": "Nǐ kànjiàn wǒ de qiánbāo le ma?",
+     "exampleVi": "Bạn có thấy ví tiền của tôi không? (Workbook tr.132)"
+    }
+   ],
+   "lookup": {
+    "introVi": "Chạm vào một từ trong câu (ở Nghe & đọc và các ví dụ) để xem pinyin, âm Hán–Việt và nghĩa tiếng Việt. Từ mới của bài nằm ở mục Từ cần biết; dưới đây là từ bổ trợ xuất hiện trong bài.",
+    "extras": [
+     {
+      "zh": "楼下",
+      "pinyin": "lóu xià",
+      "hanViet": "LÂU HẠ",
+      "vi": "dưới lầu",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "站着",
+      "pinyin": "zhànzhe",
+      "hanViet": "TRẠM TRƯỚC",
+      "vi": "đang đứng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一个",
+      "pinyin": "yí gè",
+      "hanViet": "NHẤT CÁ",
+      "vi": "một (cái, chiếc)"
+     },
+     {
+      "zh": "看看",
+      "pinyin": "kànkan",
+      "hanViet": "KHÁN KHÁN",
+      "vi": "xem qua một chút (dạng lặp lại của 看， chỉ hành động ngắn, nhẹ)"
+     },
+     {
+      "zh": "手里",
+      "pinyin": "shǒu li",
+      "hanViet": "THỦ LÝ",
+      "vi": "trong tay",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "同乐",
+      "pinyin": "Tónglè",
+      "hanViet": "ĐỒNG LẠC",
+      "vi": "Đồng Lạc (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "上次",
+      "pinyin": "shàngcì",
+      "hanViet": "THƯỢNG THỨ",
+      "vi": "lần trước",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "有时间",
+      "pinyin": "yǒu shíjiān",
+      "hanViet": "HỮU THỜI GIAN",
+      "vi": "có thời gian"
+     },
+     {
+      "zh": "一飞",
+      "pinyin": "Yīfēi",
+      "hanViet": "NHẤT PHI",
+      "vi": "Nhất Phi (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "这位",
+      "pinyin": "zhè wèi",
+      "hanViet": "GIÁ VỊ",
+      "vi": "vị này",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "李文",
+      "pinyin": "Lǐ Wén",
+      "hanViet": "LÝ VĂN",
+      "vi": "Lý Văn — học sinh (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "学医",
+      "pinyin": "xué yī",
+      "hanViet": "HỌC Y",
+      "vi": "học y",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "杨同乐",
+      "pinyin": "Yáng Tónglè",
+      "hanViet": "DƯƠNG ĐỒNG LẠC",
+      "vi": "Dương Đồng Lạc — bạn trai của Vương Nhất Phi (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "真不错",
+      "pinyin": "zhēn búcuò",
+      "hanViet": "CHÂN BẤT THÁC",
+      "vi": "thật tốt; giỏi thật",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "住着",
+      "pinyin": "zhùzhe",
+      "hanViet": "TRÚ TRƯỚC",
+      "vi": "đang ở",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一家",
+      "pinyin": "yì jiā",
+      "hanViet": "NHẤT GIA",
+      "vi": "một gia đình",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "有事情",
+      "pinyin": "yǒu shìqing",
+      "hanViet": "HỮU SỰ TÌNH",
+      "vi": "có việc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "学中文",
+      "pinyin": "xué Zhōngwén",
+      "hanViet": "HỌC TRUNG VĂN",
+      "vi": "học tiếng Trung"
+     },
+     {
+      "zh": "跑上来",
+      "pinyin": "pǎo shànglái",
+      "hanViet": "BÀO THƯỢNG LAI",
+      "vi": "chạy lên",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "杨",
+      "pinyin": "Yáng",
+      "hanViet": "DƯƠNG",
+      "vi": "họ Dương",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "高个子",
+      "pinyin": "gāo gèzi",
+      "hanViet": "CAO CÁ TỬ",
+      "vi": "vóc dáng cao",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "大眼睛",
+      "pinyin": "dà yǎnjing",
+      "hanViet": "ĐẠI NHÃN TINH",
+      "vi": "mắt to",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "唱歌",
+      "pinyin": "chànggē",
+      "hanViet": "XƯỚNG CA",
+      "vi": "hát",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "跳",
+      "pinyin": "tiào",
+      "hanViet": "KHIÊU",
+      "vi": "nhảy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一天",
+      "pinyin": "yì tiān",
+      "hanViet": "NHẤT THIÊN",
+      "vi": "một ngày"
+     },
+     {
+      "zh": "喜欢上",
+      "pinyin": "xǐhuan shàng",
+      "hanViet": "HỈ HOAN THƯỢNG",
+      "vi": "bắt đầu thích",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一",
+      "pinyin": "yī",
+      "hanViet": "NHẤT",
+      "vi": "số 1"
+     },
+     {
+      "zh": "这件",
+      "pinyin": "zhè jiàn",
+      "hanViet": "GIÁ KIỆN",
+      "vi": "cái này, chiếc này (quần áo)"
+     },
+     {
+      "zh": "听到",
+      "pinyin": "tīngdào",
+      "hanViet": "THÍNH ĐÁO",
+      "vi": "nghe thấy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "站起来",
+      "pinyin": "zhàn qǐlái",
+      "hanViet": "TRẠM KHỞI LAI",
+      "vi": "đứng dậy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "同学们",
+      "pinyin": "tóngxuémen",
+      "hanViet": "ĐỒNG HỌC MÔN",
+      "vi": "các bạn học sinh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "走出",
+      "pinyin": "zǒu chū",
+      "hanViet": "TẨU XUẤT",
+      "vi": "đi ra",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "白家月",
+      "pinyin": "Bái Jiāyuè",
+      "hanViet": "BẠCH GIA NGUYỆT",
+      "vi": "Tên của bạn học trong Hội thoại 2 và 3: họ Bạch （白）, tên Gia Nguyệt （家月）"
+     },
+     {
+      "zh": "出来",
+      "pinyin": "chūlái",
+      "hanViet": "XUẤT LAI",
+      "vi": "đi ra",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "钱包",
+      "pinyin": "qiánbāo",
+      "hanViet": "TIỀN BAO",
+      "vi": "ví tiền",
+      "status": "verified-editorial"
+     }
+    ],
+    "phrases": []
+   },
+   "wbListening": {
+    "titleZh": "一、听力",
+    "titleEn": "Listening",
+    "titleVi": "Nghe theo Workbook",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 14 — 模拟测练 · 一、听力， trang in 133–135.",
+    "trackId": "trk-wb2-l14-1",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án được đối chiếu từ audio của sách: ghi lại lời đọc, rà soát với hình và lựa chọn in trong Workbook. Đây không phải đáp án chính thức của nhà xuất bản.",
+    "segmentNoteVi": "Mốc đoạn theo nhận dạng giọng nói máy (ASR), chưa nghe kiểm chứng bởi người; mỗi câu phát lượt đọc đầu tiên.",
+    "introVi": "Toàn bộ phần nghe của Bài 14 trong sách bài tập, tái dựng đúng bố cục in: Phần I chọn hình, Phần II nối hình chung, Phần III chọn đáp án.",
+    "parts": [
+     {
+      "id": "wb2-l14-p1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第1—3题：听一句话，选择正确图片。每题听两次。",
+      "instructionVi": "Câu 1–3: nghe một câu, chọn hình đúng. Mỗi câu nghe hai lần.",
+      "kind": "picture",
+      "example": {
+       "id": "wb2-l14-p1-ex",
+       "audio": {
+        "trackId": "trk-wb2-l14-1",
+        "start": 57.5,
+        "end": 62.3,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "我每天坐公交车去上班。",
+         "pinyin": "Wǒ měi tiān zuò gōngjiāochē qù shàngbān."
+        }
+       ],
+       "options": [
+        {
+         "id": "A",
+         "image": "assets/hsk2-lesson-01/wb-ex-bus.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn A"
+        },
+        {
+         "id": "B",
+         "image": "assets/hsk2-lesson-01/wb-ex-plane.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn B"
+        },
+        {
+         "id": "C",
+         "image": "assets/hsk2-lesson-01/wb-ex-bike.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn C"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-p1-q1",
+        "no": 1,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 81.4,
+         "end": 86.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "几个小孩跑出教室来了。",
+          "pinyin": "Jǐ gè xiǎohái pǎo chū jiàoshì lái le."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-14/wb-q1-teacher.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-14/wb-q1-hallway-kids.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-14/wb-q1-entering.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Câu nghe nói mấy đứa trẻ chạy ra khỏi phòng học (“跑出教室来了”), khớp hình B (ba học sinh chạy trong hành lang, đã ra khỏi lớp)."
+       },
+       {
+        "id": "wb2-l14-p1-q2",
+        "no": 2,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 99.7,
+         "end": 105.3,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你站好，我看看你现在比我高了吗？",
+          "pinyin": "Nǐ zhàn hǎo, wǒ kànkan nǐ xiànzài bǐ wǒ gāole ma?"
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-14/wb-q2-camera.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-14/wb-q2-bike.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-14/wb-q2-height.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Câu nghe bảo đứng thẳng để xem bây giờ có cao hơn tôi chưa (“比我高了吗”), khớp hình C (hai bé đo chiều cao)."
+       },
+       {
+        "id": "wb2-l14-p1-q3",
+        "no": 3,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 120.2,
+         "end": 128.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "就要过年了，他们从商场买回好多吃的、喝的。",
+          "pinyin": "Jiù yào guònián le, tāmen cóng shāngchǎng mǎi huí hǎo duō chī de, hē de."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-14/wb-q3-clothes.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-14/wb-q3-groceries.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-14/wb-q3-plush.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Câu nghe nói sắp đón Tết, họ từ trung tâm thương mại mua về rất nhiều đồ ăn, đồ uống (“买回好多吃的、喝的”), khớp hình B (giỏ hàng thực phẩm)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l14-p2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第4—6题：听对话，选择最匹配的图片。每题听两次。",
+      "instructionVi": "Câu 4–6: nghe hội thoại, chọn hình khớp nhất trong bộ 4 hình chung. Mỗi hội thoại nghe hai lần.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-14/wb-p2-bags.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-14/wb-p2-hallway.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-14/wb-p2-dancing.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-14/wb-p2-juggling.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "id": "wb2-l14-p2-ex",
+       "audio": {
+        "trackId": "trk-wb2-l14-1",
+        "start": 155.8,
+        "end": 162.5,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "你喜欢什么运动？",
+         "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "我最喜欢踢足球。",
+         "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "answer": "D"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-p2-q4",
+        "no": 4,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 187.8,
+         "end": 195.6,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "教室门口站着一个人。",
+          "pinyin": "Jiàoshì ménkǒu zhànzhe yí gè rén."
+         },
+         {
+          "zh": "走，我们过去看看是谁。",
+          "pinyin": "Zǒu, wǒmen guòqù kànkan shì shéi."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Hội thoại nói trước cửa phòng học có một người đang đứng (“教室门口站着一个人”), khớp hình B (hành lang)."
+       },
+       {
+        "id": "wb2-l14-p2-q5",
+        "no": 5,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 217.0,
+         "end": 225.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "妈妈，你跳舞跳得真好。",
+          "pinyin": "Māma, nǐ tiàowǔ tiào de zhēn hǎo."
+         },
+         {
+          "zh": "你想学吗？我可以教你。",
+          "pinyin": "Nǐ xiǎng xué ma? Wǒ kěyǐ jiāo nǐ."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Hội thoại khen mẹ nhảy múa rất đẹp (“你跳舞跳得真好”), khớp hình C (mẹ con nhảy trong phòng khách)."
+       },
+       {
+        "id": "wb2-l14-p2-q6",
+        "no": 6,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 247.2,
+         "end": 254.3,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "这个红色的包还不错。",
+          "pinyin": "Zhège hóngsè de bāo hái búcuò."
+         },
+         {
+          "zh": "我觉得那个黑色的更好看。",
+          "pinyin": "Wǒ juéde nàge hēisè de gèng hǎokàn."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Hội thoại bàn chiếc túi đỏ cũng không tệ, chiếc đen đẹp hơn (“红色的包…黑色的更好看”), khớp hình A (túi xách đỏ và đen)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l14-p3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第7—10题：听对话，选择正确答案。每题听两次。",
+      "instructionVi": "Câu 7–10: nghe hội thoại, chọn đáp án đúng. Mỗi hội thoại nghe hai lần.",
+      "kind": "choice",
+      "example": {
+       "id": "wb2-l14-p3-ex",
+       "audio": {
+        "trackId": "trk-wb2-l14-1",
+        "start": 285.9,
+        "end": 297.6,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "给您笔，请在这儿写一下您的姓名。",
+         "pinyin": "Gěi nín bǐ, qǐng zài zhèr xiě yíxià nín de xìngmíng.",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "好的，是这儿吗？",
+         "pinyin": "Hǎo de, shì zhèr ma?",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "questionZh": "女的要写什么？",
+       "questionPinyin": "Nǚ de yào xiě shénme?",
+       "options": [
+        {
+         "id": "1",
+         "zh": "姓名",
+         "pinyin": "xìngmíng",
+         "vi": "họ tên"
+        },
+        {
+         "id": "2",
+         "zh": "时间",
+         "pinyin": "shíjiān",
+         "vi": "thời gian"
+        },
+        {
+         "id": "3",
+         "zh": "问题",
+         "pinyin": "wèntí",
+         "vi": "vấn đề"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-p3-q7",
+        "no": 7,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 331.0,
+         "end": 345.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "男生都没在教室，他们去哪儿了？",
+          "pinyin": "Nánshēng dōu méi zài jiàoshì, tāmen qù nǎr le?"
+         },
+         {
+          "zh": "他们一下课就跑出去打球了。",
+          "pinyin": "Tāmen yí xiàkè jiù pǎo chūqù dǎ qiú le."
+         }
+        ],
+        "questionZh": "男生都去做什么了？",
+        "questionPinyin": "Nánshēng dōu qù zuò shénme le?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "跑步",
+          "pinyin": "pǎobù",
+          "vi": "chạy bộ"
+         },
+         {
+          "id": "2",
+          "zh": "跳舞",
+          "pinyin": "tiàowǔ",
+          "vi": "nhảy múa"
+         },
+         {
+          "id": "3",
+          "zh": "打球",
+          "pinyin": "dǎ qiú",
+          "vi": "chơi bóng"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Hội thoại nói các bạn nam vừa tan học đã chạy ra ngoài chơi bóng (“跑出去打球了”), nên đáp án là C 打球."
+       },
+       {
+        "id": "wb2-l14-p3-q8",
+        "no": 8,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 375.2,
+         "end": 393.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你觉得这儿有北京那么冷吗？",
+          "pinyin": "Nǐ juéde zhèr yǒu Běijīng nàme lěng ma?"
+         },
+         {
+          "zh": "没有，但是北京房子里面不冷，这儿里面外面都冷。",
+          "pinyin": "Méiyǒu, dànshì Běijīng fángzi lǐmiàn bù lěng, zhèr lǐmiàn wàimiàn dōu lěng."
+         }
+        ],
+        "questionZh": "女的觉得这儿的天气怎么样？",
+        "questionPinyin": "Nǚ de juéde zhèr de tiānqì zěnmeyàng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "比北京冷",
+          "pinyin": "bǐ Běijīng lěng",
+          "vi": "lạnh hơn Bắc Kinh"
+         },
+         {
+          "id": "2",
+          "zh": "没北京冷",
+          "pinyin": "méi Běijīng lěng",
+          "vi": "không lạnh bằng Bắc Kinh"
+         },
+         {
+          "id": "3",
+          "zh": "房子里不冷",
+          "pinyin": "fángzi li bù lěng",
+          "vi": "trong nhà không lạnh"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Người nữ trả lời “没有” khi được hỏi ở đây có lạnh như Bắc Kinh không, nên đáp án là B 没北京冷 (dù trong nhà ngoài nhà đều lạnh)."
+       },
+       {
+        "id": "wb2-l14-p3-q9",
+        "no": 9,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 428.2,
+         "end": 451.5,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "爸，您帮我看看眼睛，我眼睛不舒服。",
+          "pinyin": "Bà, nín bāng wǒ kànkan yǎnjing, wǒ yǎnjing bù shūfu."
+         },
+         {
+          "zh": "你的眼睛很红，是不是昨天晚上没睡好？",
+          "pinyin": "Nǐ de yǎnjing hěn hóng, shì bu shì zuótiān wǎnshang méi shuìhǎo?"
+         },
+         {
+          "zh": "我昨天很早就睡了，睡得很好。",
+          "pinyin": "Wǒ zuótiān hěn zǎo jiù shuì le, shuì de hěn hǎo."
+         },
+         {
+          "zh": "那去医院看看吧。",
+          "pinyin": "Nà qù yīyuàn kànkan ba."
+         }
+        ],
+        "questionZh": "女的怎么了？",
+        "questionPinyin": "Nǚ de zěnme le?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "眼睛红了",
+          "pinyin": "yǎnjing hóng le",
+          "vi": "mắt đỏ rồi"
+         },
+         {
+          "id": "2",
+          "zh": "晚上没睡好",
+          "pinyin": "wǎnshang méi shuìhǎo",
+          "vi": "tối không ngủ ngon"
+         },
+         {
+          "id": "3",
+          "zh": "头有点儿疼",
+          "pinyin": "tóu yǒudiǎnr téng",
+          "vi": "đầu hơi đau"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Người bố nói mắt con rất đỏ (“你的眼睛很红”), người nữ nói tối qua ngủ rất ngon, nên đáp án là A 眼睛红了."
+       },
+       {
+        "id": "wb2-l14-p3-q10",
+        "no": 10,
+        "audio": {
+         "trackId": "trk-wb2-l14-1",
+         "start": 492.2,
+         "end": 521.3,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "妈，我今年过年不回上海了，我和朋友想去西安玩。",
+          "pinyin": "Mā, wǒ jīnnián guònián bù huí Shànghǎi le, wǒ hé péngyou xiǎng qù Xī'ān wán."
+         },
+         {
+          "zh": "西安比上海冷，你记得多穿点儿衣服。",
+          "pinyin": "Xī'ān bǐ Shànghǎi lěng, nǐ jìde duō chuān diǎnr yīfu."
+         },
+         {
+          "zh": "好的，你们想不想来西安过年？",
+          "pinyin": "Hǎo de, nǐmen xiǎng bu xiǎng lái Xī'ān guònián?"
+         },
+         {
+          "zh": "不去了，你不回来，我和你爸想去国外旅游。",
+          "pinyin": "Bù qù le, nǐ bù huílái, wǒ hé nǐ bà xiǎng qù guówài lǚyóu."
+         }
+        ],
+        "questionZh": "男的要去哪儿过年？",
+        "questionPinyin": "Nán de yào qù nǎr guònián?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "上海",
+          "pinyin": "Shànghǎi",
+          "vi": "Thượng Hải"
+         },
+         {
+          "id": "2",
+          "zh": "西安",
+          "pinyin": "Xī'ān",
+          "vi": "Tây An"
+         },
+         {
+          "id": "3",
+          "zh": "国外",
+          "pinyin": "guówài",
+          "vi": "nước ngoài"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Người nam nói năm nay đón Tết không về Thượng Hải, muốn cùng bạn đi Tây An chơi (“想去西安玩”), nên đáp án là B 西安."
+       }
+      ]
+     }
+    ]
+   },
+   "wbReading": {
+    "titleZh": "阅读",
+    "titleEn": "Reading",
+    "titleVi": "Đọc",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 14 — 模拟测练 · 二、阅读， trang in 136–139.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần đọc giữ nguyên bố cục sách in: câu, đoạn và lựa chọn đề in kèm pinyin như bản gốc.",
+    "parts": [
+     {
+      "id": "wb2-l14-r1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第11—13题：选择与句子最匹配的图片。",
+      "instructionVi": "Câu 11–13: Chọn hình phù hợp nhất với câu.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-14/wb-r1-cat.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-14/wb-r1-flowers-man.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-14/wb-r1-clothes-shop.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-14/wb-r1-basketball.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "sentenceZh": "每个星期六，我都去打篮球。",
+       "sentencePinyin": "Měi gè Xīngqīliù, wǒ dōu qù dǎ lánqiú.",
+       "sentenceEn": "I go to play basketball every Saturday.",
+       "answer": "D",
+       "id": "wb2-l14-r1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-r1-q11",
+        "no": 11,
+        "sentenceZh": "买吧，这条裤子多好看啊。",
+        "sentencePinyin": "Mǎi ba, zhè tiáo kùzi duō hǎokàn a.",
+        "answer": "C",
+        "explainVi": "Câu khen chiếc quần này đẹp biết bao (“这条裤子多好看啊”), khớp hình C (nữ chọn quần áo)."
+       },
+       {
+        "id": "wb2-l14-r1-q12",
+        "no": 12,
+        "sentenceZh": "男朋友来接我了，手里还拿着花。",
+        "sentencePinyin": "Nánpéngyou lái jiē wǒ le, shǒu li hái názhe huā.",
+        "answer": "B",
+        "explainVi": "Câu nói bạn trai đến đón, trong tay còn cầm hoa (“手里还拿着花”), khớp hình B (nam ngồi cầm hoa)."
+       },
+       {
+        "id": "wb2-l14-r1-q13",
+        "no": 13,
+        "sentenceZh": "你好好看看，小猫这边的眼睛比那边的眼睛大一点儿。",
+        "sentencePinyin": "Nǐ hǎohǎo kànkan, xiǎomāo zhèbiān de yǎnjing bǐ nàbiān de yǎnjing dà yìdiǎnr.",
+        "answer": "A",
+        "explainVi": "Câu nói mắt bên này của mèo con to hơn mắt bên kia một chút, khớp hình A (mèo cận cảnh)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l14-r2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第14—17题：选词填空。",
+      "instructionVi": "Câu 14–17: Chọn từ trong khung điền vào chỗ trống; mỗi từ chỉ dùng một lần.",
+      "kind": "word-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "包",
+        "pinyin": "bāo"
+       },
+       {
+        "id": "B",
+        "zh": "小孩儿",
+        "pinyin": "xiǎoháir"
+       },
+       {
+        "id": "C",
+        "zh": "前面",
+        "pinyin": "qiánmiàn"
+       },
+       {
+        "id": "D",
+        "zh": "没意思",
+        "pinyin": "méi yìsi"
+       },
+       {
+        "id": "E",
+        "zh": "完",
+        "pinyin": "wán"
+       }
+      ],
+      "example": {
+       "id": "wb2-l14-r2-ex",
+       "lines": [
+        {
+         "zh": "题太多了，所以我没做（　）。",
+         "pinyin": "Tí tài duō le, suǒyǐ wǒ méi zuò ( )."
+        }
+       ],
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-r2-q14",
+        "no": 14,
+        "lines": [
+         {
+          "zh": "他家（　）今年七岁，已经上小学了。",
+          "pinyin": "Tā jiā ( ) jīnnián qī suì, yǐjīng shàng xiǎoxué le."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "“他家小孩儿今年七岁” — đứa trẻ nhà anh ấy năm nay bảy tuổi; đáp án B 小孩儿."
+       },
+       {
+        "id": "wb2-l14-r2-q15",
+        "no": 15,
+        "lines": [
+         {
+          "zh": "你个子没有他高，就站在他（　）吧。",
+          "pinyin": "Nǐ gèzi méiyǒu tā gāo, jiù zhàn zài tā ( ) ba."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "“就站在他前面吧” — cứ đứng phía trước anh ấy đi; đáp án C 前面."
+       },
+       {
+        "id": "wb2-l14-r2-q16",
+        "no": 16,
+        "lines": [
+         {
+          "zh": "女：你（　）里有吃的？快拿出来吧。",
+          "pinyin": "Nǚ: Nǐ ( ) li yǒu chī de? Kuài ná chūlái ba."
+         },
+         {
+          "zh": "男：好，这些都是给你准备的。",
+          "pinyin": "Nán: Hǎo, zhèxiē dōu shì gěi nǐ zhǔnbèi de."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "“你包里有吃的” — trong túi bạn có đồ ăn à; đáp án A 包."
+       },
+       {
+        "id": "wb2-l14-r2-q17",
+        "no": 17,
+        "lines": [
+         {
+          "zh": "男：这个电影你看过了吧？觉得怎么样？",
+          "pinyin": "Nán: Zhège diànyǐng nǐ kànguole ba? Juéde zěnmeyàng?"
+         },
+         {
+          "zh": "女：你别看了，这个电影（　）。",
+          "pinyin": "Nǚ: Nǐ bié kàn le, zhège diànyǐng ( )."
+         }
+        ],
+        "answer": "D",
+        "explainVi": "“这个电影没意思” — bộ phim này chán; đáp án D 没意思."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l14-r3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第18—21题：匹配句子。",
+      "instructionVi": "Câu 18–21: Chọn câu trả lời trong khung phù hợp với mỗi câu hỏi/câu nói.",
+      "kind": "match-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "是啊，一看就知道她是从小学的。",
+        "pinyin": "Shì a, yí kàn jiù zhīdào tā shì cóngxiǎo xué de."
+       },
+       {
+        "id": "B",
+        "zh": "太好了，我们多准备点儿他们爱吃的东西。",
+        "pinyin": "Tài hǎo le, wǒmen duō zhǔnbèi diǎnr tāmen ài chī de dōngxi."
+       },
+       {
+        "id": "C",
+        "zh": "电视前面那个是你的吗？",
+        "pinyin": "Diànshì qiánmiàn nàge shì nǐ de ma?"
+       },
+       {
+        "id": "D",
+        "zh": "从这儿走过去，十分钟就到了。",
+        "pinyin": "Cóng zhèr zǒu guòqù, shí fēnzhōng jiù dào le."
+       },
+       {
+        "id": "E",
+        "zh": "他出去了，一会儿就回来。",
+        "pinyin": "Tā chūqù le, yíhuìr jiù huílái."
+       }
+      ],
+      "example": {
+       "id": "wb2-l14-r3-ex",
+       "zh": "请问李老师在吗？",
+       "pinyin": "Qǐngwèn Lǐ lǎoshī zài ma?",
+       "en": "Excuse me, is Mr. Li here?",
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-r3-q18",
+        "no": 18,
+        "zh": "那个女孩儿跳舞跳得真好！",
+        "pinyin": "Nàge nǚháir tiàowǔ tiào de zhēn hǎo!",
+        "answer": "A",
+        "explainVi": "Khen bé gái nhảy múa rất đẹp — đáp “đúng vậy, nhìn là biết cô bé học từ nhỏ” (A)."
+       },
+       {
+        "id": "wb2-l14-r3-q19",
+        "no": 19,
+        "zh": "我的手表呢？你看见了吗？",
+        "pinyin": "Wǒ de shǒubiǎo ne? Nǐ kànjiànle ma?",
+        "answer": "C",
+        "explainVi": "Hỏi đồng hồ của tôi đâu, bạn có thấy không — đáp “cái phía trước ti vi là của bạn à” (C)."
+       },
+       {
+        "id": "wb2-l14-r3-q20",
+        "no": 20,
+        "zh": "今年过年，女儿和儿子都会回来。",
+        "pinyin": "Jīnnián guònián, nǚ'ér hé érzi dōu huì huílái.",
+        "answer": "B",
+        "explainVi": "Tết năm nay con gái và con trai đều sẽ về — đáp “tốt quá, chúng ta chuẩn bị nhiều đồ họ thích ăn một chút” (B)."
+       },
+       {
+        "id": "wb2-l14-r3-q21",
+        "no": 21,
+        "zh": "你的新房子真不错，离公司很近。",
+        "pinyin": "Nǐ de xīn fángzi zhēn búcuò, lí gōngsī hěn jìn.",
+        "answer": "D",
+        "explainVi": "Khen nhà mới không tệ, cách công ty rất gần — đáp “từ đây đi qua, mười phút là đến” (D)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l14-r4",
+      "no": 4,
+      "titleZh": "第四部分",
+      "titleEn": "Part IV",
+      "instructionZh": "第22—24题：选择正确答案。",
+      "instructionVi": "Câu 22–24: Đọc đoạn ngắn rồi chọn đáp án đúng.",
+      "kind": "passage-choice",
+      "example": {
+       "passageZh": "我爱跳舞，但跳得不太好。",
+       "passagePinyin": "Wǒ ài tiàowǔ, dàn tiào de bú tài hǎo.",
+       "passageEn": "I love dancing, but I’m not good at it.",
+       "questionZh": "他：",
+       "questionPinyin": "Tā:",
+       "questionEn": "He:",
+       "options": [
+        {
+         "id": "A",
+         "zh": "下课了",
+         "pinyin": "xiàkè le",
+         "en": "finished class",
+         "vi": "đã tan học"
+        },
+        {
+         "id": "B",
+         "zh": "喜欢跳舞",
+         "pinyin": "xǐhuan tiàowǔ",
+         "en": "likes dancing",
+         "vi": "thích nhảy múa"
+        },
+        {
+         "id": "C",
+         "zh": "是小学生",
+         "pinyin": "shì xiǎoxuéshēng",
+         "en": "is a primary school student",
+         "vi": "là học sinh tiểu học"
+        }
+       ],
+       "answer": "B",
+       "id": "wb2-l14-r4-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-r4-q22",
+        "no": 22,
+        "passageZh": "弟弟经常很晚睡觉，还喜欢玩手机。他经常说眼睛很累，很不舒服。",
+        "passagePinyin": "Dìdi jīngcháng hěn wǎn shuìjiào, hái xǐhuan wán shǒujī. Tā jīngcháng shuō yǎnjing hěn lèi, hěn bù shūfu.",
+        "questionZh": "弟弟：",
+        "questionPinyin": "Dìdi:",
+        "options": [
+         {
+          "id": "1",
+          "zh": "睡得很早",
+          "pinyin": "shuì de hěn zǎo",
+          "vi": "ngủ rất sớm"
+         },
+         {
+          "id": "2",
+          "zh": "眼睛不舒服",
+          "pinyin": "yǎnjing bù shūfu",
+          "vi": "mắt khó chịu"
+         },
+         {
+          "id": "3",
+          "zh": "不爱玩手机",
+          "pinyin": "bú ài wán shǒujī",
+          "vi": "không thích chơi điện thoại"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Đoạn văn nói em trai thường nói mắt rất mỏi, rất khó chịu (“眼睛很累，很不舒服”) — đáp án B 眼睛不舒服."
+       },
+       {
+        "id": "wb2-l14-r4-q23",
+        "no": 23,
+        "passageZh": "中国人过年的时候，孩子们都会回到爸妈家里。爸妈会做很多好吃的，在家等孩子们回来。孩子们会送给爸妈礼物。大家在一起高高兴兴地过个年。",
+        "passagePinyin": "Zhōngguó rén guònián de shíhou, háizimen dōu huì huídào bà-mā jiā li. Bà-mā huì zuò hěn duō hǎochī de, zài jiā děng háizimen huílái. Háizimen huì sòng gěi bà-mā lǐwù. Dàjiā zài yìqǐ gāogāoxìngxìng de guò gè nián.",
+        "questionZh": "过年时，爸妈会做什么？",
+        "questionPinyin": "Guònián shí, bà-mā huì zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "准备礼物",
+          "pinyin": "zhǔnbèi lǐwù",
+          "vi": "chuẩn bị quà"
+         },
+         {
+          "id": "2",
+          "zh": "准备好吃的",
+          "pinyin": "zhǔnbèi hǎochī de",
+          "vi": "chuẩn bị đồ ăn ngon"
+         },
+         {
+          "id": "3",
+          "zh": "跟孩子一起回家",
+          "pinyin": "gēn háizi yìqǐ huí jiā",
+          "vi": "cùng con về nhà"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Đoạn văn nói bố mẹ sẽ làm rất nhiều đồ ăn ngon, ở nhà chờ các con về (“爸妈会做很多好吃的”) — đáp án B 准备好吃的. Quà là các con tặng bố mẹ."
+       },
+       {
+        "id": "wb2-l14-r4-q24",
+        "no": 24,
+        "passageZh": "家月有一个好看的新包，上面还写着她的名字。她告诉我，这个包是在网上买的，那家店还卖本子和咖啡杯什么的，上面可以写些自己喜欢的字。",
+        "passagePinyin": "Jiāyuè yǒu yí gè hǎokàn de xīn bāo, shàngmiàn hái xiězhe tā de míngzi. Tā gàosu wǒ, zhège bāo shì zài wǎngshang mǎi de, nà jiā diàn hái mài běnzi hé kāfēibēi shénmede, shàngmiàn kěyǐ xiě xiē zìjǐ xǐhuan de zì.",
+        "questionZh": "家月的包上面有什么？",
+        "questionPinyin": "Jiāyuè de bāo shàngmiàn yǒu shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "漂亮的花",
+          "pinyin": "piàoliang de huā",
+          "vi": "hoa đẹp"
+         },
+         {
+          "id": "2",
+          "zh": "好看的画",
+          "pinyin": "hǎokàn de huà",
+          "vi": "tranh đẹp"
+         },
+         {
+          "id": "3",
+          "zh": "她的名字",
+          "pinyin": "tā de míngzi",
+          "vi": "tên của cô ấy"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nói trên túi còn viết tên của cô ấy (“上面还写着她的名字”) — đáp án C 她的名字."
+       }
+      ]
+     }
+    ]
+   },
+   "wbWriting": {
+    "titleZh": "书写",
+    "titleEn": "Writing",
+    "titleVi": "Viết",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 14 — 模拟测练 · 三、书写， trang in 140.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần viết giữ nguyên bố cục sách in: Phần I chọn bộ phận còn thiếu để ghép chữ, Phần II gõ chữ Hán theo pinyin.",
+    "parts": [
+     {
+      "id": "wb2-l14-w1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第25—27题：根据部件组字。",
+      "instructionVi": "Câu 25–27: Chọn bộ phận còn thiếu để ghép thành chữ đúng trong ô chữ.",
+      "kind": "component-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "目"
+       },
+       {
+        "id": "B",
+        "zh": "亻"
+       },
+       {
+        "id": "C",
+        "zh": "⻊"
+       },
+       {
+        "id": "D",
+        "zh": "十"
+       }
+      ],
+      "example": {
+       "chars": [
+        {
+         "pinyin": "shén",
+         "full": "什",
+         "shown": "亻",
+         "gap": true
+        },
+        {
+         "pinyin": "me",
+         "full": "么",
+         "shown": "么"
+        }
+       ],
+       "answer": "D",
+       "id": "wb2-l14-w1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-w1-q25",
+        "no": 25,
+        "chars": [
+         {
+          "pinyin": "yí",
+          "full": "一",
+          "shown": "一"
+         },
+         {
+          "pinyin": "wèi",
+          "full": "位",
+          "shown": "立",
+          "gap": true
+         }
+        ],
+        "answer": "B",
+        "explainVi": "位 ghép từ bộ Nhân đứng 亻 (bên trái) và 立 (bên phải); ô chữ 位 đang hiện 立 nên bộ phận thiếu là 亻 — chọn B."
+       },
+       {
+        "id": "wb2-l14-w1-q26",
+        "no": 26,
+        "chars": [
+         {
+          "pinyin": "yǎn",
+          "full": "眼",
+          "shown": "眼"
+         },
+         {
+          "pinyin": "jing",
+          "full": "睛",
+          "shown": "青",
+          "gap": true
+         }
+        ],
+        "answer": "A",
+        "explainVi": "睛 ghép từ bộ Mục 目 (bên trái) và 青 (bên phải); ô chữ 睛 đang hiện 青 nên bộ phận thiếu là 目 — chọn A."
+       },
+       {
+        "id": "wb2-l14-w1-q27",
+        "no": 27,
+        "chars": [
+         {
+          "pinyin": "tiào",
+          "full": "跳",
+          "shown": "兆",
+          "gap": true
+         },
+         {
+          "pinyin": "wǔ",
+          "full": "舞",
+          "shown": "舞"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "跳 ghép từ bộ Túc ⻊ (bên trái) và 兆 (bên phải); ô chữ 跳 đang hiện 兆 nên bộ phận thiếu là ⻊ — chọn C."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l14-w2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第28—30题：根据拼音写汉字。",
+      "instructionVi": "Câu 28–30: Gõ chữ Hán theo pinyin in trên chỗ trống.",
+      "kind": "pinyin-write",
+      "example": {
+       "stemZh": "你想喝茶还（　）喝咖啡？",
+       "stemPinyin": "Nǐ xiǎng hē chá hái (shì) hē kāfēi?",
+       "stemEn": "Would you like tea or coffee?",
+       "blankPinyin": "shì",
+       "answerZh": "是",
+       "id": "wb2-l14-w2-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l14-w2-q28",
+        "no": 28,
+        "stemZh": "我（　）王，叫王一飞。",
+        "stemPinyin": "Wǒ (xìng) Wáng, jiào Wáng Yīfēi.",
+        "blankPinyin": "xìng",
+        "answerZh": "姓",
+        "explainVi": "Chỗ trống có pinyin “xìng”, đứng trước 王 tạo thành “我姓王” (tôi họ Vương); đáp án 姓."
+       },
+       {
+        "id": "wb2-l14-w2-q29",
+        "no": 29,
+        "stemZh": "我们班男孩儿比（　）孩儿少。",
+        "stemPinyin": "Wǒmen bān nánháir bǐ (nǚ)háir shǎo.",
+        "blankPinyin": "nǚ",
+        "answerZh": "女",
+        "explainVi": "Chỗ trống có pinyin “nǚ”, đứng trước 孩儿 tạo thành 女孩儿 (bé gái); đáp án 女."
+       },
+       {
+        "id": "wb2-l14-w2-q30",
+        "no": 30,
+        "stemZh": "这本书（　）意思，我不想看了。",
+        "stemPinyin": "Zhè běn shū (méi) yìsi, wǒ bù xiǎng kàn le.",
+        "blankPinyin": "méi",
+        "answerZh": "没",
+        "explainVi": "Chỗ trống có pinyin “méi”, đứng trước 意思 tạo thành 没意思 (chán); đáp án 没."
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "writingSets": [
@@ -109323,6 +113546,119 @@
        "pdfPage": 13,
        "printedPage": 13,
        "section": "教"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing-hsk2-l14",
+   "lessonId": "hsk2-l14",
+   "titleVi": "Luyện viết Bài 14 · 眼 / 睡 / 站",
+   "introVi": "Ba chữ của Bài 14 theo đúng thứ tự sách luyện viết chữ Hán HSK 2 (trang 14): mỗi chữ đi từ nhận diện nét, xem thứ tự nét, viết theo hướng dẫn, tự viết, đối chiếu, rồi ghi vào vở giấy. Hai bộ của bài — Mục tự bàng 目 và Lập tự bàng 立 — cũng là điểm Hán tự nền tảng trong Workbook tr.131. Chữ 站 vừa là động từ (đứng) vừa là danh từ (ga).",
+   "sourceRefs": [
+    {
+     "sourceId": "src-hsk2-writing-pdf",
+     "pdfPage": 14,
+     "printedPage": 14,
+     "section": "Sách viết tr.14 (trang ảnh thứ 14)"
+    }
+   ],
+   "chars": [
+    {
+     "id": "w-h2l14-yan",
+     "char": "眼",
+     "pinyin": "yǎn",
+     "hanViet": "NHÃN",
+     "meaningVi": "mắt",
+     "strokeCount": 11,
+     "radical": "目",
+     "radicalNameVi": "Mục tự bàng",
+     "word": {
+      "zh": "眼睛",
+      "pinyin": "yǎnjing",
+      "vi": "mắt; đôi mắt"
+     },
+     "sentence": {
+      "zh": "你看，那个女孩儿的眼睛多大啊！",
+      "pinyin": "Nǐ kàn, nàge nǚháir de yǎnjing duō dà a!",
+      "vi": "Bạn xem, mắt bé gái kia to biết bao!"
+     },
+     "tipVi": "眼 = 目 (5 nét bên trái) + 艮 (6 nét bên phải). Câu mẫu dùng cảm thán “多…啊” của bài.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 14,
+       "printedPage": 14,
+       "section": "眼"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l14-shui",
+     "char": "睡",
+     "pinyin": "shuì",
+     "hanViet": "THỤY",
+     "meaningVi": "ngủ",
+     "strokeCount": 13,
+     "radical": "目",
+     "radicalNameVi": "Mục tự bàng",
+     "word": {
+      "zh": "睡觉",
+      "pinyin": "shuìjiào",
+      "vi": "ngủ"
+     },
+     "sentence": {
+      "zh": "她睡觉睡得很晚。",
+      "pinyin": "Tā shuìjiào shuì de hěn wǎn.",
+      "vi": "Cô ấy ngủ rất muộn."
+     },
+     "tipVi": "睡 = 目 (5 nét bên trái) + 垂 (8 nét bên phải). Bộ 目 liên quan đến mắt — nhắm mắt để ngủ.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 14,
+       "printedPage": 14,
+       "section": "睡"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l14-zhan",
+     "char": "站",
+     "pinyin": "zhàn",
+     "hanViet": "TRẠM",
+     "meaningVi": "đứng (động từ); ga (danh từ)",
+     "strokeCount": 10,
+     "radical": "立",
+     "radicalNameVi": "Lập tự bàng",
+     "word": {
+      "zh": "站着",
+      "pinyin": "zhànzhe",
+      "vi": "đang đứng"
+     },
+     "sentence": {
+      "zh": "门口站着一个人。",
+      "pinyin": "Ménkǒu zhànzhe yí gè rén.",
+      "vi": "Trước cửa có một người đang đứng."
+     },
+     "word2": {
+      "zh": "火车站",
+      "pinyin": "huǒchēzhàn",
+      "vi": "ga tàu hỏa"
+     },
+     "sentence2": {
+      "zh": "火车站里有很多人。",
+      "pinyin": "Huǒchēzhàn li yǒu hěn duō rén.",
+      "vi": "Trong ga tàu hỏa có rất nhiều người."
+     },
+     "tipVi": "站 = 立 (5 nét bên trái) + 占 (5 nét bên phải). Chữ đa loại từ: động từ “đứng” （站着） và danh từ “ga” （火车站）.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 14,
+       "printedPage": 14,
+       "section": "站"
       }
      ]
     }

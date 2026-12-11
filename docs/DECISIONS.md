@@ -464,3 +464,8 @@ Hoa kiểm trên điện thoại và KHÔNG nghiệm thu: (1) ô chép hiện s�
 
 - Bài 13 trọn gói theo D44: TB in 112–120 + WB in 121–130 + viết 都/那/教 + nghe ôn 39/199. 24 câu, 13 từ (4/4/3/2), KP 双宾语句（2)/比较句（7)(8) + mẹo 咖啡杯 + foundation 右耳旁/反文旁. contentVersion `20261211-hsk2-l13-wb`. Chưa summaryAudio.
 - QA phán quyết: Nghe Q5 = B (hình in là biển nhà vệ sinh trong tòa nhà — hình vẽ lại bổ sung biển pictogram); Viết I 25C/26B/27A đúng bộ thủ in; word2/sentence2 của 教 giữ dữ liệu phụ không hiển thị (backlog UI). Hình wb-q2-brothers vẽ lại em cao hơn anh. Mốc asr-draft; chưa nghe bằng tai/thiết bị thật.
+
+## D51 — 2026-12-11 · HSK 2 Bài 14 《一个人过年多没意思啊》 trọn gói
+
+- Bài 14 trọn gói theo D44: TB in 121–129 + WB in 131–140 + viết 眼/睡/站 + nghe ôn 38/175. 23 câu, 12 từ (2/4/3/3), KP 存现句（2)/程度副词“多”/复合趋向补语 + mẹo 喜欢上 + foundation 目字旁/立字旁. contentVersion `20261211-hsk2-l14-wb`. Chưa summaryAudio.
+- QA vòng 1 CHƯA ĐẠT: Workbook Nghe Q1 đáp án đúng bản in là B (ba học sinh chạy trong hành lang — đã ra khỏi lớp), không phải C (bước vào lớp); hình đáp án vẽ lại trẻ đang chạy; Hán–Việt 眼睛 = NHÃN TINH. Sửa trong nhánh, vòng 2 ĐẠT. Mốc asr-draft; chưa nghe bằng tai/thiết bị thật.

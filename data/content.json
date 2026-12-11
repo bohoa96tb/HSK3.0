@@ -1,5 +1,5 @@
 {
- "contentVersion": "20261204-hsk2-l78-summary1",
+ "contentVersion": "20261211-hsk2-l11-wb",
  "generatedNote": "Dữ liệu đã duyệt thủ công từ nguồn Baulchino ngày 2026-10-31. Không có nội dung tự sinh.",
  "sources": [
   {
@@ -1246,11 +1246,18 @@
      "section": "Bài 11 · 我最喜欢吃中国菜"
     }
    ],
-   "textbookAudioTrackCount": null,
-   "workbookAudioTrackCount": null,
-   "publicationStatus": "catalogued",
-   "publicationNote": "Đã có trong mục lục đã đối chiếu bản in (Textbook HSK 2). Nội dung chưa biên soạn.",
-   "grammarIds": [],
+   "textbookAudioTrackCount": 8,
+   "workbookAudioTrackCount": 1,
+   "publicationStatus": "pilot-ready",
+   "publicationNote": "Đã biên soạn trọn gói theo kiểm kê trực tiếp Textbook (tr. in 093–101), Workbook (tr. in 101–110) và Sách luyện viết (tr. 11), theo mẫu Bài 10 HSK 2 + chuẩn D27/D28. 4 đoạn, 26 câu print-verified; 13 từ mới (4 nhóm); 6 điểm kiến thức (3 ngữ pháp + 2 mẹo 小语助力 + 1 Hán tự nền tảng); 10 câu hỏi in trong sách đặt tại đoạn theo D28; bộ chính 12 câu; 5 bài tự luyện; khu Workbook 模拟测练 đủ 30 câu (nghe 10, đọc 14, viết 6); khu Luyện viết bộ 4 chữ （他/体/病/疼）. Mốc đoạn audio là asr-draft, chưa nghe kiểm chứng bởi người.",
+   "grammarIds": [
+    "kp-hsk2-l11-zhe1",
+    "kp-hsk2-l11-zhe2",
+    "kp-hsk2-l11-zui",
+    "kp-hsk2-l11-tip-meishenmeshi",
+    "kp-hsk2-l11-tip-kai",
+    "kp-hsk2-l11-characters"
+   ],
    "sectionIds": [
     "intro",
     "prep",
@@ -93190,6 +93197,4480 @@
     ]
    },
    "summaryAudio": "audio/summary/hsk2-l10.mp3"
+  },
+  {
+   "lessonId": "hsk2-l11",
+   "intro": {
+    "goalVi": "Học cách nghe hiểu và mô tả tình trạng cơ thể, bệnh tình; dùng trợ từ động thái “着” để nói hành động hoặc trạng thái đang tiếp diễn, và phó từ mức độ “最” để nói một tính chất vượt mọi người hoặc vật cùng loại, qua câu chuyện Bạch Gia Nguyệt đau đầu được cô Vương đưa đi bệnh viện.",
+    "estimatedMinutes": 75,
+    "sections": [
+     {
+      "id": "intro",
+      "titleVi": "Bắt đầu"
+     },
+     {
+      "id": "prep",
+      "titleVi": "Từ cần biết"
+     },
+     {
+      "id": "knowledge",
+      "titleVi": "Hiểu cách dùng"
+     },
+     {
+      "id": "reader",
+      "titleVi": "Nghe & đọc"
+     },
+     {
+      "id": "exercises",
+      "titleVi": "Luyện tập"
+     },
+     {
+      "id": "apply",
+      "titleVi": "Tự nói"
+     },
+     {
+      "id": "summary",
+      "titleVi": "Tổng kết"
+     }
+    ],
+    "leadVi": "Tan học rồi mà Bạch Gia Nguyệt vẫn ngồi trong lớp vì đau đầu, cử động là đau. Cô Vương Nhất Phi lái xe đưa cô đi bệnh viện giữa trời tuyết rơi, Lý Văn gọi điện hỏi thăm rồi đến tận phòng thăm bạn. Uống thuốc xong đỡ đau, cô Vương làm mấy món Trung Quốc — món Gia Nguyệt thích nhất — cho cô ăn. Trang nhật ký cuối ngày khép lại câu chuyện. Bài này cũng mở bộ chữ viết thứ mười một: 他、体、病、疼.",
+    "outcomesVi": [
+     "Nhận diện và dùng 13 từ mới của bài (chia 4 nhóm theo 4 đoạn: 5 + 2 + 5 + 1).",
+     "Dùng trợ từ động thái “着” sau động từ để nói hành động/trạng thái tiếp diễn (“坐着”, “下着雪”, “开着车呢”), kể cả dạng phủ định và ba dạng câu hỏi.",
+     "Dùng phó từ mức độ “最” trước tính từ hoặc động từ tâm lý (“最喜欢吃中国菜”, “爸爸最高”).",
+     "Mô tả tình trạng cơ thể và bệnh tình: đau đầu, không thoải mái, uống thuốc, đi bệnh viện, hiệu thuốc.",
+     "Nghe hiểu và trả lời 10 câu hỏi của 4 đoạn; kể lại chuyện Gia Nguyệt đau đầu đi bệnh viện.",
+     "Luyện viết 4 chữ 他、体、病、疼 ở khu Luyện viết chữ Hán."
+    ],
+    "contextImage": {
+     "src": "assets/hsk2-lesson-11/context-headache.webp",
+     "alt": "Tranh minh họa: cô gái trẻ ngồi ôm đầu vì đau đầu trong lớp học, cô giáo đứng bên cạnh hỏi thăm",
+     "caption": "Tranh vẽ minh họa theo bối cảnh bài học (Textbook tr.093–094): Gia Nguyệt đau đầu sau giờ học, cô Vương hỏi thăm.",
+     "width": 1280,
+     "height": 853
+    },
+    "studyTipVi": "Ba điểm dễ nhầm của bài: (1) “着” đứng ngay sau động từ, tân ngữ (nếu có) đứng sau “着” (“下着雪”, “穿着白色的裤子”), không đặt tân ngữ chen giữa động từ và “着”; (2) Phủ định của “着” dùng “没（有）” trước động từ (“门没开着”), không dùng “不”; (3) “最” đứng trước tính từ/động từ tâm lý để nói nhất trong nhóm (“最喜欢”, “最高”), khác với “很” chỉ nói mức độ cao thông thường. Cả 4 đoạn đều có câu hỏi in sẵn nằm ngay dưới từng đoạn ở mục Nghe & đọc.",
+    "foundationSummaryVi": "Phần Hán tự (Workbook tr.101 + sách viết Bài 11): hai bộ 单人旁 （亻） và 病字头 （疒） qua bốn chữ 他、体、病、疼. Chi tiết và bài tập viết từng nét ở khu Luyện viết chữ Hán của bài.",
+    "courseTagsVi": "HSK 2 · Bài 11 · 我最喜欢吃中国菜",
+    "priorLessonNoteVi": "Nối tiếp Bài 10 (câu chủ–vị làm vị ngữ, câu hỏi lựa chọn “还是”, mẫu “就要……了”): Bài 11 quay lại với Bạch Gia Nguyệt, cô Vương Nhất Phi và Lý Văn trong một ngày tuyết rơi — Gia Nguyệt đau đầu và được đưa đi bệnh viện.",
+    "priorLessonId": "hsk2-l10"
+   },
+   "prepWords": [
+    {
+     "id": "h2l11-w01",
+     "zh": "头",
+     "pinyin": "tóu",
+     "vi": "đầu",
+     "hanViet": "ĐẦU",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 110,
+       "printedPage": 94,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-2",
+      "start": 0.32,
+      "end": 0.89,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l11-w02",
+     "zh": "疼",
+     "pinyin": "téng",
+     "vi": "đau",
+     "hanViet": "ĐÔNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 110,
+       "printedPage": 94,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-2",
+      "start": 2.45,
+      "end": 3.18,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l11-w03",
+     "zh": "经常",
+     "pinyin": "jīngcháng",
+     "vi": "thường xuyên; hay",
+     "hanViet": "KINH THƯỜNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 110,
+       "printedPage": 94,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-2",
+      "start": 4.74,
+      "end": 5.78,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l11-w04",
+     "zh": "动",
+     "pinyin": "dòng",
+     "vi": "cử động; động đậy",
+     "hanViet": "ĐỘNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 110,
+       "printedPage": 94,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-2",
+      "start": 7.5,
+      "end": 8.05,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l11-w05",
+     "zh": "着",
+     "pinyin": "zhe",
+     "vi": "trợ từ: chỉ hành động/trạng thái tiếp diễn (đứng sau động từ)",
+     "hanViet": "TRƯỚC",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 110,
+       "printedPage": 94,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-2",
+      "start": 9.58,
+      "end": 9.85,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l11-w06",
+     "zh": "路上",
+     "pinyin": "lùshang",
+     "vi": "trên đường; dọc đường",
+     "hanViet": "LỘ THƯỢNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 112,
+       "printedPage": 96,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-4",
+      "start": 0.44,
+      "end": 1.1,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l11-w07",
+     "zh": "慢",
+     "pinyin": "màn",
+     "vi": "chậm",
+     "hanViet": "MẠN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 112,
+       "printedPage": 96,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-4",
+      "start": 3.13,
+      "end": 3.55,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l11-w08",
+     "zh": "进",
+     "pinyin": "jìn",
+     "vi": "vào; mời vào",
+     "hanViet": "TIẾN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 114,
+       "printedPage": 98,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-6",
+      "start": 0.61,
+      "end": 1.23,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l11-w09",
+     "zh": "药",
+     "pinyin": "yào",
+     "vi": "thuốc",
+     "hanViet": "DƯỢC",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 114,
+       "printedPage": 98,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-6",
+      "start": 2.84,
+      "end": 3.39,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l11-w10",
+     "zh": "身体",
+     "pinyin": "shēntǐ",
+     "vi": "cơ thể; sức khỏe",
+     "hanViet": "THÂN THỂ",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 114,
+       "printedPage": 98,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-6",
+      "start": 4.87,
+      "end": 5.87,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l11-w11",
+     "zh": "时",
+     "pinyin": "shí",
+     "vi": "khi; lúc (khoảng thời gian)",
+     "hanViet": "THỜI",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 114,
+       "printedPage": 98,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-6",
+      "start": 7.93,
+      "end": 8.49,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l11-w12",
+     "zh": "最",
+     "pinyin": "zuì",
+     "vi": "nhất (mức độ cao nhất)",
+     "hanViet": "TỐI",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 114,
+       "printedPage": 98,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-6",
+      "start": 10.16,
+      "end": 10.7,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l11-w13",
+     "zh": "药店",
+     "pinyin": "yàodiàn",
+     "vi": "hiệu thuốc; nhà thuốc",
+     "hanViet": "DƯỢC ĐIẾM",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 115,
+       "printedPage": 99,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l11-8",
+      "start": 0.38,
+      "end": 1.26,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    }
+   ],
+   "prepGroups": [
+    {
+     "id": "h2l11-g1",
+     "dialogueId": "h2l11-text-1",
+     "titleVi": "Từ mới Đoạn 1 · Trong lớp học, Gia Nguyệt đau đầu",
+     "trackId": "trk-tb2-l11-2",
+     "trackLabelVi": "Track 11-2 · Từ mới Đoạn 1"
+    },
+    {
+     "id": "h2l11-g2",
+     "dialogueId": "h2l11-text-2",
+     "titleVi": "Từ mới Đoạn 2 · Trên xe của cô Vương, trời đang tuyết",
+     "trackId": "trk-tb2-l11-4",
+     "trackLabelVi": "Track 11-4 · Từ mới Đoạn 2"
+    },
+    {
+     "id": "h2l11-g3",
+     "dialogueId": "h2l11-text-3",
+     "titleVi": "Từ mới Đoạn 3 · Trong phòng, Lý Văn đến thăm",
+     "trackId": "trk-tb2-l11-6",
+     "trackLabelVi": "Track 11-6 · Từ mới Đoạn 3"
+    },
+    {
+     "id": "h2l11-g4",
+     "dialogueId": "h2l11-text-4",
+     "titleVi": "Từ mới Đoạn 4 · Nhật ký của Bạch Gia Nguyệt",
+     "trackId": "trk-tb2-l11-8",
+     "trackLabelVi": "Track 11-8 · Từ mới Đoạn 4"
+    }
+   ],
+   "knowledgePoints": [
+    {
+     "id": "kp-hsk2-l11-zhe1",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Trợ từ động thái “着” (1): hành động/trạng thái tiếp diễn",
+     "explanationVi": "Trợ từ động thái “着” dùng sau động từ, biểu thị hành động hoặc trạng thái đang tiếp diễn. Dạng phủ định là thêm “没（有）” vào trước động từ (Textbook tr.095).",
+     "pattern": "Động từ + 着 · Phủ định: 没（有）+ Động từ + 着",
+     "useWhenVi": "Dùng khi nói một hành động hoặc trạng thái đang kéo dài tại thời điểm nói: đang ngồi, cửa đang mở, tuyết đang rơi.",
+     "positionVi": "“着” đứng ngay sau động từ; khi phủ định, “没（有）” đứng trước động từ, “着” vẫn giữ nguyên sau động từ.",
+     "examples": [
+      {
+       "zh": "那你在这儿坐着。",
+       "pinyin": "Nà nǐ zài zhèr zuòzhe.",
+       "noteVi": "Thế em cứ ngồi ở đây. (ví dụ trong sách, tr.095 — cũng là câu trong Đoạn 1)"
+      },
+      {
+       "zh": "教室的门开着。",
+       "pinyin": "Jiàoshì de mén kāizhe.",
+       "noteVi": "Cửa phòng học đang mở. (ví dụ trong sách, tr.095)"
+      },
+      {
+       "zh": "教室的门没开着。",
+       "pinyin": "Jiàoshì de mén méi kāizhe.",
+       "noteVi": "Cửa phòng học không mở. (ví dụ phủ định trong sách, tr.095)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu phủ định ĐÚNG của “教室的门开着”:",
+      "stemZh": "“教室的门开着”的否定形式是？",
+      "options": [
+       {
+        "zh": "教室的门没开着。",
+        "vi": "没 + động từ + 着 — đúng"
+       },
+       {
+        "zh": "教室的门不开着。",
+        "vi": "dùng 不 để phủ định “着” — sai"
+       }
+      ],
+      "answer": "1",
+      "explanationVi": "Sách (tr.095): dạng phủ định của “着” là thêm “没（有）” trước động từ — “教室的门没开着”, không dùng “不”."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 111,
+       "printedPage": 95,
+       "section": "小语讲堂 · 动态助词“着”（1）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l11-s5"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l11-zhe2",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Trợ từ động thái “着” (2): vị trí tân ngữ và câu hỏi",
+     "explanationVi": "Trong câu biểu thị hành động hoặc trạng thái tiếp diễn, tân ngữ phải đứng sau trợ từ động thái “着”. Câu hỏi có ba dạng: (1) thêm “吗” ở cuối câu; (2) thêm “没有” ở cuối câu; (3) Động từ + 没 + Động từ + 着 (Textbook tr.097).",
+     "pattern": "Động từ + 着 + Tân ngữ · Hỏi: …着吗？ / …着没有？ / Động từ+没+Động từ+着？",
+     "useWhenVi": "Dùng khi câu “着” có tân ngữ (tuyết, quần, cà phê, xe…) và khi hỏi xem hành động/trạng thái có đang tiếp diễn hay không.",
+     "positionVi": "Tân ngữ đứng sau “着”, không chen giữa động từ và “着”; ba dạng câu hỏi đều giữ “着” ngay sau động từ.",
+     "examples": [
+      {
+       "zh": "现在路上车多，还下着雪，我开慢一点儿。",
+       "pinyin": "Xiànzài lùshang chē duō, hái xiàzhe xuě, wǒ kāi màn yìdiǎnr.",
+       "noteVi": "Bây giờ trên đường nhiều xe, trời còn đang rơi tuyết, cô lái chậm một chút. (ví dụ trong sách, tr.097 — cũng là câu trong Đoạn 2)"
+      },
+      {
+       "zh": "她穿着白色的裤子。",
+       "pinyin": "Tā chuānzhe báisè de kùzi.",
+       "noteVi": "Cô ấy đang mặc chiếc quần màu trắng. (ví dụ trong sách, tr.097)"
+      },
+      {
+       "zh": "陈天中没拿着咖啡。",
+       "pinyin": "Chén Tiānzhōng méi názhe kāfēi.",
+       "noteVi": "Trần Thiên Trung không cầm cà phê. (ví dụ trong sách, tr.097)"
+      },
+      {
+       "zh": "教室的门开着吗？",
+       "pinyin": "Jiàoshì de mén kāizhe ma?",
+       "noteVi": "Cửa phòng học có đang mở không? (câu hỏi dạng 1, tr.097)"
+      },
+      {
+       "zh": "白家月坐着没有？",
+       "pinyin": "Bái Jiāyuè zuòzhe méiyǒu?",
+       "noteVi": "Bạch Gia Nguyệt có đang ngồi không? (câu hỏi dạng 2, tr.097)"
+      },
+      {
+       "zh": "她拿没拿着手机？",
+       "pinyin": "Tā ná méi názhe shǒujī?",
+       "noteVi": "Cô ấy có đang cầm điện thoại không? (câu hỏi dạng 3, tr.097)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu đặt tân ngữ ĐÚNG vị trí với “着”:",
+      "stemZh": "哪个句子对？",
+      "options": [
+       {
+        "zh": "她穿着白色的裤子。",
+        "vi": "Động từ + 着 + tân ngữ — đúng"
+       },
+       {
+        "zh": "她穿白色的裤子着。",
+        "vi": "tân ngữ chen trước “着” — sai"
+       }
+      ],
+      "answer": "1",
+      "explanationVi": "Sách (tr.097): trong câu tiếp diễn, tân ngữ phải đứng sau “着” — “穿着白色的裤子”."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 113,
+       "printedPage": 97,
+       "section": "小语讲堂 · 动态助词“着”（2）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l11-s7",
+      "h2l11-s10"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l11-zui",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Phó từ mức độ “最”: nhất trong nhóm",
+     "explanationVi": "Phó từ mức độ “最” dùng trước tính từ hoặc động từ tâm lý, biểu thị một tính chất nào đó vượt mọi người hoặc vật cùng loại (Textbook tr.099).",
+     "pattern": "最 + Tính từ / Động từ tâm lý",
+     "useWhenVi": "Dùng khi so sánh trong một nhóm và nói cái nhất: thích nhất, cao nhất, nói tiếng Trung tốt nhất lớp.",
+     "positionVi": "“最” đứng ngay trước tính từ hoặc động từ tâm lý mà nó bổ nghĩa.",
+     "examples": [
+      {
+       "zh": "你最喜欢吃中国菜。",
+       "pinyin": "Nǐ zuì xǐhuan chī Zhōngguó cài.",
+       "noteVi": "Em thích ăn món Trung Quốc nhất. (ví dụ trong sách, tr.099 — cũng là câu trong Đoạn 3)"
+      },
+      {
+       "zh": "在我们家，爸爸最高。",
+       "pinyin": "Zài wǒmen jiā, bàba zuì gāo.",
+       "noteVi": "Trong nhà chúng tôi, bố cao nhất. (ví dụ trong sách, tr.099)"
+      },
+      {
+       "zh": "你们班谁说中文说得最好？",
+       "pinyin": "Nǐmen bān shéi shuō Zhōngwén shuō de zuì hǎo?",
+       "noteVi": "Lớp các bạn ai nói tiếng Trung tốt nhất? (ví dụ trong sách, tr.099)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu dùng ĐÚNG “最”:",
+      "stemZh": "哪个句子对？",
+      "options": [
+       {
+        "zh": "在我们家，爸爸最高。",
+        "vi": "最 + tính từ 高 — đúng"
+       },
+       {
+        "zh": "在我们家，爸爸高最。",
+        "vi": "“最” đứng sau tính từ — sai"
+       }
+      ],
+      "answer": "1",
+      "explanationVi": "Sách (tr.099): “最” đứng trước tính từ hoặc động từ tâm lý — “爸爸最高”, “最喜欢”."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 115,
+       "printedPage": 99,
+       "section": "小语讲堂 · 程度副词“最”"
+      }
+     ],
+     "sentenceIds": [
+      "h2l11-s21"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l11-tip-meishenmeshi",
+     "kind": "grammar",
+     "kindLabel": "Mẹo · 小语助力",
+     "title": "Mẹo ngữ cảnh: “没什么事” — không có việc gì quan trọng",
+     "explanationVi": "Theo Tiểu Ngữ trợ lực của sách (tr.096), “没什么事” có nghĩa là “没有重要的事” — không có việc gì quan trọng. Đây là câu trả lời xã giao khi người kia đang bận (đang lái xe, đang làm việc) mà mình gọi tới chỉ vì việc nhỏ.",
+     "pattern": "没什么事。= 没有重要的事。",
+     "useWhenVi": "Dùng khi trả lời câu hỏi “你找她有事吗？” mà việc của mình không gấp, không quan trọng, để người nghe yên tâm.",
+     "positionVi": "“没什么事” thường đứng một mình thành câu trả lời ngắn, trước khi nói tiếp nội dung chính.",
+     "examples": [
+      {
+       "zh": "没什么事。今天雪这么大，你们开车去哪儿啊？",
+       "pinyin": "Méi shénme shì. Jīntiān xuě zhème dà, nǐmen kāichē qù nǎr a?",
+       "noteVi": "Không có việc gì quan trọng đâu. Hôm nay tuyết to thế này, các bạn lái xe đi đâu vậy? (Đoạn 2, Textbook tr.096)"
+      }
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 112,
+       "printedPage": 96,
+       "section": "小语助力 · 没什么事"
+      }
+     ],
+     "sentenceIds": [
+      "h2l11-s11"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l11-tip-kai",
+     "kind": "grammar",
+     "kindLabel": "Mẹo · 小语助力",
+     "title": "Mẹo ngữ cảnh: “开” — kê, viết đơn thuốc",
+     "explanationVi": "Theo Tiểu Ngữ trợ lực của sách (tr.098), “开” trong “医生开了一些药” có nghĩa là viết ra, kê (đơn thuốc) — bác sĩ kê thuốc cho bệnh nhân, không phải “mở” thuốc.",
+     "pattern": "医生 + 开 + 药（方）",
+     "useWhenVi": "Dùng khi nói bác sĩ kê đơn thuốc sau khi khám bệnh.",
+     "positionVi": "“开” đứng trước tân ngữ chỉ thuốc hoặc đơn thuốc （药 / 药方）.",
+     "examples": [
+      {
+       "zh": "医生开了一些药，吃完就好多了。",
+       "pinyin": "Yīshēng kāile yìxiē yào, chīwán jiù hǎoduō le.",
+       "noteVi": "Bác sĩ kê một ít thuốc, uống xong thì đỡ nhiều rồi. (Đoạn 3, Textbook tr.098)"
+      }
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 114,
+       "printedPage": 98,
+       "section": "小语助力 · 开（药方）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l11-s16"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l11-characters",
+     "kind": "foundation-characters",
+     "kindLabel": "Hán tự nền tảng",
+     "title": "Hán tự nền tảng: bộ Đơn nhân bàng 单人旁 （亻） và bộ Bệnh tự đầu 病字头 （疒）",
+     "explanationVi": "Workbook (tr.101) giới thiệu hai bộ thủ: 单人旁 (dānrénpáng — bộ Nhân đứng, dạng của 人 khi đứng bên trái, liên quan đến con người) với chữ ví dụ 他、体； và 病字头 (bìngzìtóu — bộ Bệnh, liên quan đến bệnh tật, đau ốm) với chữ ví dụ 病、疼.",
+     "pattern": "亻 + 也 = 他 · 亻 + 本 = 体 · 疒 + 丙 = 病 · 疒 + 冬 = 疼",
+     "useWhenVi": "Gặp bộ 亻 bên trái thường liên quan đến con người （他， 体）; gặp bộ 疒 bao phía trên thường liên quan đến bệnh và cảm giác đau （病， 疼）.",
+     "positionVi": "Bộ 亻 nằm ở nửa bên trái của chữ (2 nét: phẩy + sổ); bộ 疒 bao phía trên và bên trái của chữ (5 nét).",
+     "examples": [
+      {
+       "zh": "他们",
+       "pinyin": "tāmen",
+       "noteVi": "họ; chúng nó — chữ mẫu 他 có bộ 亻 (Workbook tr.101)"
+      },
+      {
+       "zh": "身体",
+       "pinyin": "shēntǐ",
+       "noteVi": "cơ thể; sức khỏe — chữ mẫu 体 có bộ 亻 (Workbook tr.101)"
+      },
+      {
+       "zh": "生病",
+       "pinyin": "shēngbìng",
+       "noteVi": "bị bệnh; ốm — chữ mẫu 病 có bộ 疒 (Workbook tr.101)"
+      },
+      {
+       "zh": "头疼",
+       "pinyin": "tóuténg",
+       "noteVi": "đau đầu — chữ mẫu 疼 có bộ 疒 (Workbook tr.102)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chữ nào sau đây mang bộ 病字头 （疒）?",
+      "stemZh": "选有“病”字头的字：",
+      "options": [
+       {
+        "zh": "体",
+        "vi": "亻 + 本 — mang bộ 单人旁"
+       },
+       {
+        "zh": "疼",
+        "vi": "疒 + 冬 — đúng, mang bộ 病字头"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "疼 = 疒 + 冬 （病字头 — liên quan đến đau ốm); còn 体 mang bộ 单人旁 亻 (Workbook tr.101–102)."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-workbook-pdf",
+       "pdfPage": 108,
+       "printedPage": 101,
+       "section": "汉字 · 单人旁 / 病字头"
+      }
+     ],
+     "sentenceIds": [],
+     "exerciseIds": []
+    }
+   ],
+   "reader": {
+    "passageId": "reader-hsk2-l11",
+    "titleVi": "Nghe và đọc bốn đoạn của bài",
+    "headingVi": "Bốn đoạn: trong lớp học đau đầu — trên xe trời tuyết — Lý Văn đến thăm — nhật ký của Gia Nguyệt",
+    "noteVi": "Mỗi đoạn có track riêng của sách; từ mới của đoạn đọc ở track ngay sau. Câu hỏi in trong sách nằm ngay dưới đoạn của chúng (làm tại chỗ, tính chung tiến độ với bộ Luyện tập).",
+    "sentences": [
+     {
+      "id": "h2l11-s1",
+      "speaker": "Vương Nhất Phi",
+      "zh": "家月，都下课了，你怎么还不回家？",
+      "pinyin": "Jiāyuè, dōu xiàkè le, nǐ zěnme hái bù huí jiā?",
+      "vi": "Gia Nguyệt, tan học rồi, sao em vẫn chưa về nhà?",
+      "passageId": "h2l11-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 110,
+        "printedPage": 94,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-1",
+       "start": 0.71,
+       "end": 5.09,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s2",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "我头疼，不太舒服。",
+      "pinyin": "Wǒ tóu téng, bú tài shūfu.",
+      "vi": "Em đau đầu, không được thoải mái lắm ạ.",
+      "passageId": "h2l11-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 110,
+        "printedPage": 94,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-1",
+       "start": 5.91,
+       "end": 8.53,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s3",
+      "speaker": "Vương Nhất Phi",
+      "zh": "你这几天经常头疼，去医院看看吧。",
+      "pinyin": "Nǐ zhè jǐ tiān jīngcháng tóu téng, qù yīyuàn kànkan ba.",
+      "vi": "Mấy hôm nay em thường xuyên đau đầu, đi bệnh viện khám xem sao.",
+      "passageId": "h2l11-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 110,
+        "printedPage": 94,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-1",
+       "start": 9.55,
+       "end": 14.01,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s4",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "我想休息一下，现在不能动，一动就疼。",
+      "pinyin": "Wǒ xiǎng xiūxi yíxià, xiànzài bù néng dòng, yí dòng jiù téng.",
+      "vi": "Em muốn nghỉ một chút, bây giờ không cử động được, cứ động là đau.",
+      "passageId": "h2l11-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 110,
+        "printedPage": 94,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-1",
+       "start": 14.81,
+       "end": 19.79,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s5",
+      "speaker": "Vương Nhất Phi",
+      "zh": "那你在这儿坐着，我去开车，一会儿送你去医院。",
+      "pinyin": "Nà nǐ zài zhèr zuòzhe, wǒ qù kāichē, yíhuìr sòng nǐ qù yīyuàn.",
+      "vi": "Thế em cứ ngồi ở đây, cô đi lấy xe, lát nữa đưa em đi bệnh viện.",
+      "passageId": "h2l11-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 110,
+        "printedPage": 94,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-1",
+       "start": 20.81,
+       "end": 26.23,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s6",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "谢谢王老师。",
+      "pinyin": "Xièxie Wáng lǎoshī.",
+      "vi": "Em cảm ơn cô Vương ạ.",
+      "passageId": "h2l11-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 110,
+        "printedPage": 94,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-1",
+       "start": 27.37,
+       "end": 29.03,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s7",
+      "speaker": "Vương Nhất Phi",
+      "zh": "现在路上车多，还下着雪，我开慢一点儿。",
+      "pinyin": "Xiànzài lùshang chē duō, hái xiàzhe xuě, wǒ kāi màn yìdiǎnr.",
+      "vi": "Bây giờ trên đường nhiều xe, trời còn đang rơi tuyết, cô lái chậm một chút.",
+      "passageId": "h2l11-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 112,
+        "printedPage": 96,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-3",
+       "start": 0.75,
+       "end": 5.47,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s8",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "没问题，现在头没那么疼了。",
+      "pinyin": "Méi wèntí, xiànzài tóu méi nàme téng le.",
+      "vi": "Không sao ạ, bây giờ đầu em không đau như lúc nãy nữa.",
+      "passageId": "h2l11-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 112,
+        "printedPage": 96,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-3",
+       "start": 6.49,
+       "end": 11.11,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s9",
+      "speaker": "Vương Nhất Phi",
+      "zh": "好。李文来电话了，你帮我接一下。",
+      "pinyin": "Hǎo. Lǐ Wén lái diànhuà le, nǐ bāng wǒ jiē yíxià.",
+      "vi": "Ừ. Lý Văn gọi điện tới, em nghe giúp cô nhé.",
+      "passageId": "h2l11-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 112,
+        "printedPage": 96,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-3",
+       "start": 12.01,
+       "end": 16.27,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s10",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "喂，李文，王老师开着车呢，你找她有事吗？",
+      "pinyin": "Wéi, Lǐ Wén, Wáng lǎoshī kāizhe chē ne, nǐ zhǎo tā yǒu shì ma?",
+      "vi": "A lô, Lý Văn, cô Vương đang lái xe, cậu tìm cô có việc gì không?",
+      "passageId": "h2l11-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 112,
+        "printedPage": 96,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-3",
+       "start": 17.13,
+       "end": 23.83,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s11",
+      "speaker": "Lý Văn",
+      "zh": "没什么事。今天雪这么大，你们开车去哪儿啊？",
+      "pinyin": "Méi shénme shì. Jīntiān xuě zhème dà, nǐmen kāichē qù nǎr a?",
+      "vi": "Không có việc gì quan trọng đâu. Hôm nay tuyết to thế này, các cậu lái xe đi đâu vậy?",
+      "passageId": "h2l11-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 112,
+        "printedPage": 96,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-3",
+       "start": 24.65,
+       "end": 29.35,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s12",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "去医院，我头有点儿疼。",
+      "pinyin": "Qù yīyuàn, wǒ tóu yǒudiǎnr téng.",
+      "vi": "Đi bệnh viện, đầu tớ hơi đau.",
+      "passageId": "h2l11-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 112,
+        "printedPage": 96,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-3",
+       "start": 29.99,
+       "end": 34.19,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s13",
+      "speaker": "Lý Văn",
+      "zh": "那我一会儿去看看你。",
+      "pinyin": "Nà wǒ yíhuìr qù kànkan nǐ.",
+      "vi": "Thế lát nữa tớ đến thăm cậu.",
+      "passageId": "h2l11-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 112,
+        "printedPage": 96,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-3",
+       "start": 35.11,
+       "end": 37.77,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s14",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "李文，快请进！",
+      "pinyin": "Lǐ Wén, kuài qǐng jìn!",
+      "vi": "Lý Văn, mau vào đi!",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 0,
+       "end": 2.67,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s15",
+      "speaker": "Lý Văn",
+      "zh": "家月，你怎么样了？头还疼吗？",
+      "pinyin": "Jiāyuè, nǐ zěnmeyàng le? Tóu hái téng ma?",
+      "vi": "Gia Nguyệt, cậu thế nào rồi? Đầu còn đau không?",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 3.19,
+       "end": 6.67,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s16",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "不那么疼了。医生开了一些药，吃完就好多了。",
+      "pinyin": "Bú nàme téng le. Yīshēng kāile yìxiē yào, chīwán jiù hǎoduō le.",
+      "vi": "Không đau như trước nữa. Bác sĩ kê một ít thuốc, uống xong thì đỡ nhiều rồi.",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 7.27,
+       "end": 12.89,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s17",
+      "speaker": "Lý Văn",
+      "zh": "那就好！",
+      "pinyin": "Nà jiù hǎo!",
+      "vi": "Thế thì tốt rồi!",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 13.63,
+       "end": 15.03,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s18",
+      "speaker": "Vương Nhất Phi",
+      "zh": "家月，你想不想吃点儿东西？",
+      "pinyin": "Jiāyuè, nǐ xiǎng bu xiǎng chī diǎnr dōngxi?",
+      "vi": "Gia Nguyệt, em có muốn ăn chút gì không?",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 15.79,
+       "end": 19.31,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s19",
+      "speaker": "Lý Văn",
+      "zh": "吃点儿吧，身体不舒服时更要好好吃饭。",
+      "pinyin": "Chī diǎnr ba, shēntǐ bù shūfu shí gèng yào hǎohǎo chī fàn.",
+      "vi": "Ăn một chút đi, lúc cơ thể không thoải mái càng phải ăn uống cho đàng hoàng.",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 20.07,
+       "end": 24.83,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s20",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "吃点儿什么呢？",
+      "pinyin": "Chī diǎnr shénme ne?",
+      "vi": "Ăn chút gì bây giờ nhỉ?",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 25.65,
+       "end": 27.49,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s21",
+      "speaker": "Vương Nhất Phi",
+      "zh": "你最喜欢吃中国菜，我做几个中国菜吧。",
+      "pinyin": "Nǐ zuì xǐhuan chī Zhōngguó cài, wǒ zuò jǐ gè Zhōngguó cài ba.",
+      "vi": "Em thích ăn món Trung Quốc nhất, cô làm mấy món Trung Quốc nhé.",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 27.99,
+       "end": 32.77,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s22",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "好的，谢谢王老师。",
+      "pinyin": "Hǎo de, xièxie Wáng lǎoshī.",
+      "vi": "Vâng ạ, em cảm ơn cô Vương.",
+      "passageId": "h2l11-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 114,
+        "printedPage": 98,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-5",
+       "start": 33.37,
+       "end": 36.13,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s23",
+      "speaker": "Bạch Gia Nguyệt (nhật ký)",
+      "zh": "我这几天经常头疼，从药店买了点儿药，没去医院。",
+      "pinyin": "Wǒ zhè jǐ tiān jīngcháng tóu téng, cóng yàodiàn mǎile diǎnr yào, méi qù yīyuàn.",
+      "vi": "Mấy hôm nay mình thường xuyên đau đầu, mua một ít thuốc ở hiệu thuốc, không đi bệnh viện.",
+      "passageId": "h2l11-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 115,
+        "printedPage": 99,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-7",
+       "start": 0.89,
+       "end": 7.37,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s24",
+      "speaker": "Bạch Gia Nguyệt (nhật ký)",
+      "zh": "今天下课后，王老师看我不舒服，就送我去医院了。",
+      "pinyin": "Jīntiān xiàkè hòu, Wáng lǎoshī kàn wǒ bù shūfu, jiù sòng wǒ qù yīyuàn le.",
+      "vi": "Hôm nay sau giờ học, cô Vương thấy mình không thoải mái nên đưa mình đi bệnh viện.",
+      "passageId": "h2l11-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 115,
+        "printedPage": 99,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-7",
+       "start": 7.75,
+       "end": 13.77,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s25",
+      "speaker": "Bạch Gia Nguyệt (nhật ký)",
+      "zh": "从医院回来，李文也来看我了。",
+      "pinyin": "Cóng yīyuàn huílai, Lǐ Wén yě lái kàn wǒ le.",
+      "vi": "Từ bệnh viện về, Lý Văn cũng đến thăm mình.",
+      "passageId": "h2l11-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 115,
+        "printedPage": 99,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-7",
+       "start": 14.19,
+       "end": 18.27,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l11-s26",
+      "speaker": "Bạch Gia Nguyệt (nhật ký)",
+      "zh": "现在他们都回去了，我也要睡觉了。",
+      "pinyin": "Xiànzài tāmen dōu huíqù le, wǒ yě yào shuìjiào le.",
+      "vi": "Bây giờ họ đều về rồi, mình cũng đi ngủ đây.",
+      "passageId": "h2l11-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 115,
+        "printedPage": 99,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l11-7",
+       "start": 18.61,
+       "end": 23.13,
+       "status": "asr-draft"
+      }
+     }
+    ],
+    "vocab": [],
+    "audioTracks": [
+     {
+      "id": "trk-tb2-l11-1",
+      "label": "Track 11-1 · Đoạn 1 (trong lớp học, Gia Nguyệt đau đầu)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-1.mp3",
+      "durationSec": 29.57,
+      "bookRef": "Textbook HSK 2 track 11-1",
+      "segments": [
+       {
+        "sentenceId": "h2l11-s1",
+        "start": 0.71,
+        "end": 5.09,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s2",
+        "start": 5.91,
+        "end": 8.53,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s3",
+        "start": 9.55,
+        "end": 14.01,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s4",
+        "start": 14.81,
+        "end": 19.79,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s5",
+        "start": 20.81,
+        "end": 26.23,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s6",
+        "start": 27.37,
+        "end": 29.03,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l11-2",
+      "label": "Track 11-2 · Từ mới Đoạn 1",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-2.mp3",
+      "durationSec": 11.19,
+      "bookRef": "Textbook HSK 2 track 11-2",
+      "segments": [],
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l11-3",
+      "label": "Track 11-3 · Đoạn 2 (trên xe của cô Vương)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-3.mp3",
+      "durationSec": 38.62,
+      "bookRef": "Textbook HSK 2 track 11-3",
+      "segments": [
+       {
+        "sentenceId": "h2l11-s7",
+        "start": 0.75,
+        "end": 5.47,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s8",
+        "start": 6.49,
+        "end": 11.11,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s9",
+        "start": 12.01,
+        "end": 16.27,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s10",
+        "start": 17.13,
+        "end": 23.83,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s11",
+        "start": 24.65,
+        "end": 29.35,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s12",
+        "start": 29.99,
+        "end": 34.19,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s13",
+        "start": 35.11,
+        "end": 37.77,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l11-4",
+      "label": "Track 11-4 · Từ mới Đoạn 2",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-4.mp3",
+      "durationSec": 5.07,
+      "bookRef": "Textbook HSK 2 track 11-4",
+      "segments": [],
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l11-5",
+      "label": "Track 11-5 · Đoạn 3 (Lý Văn đến thăm)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-5.mp3",
+      "durationSec": 36.7,
+      "bookRef": "Textbook HSK 2 track 11-5",
+      "segments": [
+       {
+        "sentenceId": "h2l11-s14",
+        "start": 0,
+        "end": 2.67,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s15",
+        "start": 3.19,
+        "end": 6.67,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s16",
+        "start": 7.27,
+        "end": 12.89,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s17",
+        "start": 13.63,
+        "end": 15.03,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s18",
+        "start": 15.79,
+        "end": 19.31,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s19",
+        "start": 20.07,
+        "end": 24.83,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s20",
+        "start": 25.65,
+        "end": 27.49,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s21",
+        "start": 27.99,
+        "end": 32.77,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s22",
+        "start": 33.37,
+        "end": 36.13,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l11-6",
+      "label": "Track 11-6 · Từ mới Đoạn 3",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-6.mp3",
+      "durationSec": 13.06,
+      "bookRef": "Textbook HSK 2 track 11-6",
+      "segments": [],
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l11-7",
+      "label": "Track 11-7 · Đoạn 4 (nhật ký của Gia Nguyệt)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-7.mp3",
+      "durationSec": 23.86,
+      "bookRef": "Textbook HSK 2 track 11-7",
+      "segments": [
+       {
+        "sentenceId": "h2l11-s23",
+        "start": 0.89,
+        "end": 7.37,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s24",
+        "start": 7.75,
+        "end": 13.77,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s25",
+        "start": 14.19,
+        "end": 18.27,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l11-s26",
+        "start": 18.61,
+        "end": 23.13,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l11-8",
+      "label": "Track 11-8 · Từ mới Đoạn 4",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-11/11-8.mp3",
+      "durationSec": 3.7,
+      "bookRef": "Textbook HSK 2 track 11-8",
+      "segments": [],
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-wb2-l11-1",
+      "label": "Track Workbook 11-1 · Mô phỏng Nghe (模拟测练)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-workbook/lesson-11/11-1.mp3",
+      "durationSec": 566.48,
+      "bookRef": "Workbook HSK 2 track 11-1",
+      "segments": [],
+      "segmentsStatus": "unverified"
+     }
+    ],
+    "passages": [
+     {
+      "id": "h2l11-text-1",
+      "title": "课文 1 · Trong lớp học, Gia Nguyệt đau đầu",
+      "context": "Trong lớp học, Vương Nhất Phi và Bạch Gia Nguyệt đang trò chuyện (Textbook tr.094).",
+      "audioTrackId": "trk-tb2-l11-1",
+      "sentenceIds": [
+       "h2l11-s1",
+       "h2l11-s2",
+       "h2l11-s3",
+       "h2l11-s4",
+       "h2l11-s5",
+       "h2l11-s6"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 110,
+        "printedPage": 94,
+        "section": "课文 1"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l11-text1-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (in trong sách, Textbook tr.094, track 11-1): Bây giờ Bạch Gia Nguyệt đang ở đâu?",
+        "promptZh": "白家月现在在哪儿？",
+        "promptPinyin": "Bái Jiāyuè xiànzài zài nǎr?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "医院",
+          "pinyin": "yīyuàn",
+          "vi": "bệnh viện"
+         },
+         {
+          "id": "2",
+          "zh": "家里",
+          "pinyin": "jiā li",
+          "vi": "ở nhà"
+         },
+         {
+          "id": "3",
+          "zh": "教室",
+          "pinyin": "jiàoshì",
+          "vi": "phòng học"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.094. Đáp án C 教室： lời dẫn đoạn nói “在教室，王一飞和白家月在聊天儿” và Gia Nguyệt nói “我头疼，不太舒服” ngay trong lớp (Đoạn 1, câu 2).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 110,
+          "printedPage": 94,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-1",
+         "start": 5.91,
+         "end": 8.53,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l11-text1-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (in trong sách, Textbook tr.094, track 11-1): Bây giờ Vương Nhất Phi đi làm gì?",
+        "promptZh": "王一飞现在去做什么？",
+        "promptPinyin": "Wáng Yīfēi xiànzài qù zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "开车",
+          "pinyin": "kāichē",
+          "vi": "lái xe; lấy xe"
+         },
+         {
+          "id": "2",
+          "zh": "回家",
+          "pinyin": "huí jiā",
+          "vi": "về nhà"
+         },
+         {
+          "id": "3",
+          "zh": "找医生",
+          "pinyin": "zhǎo yīshēng",
+          "vi": "tìm bác sĩ"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.094. Đáp án A 开车： cô Vương nói “我去开车，一会儿送你去医院” (Đoạn 1, câu 5).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 110,
+          "printedPage": 94,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-1",
+         "start": 20.81,
+         "end": 26.23,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l11-text-2",
+      "title": "课文 2 · Trên xe của cô Vương, trời đang tuyết",
+      "context": "Trong xe của Vương Nhất Phi, Vương Nhất Phi và Bạch Gia Nguyệt đang trò chuyện, Lý Văn gọi điện tới (Textbook tr.095–096).",
+      "audioTrackId": "trk-tb2-l11-3",
+      "sentenceIds": [
+       "h2l11-s7",
+       "h2l11-s8",
+       "h2l11-s9",
+       "h2l11-s10",
+       "h2l11-s11",
+       "h2l11-s12",
+       "h2l11-s13"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 111,
+        "printedPage": 95,
+        "section": "课文 2"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l11-text2-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (in trong sách, Textbook tr.095, track 11-3): Vương Nhất Phi đang làm gì?",
+        "promptZh": "王一飞在做什么？",
+        "promptPinyin": "Wáng Yīfēi zài zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "开车",
+          "pinyin": "kāichē",
+          "vi": "lái xe"
+         },
+         {
+          "id": "2",
+          "zh": "看病",
+          "pinyin": "kànbìng",
+          "vi": "khám bệnh"
+         },
+         {
+          "id": "3",
+          "zh": "接电话",
+          "pinyin": "jiē diànhuà",
+          "vi": "nghe điện thoại"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.095. Đáp án A 开车： cô Vương nói “我开慢一点儿” và Gia Nguyệt nói với Lý Văn “王老师开着车呢” (Đoạn 2, câu 1 và 4).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 111,
+          "printedPage": 95,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-3",
+         "start": 0.75,
+         "end": 5.47,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l11-text2-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (in trong sách, Textbook tr.095, track 11-3): Hôm nay thời tiết thế nào?",
+        "promptZh": "今天天气怎么样？",
+        "promptPinyin": "Jīntiān tiānqì zěnmeyàng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "很好",
+          "pinyin": "hěn hǎo",
+          "vi": "rất đẹp"
+         },
+         {
+          "id": "2",
+          "zh": "下雨",
+          "pinyin": "xià yǔ",
+          "vi": "mưa"
+         },
+         {
+          "id": "3",
+          "zh": "下雪",
+          "pinyin": "xià xuě",
+          "vi": "tuyết rơi"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.095. Đáp án C 下雪： cô Vương nói “还下着雪” và Lý Văn nói “今天雪这么大” (Đoạn 2, câu 1 và 5).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 111,
+          "printedPage": 95,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-3",
+         "start": 0.75,
+         "end": 5.47,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l11-text-3",
+      "title": "课文 3 · Trong phòng, Lý Văn đến thăm",
+      "context": "Trong phòng, Lý Văn đến thăm Bạch Gia Nguyệt (Textbook tr.097–098).",
+      "audioTrackId": "trk-tb2-l11-5",
+      "sentenceIds": [
+       "h2l11-s14",
+       "h2l11-s15",
+       "h2l11-s16",
+       "h2l11-s17",
+       "h2l11-s18",
+       "h2l11-s19",
+       "h2l11-s20",
+       "h2l11-s21",
+       "h2l11-s22"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 113,
+        "printedPage": 97,
+        "section": "课文 3"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l11-text3-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (in trong sách, Textbook tr.097, track 11-5): Bây giờ Bạch Gia Nguyệt thế nào rồi?",
+        "promptZh": "白家月现在怎么样了？",
+        "promptPinyin": "Bái Jiāyuè xiànzài zěnmeyàng le?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "不想吃饭",
+          "pinyin": "bù xiǎng chī fàn",
+          "vi": "không muốn ăn cơm"
+         },
+         {
+          "id": "2",
+          "zh": "身体不舒服",
+          "pinyin": "shēntǐ bù shūfu",
+          "vi": "cơ thể không thoải mái"
+         },
+         {
+          "id": "3",
+          "zh": "头不那么疼了",
+          "pinyin": "tóu bú nàme téng le",
+          "vi": "đầu không đau như trước nữa"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.097. Đáp án C 头不那么疼了： Gia Nguyệt nói “不那么疼了。医生开了一些药，吃完就好多了” (Đoạn 3, câu 3).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 113,
+          "printedPage": 97,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-5",
+         "start": 7.27,
+         "end": 12.89,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l11-text3-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (in trong sách, Textbook tr.097, track 11-5): Bây giờ Vương Nhất Phi định làm gì?",
+        "promptZh": "王一飞现在要做什么？",
+        "promptPinyin": "Wáng Yīfēi xiànzài yào zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "去买药",
+          "pinyin": "qù mǎi yào",
+          "vi": "đi mua thuốc"
+         },
+         {
+          "id": "2",
+          "zh": "找医生",
+          "pinyin": "zhǎo yīshēng",
+          "vi": "tìm bác sĩ"
+         },
+         {
+          "id": "3",
+          "zh": "去做菜",
+          "pinyin": "qù zuò cài",
+          "vi": "đi nấu món ăn"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.097. Đáp án C 去做菜： cô Vương nói “你最喜欢吃中国菜，我做几个中国菜吧” (Đoạn 3, câu 8).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 113,
+          "printedPage": 97,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-5",
+         "start": 27.99,
+         "end": 32.77,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l11-text-4",
+      "title": "课文 4 · Nhật ký của Bạch Gia Nguyệt",
+      "context": "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký (Textbook tr.099).",
+      "audioTrackId": "trk-tb2-l11-7",
+      "sentenceIds": [
+       "h2l11-s23",
+       "h2l11-s24",
+       "h2l11-s25",
+       "h2l11-s26"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 115,
+        "printedPage": 99,
+        "section": "课文 4"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l11-text4-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 4 (in trong sách, Textbook tr.099, track 11-7): nghe đoạn rồi phán đoán đúng hay sai — “Mấy hôm nay thời tiết không tốt, nên Bạch Gia Nguyệt bị bệnh.”",
+        "promptZh": "这几天天气不好，所以白家月生病了。",
+        "promptPinyin": "Zhè jǐ tiān tiānqì bù hǎo, suǒyǐ Bái Jiāyuè shēngbìng le.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "Đúng"
+         },
+         {
+          "id": "2",
+          "zh": "不对",
+          "pinyin": "bú duì",
+          "vi": "Sai"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu phán đoán in nguyên văn tại Textbook tr.099. Nhật ký chỉ nói “我这几天经常头疼” mà không nêu nguyên nhân thời tiết, nên đáp án là 不对 (Sai).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 115,
+          "printedPage": 99,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-7",
+         "start": 0.89,
+         "end": 7.37,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l11-text4-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 4 (in trong sách, Textbook tr.099, track 11-7): nghe đoạn rồi phán đoán đúng hay sai — “Vì đau đầu, nên Bạch Gia Nguyệt tự mình đi bệnh viện.”",
+        "promptZh": "因为头疼，所以白家月自己去了医院。",
+        "promptPinyin": "Yīnwèi tóu téng, suǒyǐ Bái Jiāyuè zìjǐ qùle yīyuàn.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "Đúng"
+         },
+         {
+          "id": "2",
+          "zh": "不对",
+          "pinyin": "bú duì",
+          "vi": "Sai"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu phán đoán in nguyên văn tại Textbook tr.099. Nhật ký nói cô Vương đưa đi: “王老师看我不舒服，就送我去医院了” (Đoạn 4, câu 2), không phải tự mình đi, nên đáp án là 不对 (Sai).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 115,
+          "printedPage": 99,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-7",
+         "start": 7.75,
+         "end": 13.77,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l11-text4-3",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (in trong sách, Textbook tr.100): Bạch Gia Nguyệt đã mua thuốc ở đâu?",
+        "promptZh": "白家月是在哪儿买的药？",
+        "promptPinyin": "Bái Jiāyuè shì zài nǎr mǎi de yào?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "医院",
+          "pinyin": "yīyuàn",
+          "vi": "bệnh viện"
+         },
+         {
+          "id": "2",
+          "zh": "药店",
+          "pinyin": "yàodiàn",
+          "vi": "hiệu thuốc"
+         },
+         {
+          "id": "3",
+          "zh": "商店",
+          "pinyin": "shāngdiàn",
+          "vi": "cửa hàng"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.100. Đáp án B 药店： nhật ký viết “从药店买了点儿药，没去医院” (Đoạn 4, câu 1).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 116,
+          "printedPage": 100,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-7",
+         "start": 0.89,
+         "end": 7.37,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l11-text4-4",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (in trong sách, Textbook tr.100): Bây giờ Bạch Gia Nguyệt định làm gì?",
+        "promptZh": "现在白家月要做什么？",
+        "promptPinyin": "Xiànzài Bái Jiāyuè yào zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "睡觉",
+          "pinyin": "shuìjiào",
+          "vi": "đi ngủ"
+         },
+         {
+          "id": "2",
+          "zh": "去看李文",
+          "pinyin": "qù kàn Lǐ Wén",
+          "vi": "đi thăm Lý Văn"
+         },
+         {
+          "id": "3",
+          "zh": "送王老师",
+          "pinyin": "sòng Wáng lǎoshī",
+          "vi": "tiễn cô Vương"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.100. Đáp án A 睡觉： nhật ký kết bằng “现在他们都回去了，我也要睡觉了” (Đoạn 4, câu 4).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 116,
+          "printedPage": 100,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l11-7",
+         "start": 18.61,
+         "end": 23.13,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exerciseSet": {
+    "id": "exercises-hsk2-l11-main",
+    "title": "Luyện tập chính · Bài 11",
+    "items": [
+     {
+      "id": "tb2l11-warm-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.093): chọn HÌNH đúng cho từ “疼” (đau).",
+      "promptZh": "疼",
+      "promptPinyin": "téng",
+      "options": [
+       {
+        "id": "1",
+        "zh": "药店",
+        "pinyin": "yàodiàn",
+        "vi": "hiệu thuốc",
+        "image": "assets/hsk2-lesson-11/warm-pharmacy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường",
+        "image": "assets/hsk2-lesson-11/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "药",
+        "pinyin": "yào",
+        "vi": "thuốc",
+        "image": "assets/hsk2-lesson-11/warm-medicine.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "疼",
+        "pinyin": "téng",
+        "vi": "đau",
+        "image": "assets/hsk2-lesson-11/warm-pain.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.093: 4 hình lần lượt là hiệu thuốc / đường cao tốc có xe chạy / vỉ thuốc / người phụ nữ ôm má vì đau; 4 từ in dưới hình là A 疼 B 药 C 药店 D 路上. Từ “疼” khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 109,
+        "printedPage": 93,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-warm-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.093): chọn HÌNH đúng cho từ “药” (thuốc).",
+      "promptZh": "药",
+      "promptPinyin": "yào",
+      "options": [
+       {
+        "id": "1",
+        "zh": "药店",
+        "pinyin": "yàodiàn",
+        "vi": "hiệu thuốc",
+        "image": "assets/hsk2-lesson-11/warm-pharmacy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường",
+        "image": "assets/hsk2-lesson-11/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "药",
+        "pinyin": "yào",
+        "vi": "thuốc",
+        "image": "assets/hsk2-lesson-11/warm-medicine.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "疼",
+        "pinyin": "téng",
+        "vi": "đau",
+        "image": "assets/hsk2-lesson-11/warm-pain.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.093: 4 hình lần lượt là hiệu thuốc / đường cao tốc có xe chạy / vỉ thuốc / người phụ nữ ôm má vì đau; 4 từ in dưới hình là A 疼 B 药 C 药店 D 路上. Từ “药” khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 109,
+        "printedPage": 93,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-warm-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.093): chọn HÌNH đúng cho từ “药店” (hiệu thuốc).",
+      "promptZh": "药店",
+      "promptPinyin": "yàodiàn",
+      "options": [
+       {
+        "id": "1",
+        "zh": "药店",
+        "pinyin": "yàodiàn",
+        "vi": "hiệu thuốc",
+        "image": "assets/hsk2-lesson-11/warm-pharmacy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường",
+        "image": "assets/hsk2-lesson-11/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "药",
+        "pinyin": "yào",
+        "vi": "thuốc",
+        "image": "assets/hsk2-lesson-11/warm-medicine.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "疼",
+        "pinyin": "téng",
+        "vi": "đau",
+        "image": "assets/hsk2-lesson-11/warm-pain.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.093: 4 hình lần lượt là hiệu thuốc / đường cao tốc có xe chạy / vỉ thuốc / người phụ nữ ôm má vì đau; 4 từ in dưới hình là A 疼 B 药 C 药店 D 路上. Từ “药店” khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 109,
+        "printedPage": 93,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-warm-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.093): chọn HÌNH đúng cho từ “路上” (trên đường).",
+      "promptZh": "路上",
+      "promptPinyin": "lùshang",
+      "options": [
+       {
+        "id": "1",
+        "zh": "药店",
+        "pinyin": "yàodiàn",
+        "vi": "hiệu thuốc",
+        "image": "assets/hsk2-lesson-11/warm-pharmacy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường",
+        "image": "assets/hsk2-lesson-11/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "药",
+        "pinyin": "yào",
+        "vi": "thuốc",
+        "image": "assets/hsk2-lesson-11/warm-medicine.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "疼",
+        "pinyin": "téng",
+        "vi": "đau",
+        "image": "assets/hsk2-lesson-11/warm-pain.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.093: 4 hình lần lượt là hiệu thuốc / đường cao tốc có xe chạy / vỉ thuốc / người phụ nữ ôm má vì đau; 4 từ in dưới hình là A 疼 B 药 C 药店 D 路上. Từ “路上” khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 109,
+        "printedPage": 93,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-fill-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.100): chọn từ trong khung A 经常 / B 慢 / C 时 / D 身体 / E 路上 để điền vào chỗ trống.",
+      "promptZh": "（）车多人多，你慢点儿开。",
+      "promptPinyin": "( ) chē duō rén duō, nǐ màn diǎnr kāi.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "经常",
+        "pinyin": "jīngcháng",
+        "vi": "thường xuyên"
+       },
+       {
+        "id": "2",
+        "zh": "慢",
+        "pinyin": "màn",
+        "vi": "chậm"
+       },
+       {
+        "id": "3",
+        "zh": "时",
+        "pinyin": "shí",
+        "vi": "khi; lúc"
+       },
+       {
+        "id": "4",
+        "zh": "身体",
+        "pinyin": "shēntǐ",
+        "vi": "cơ thể; sức khỏe"
+       },
+       {
+        "id": "5",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường"
+       }
+      ],
+      "answer": "5",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.100. Đáp án 路上： trên đường nhiều xe nhiều người, bạn lái chậm một chút.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 116,
+        "printedPage": 100,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-fill-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.100): chọn từ trong khung A 经常 / B 慢 / C 时 / D 身体 / E 路上 để điền vào chỗ trống.",
+      "promptZh": "他今天（）不舒服，所以没来上课。",
+      "promptPinyin": "Tā jīntiān ( ) bù shūfu, suǒyǐ méi lái shàngkè.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "经常",
+        "pinyin": "jīngcháng",
+        "vi": "thường xuyên"
+       },
+       {
+        "id": "2",
+        "zh": "慢",
+        "pinyin": "màn",
+        "vi": "chậm"
+       },
+       {
+        "id": "3",
+        "zh": "时",
+        "pinyin": "shí",
+        "vi": "khi; lúc"
+       },
+       {
+        "id": "4",
+        "zh": "身体",
+        "pinyin": "shēntǐ",
+        "vi": "cơ thể; sức khỏe"
+       },
+       {
+        "id": "5",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.100. Đáp án 身体： hôm nay cơ thể anh ấy không thoải mái nên không đến lớp.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 116,
+        "printedPage": 100,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-fill-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.100): chọn từ trong khung A 经常 / B 慢 / C 时 / D 身体 / E 路上 để điền vào chỗ trống.",
+      "promptZh": "我游泳游得很（），但我跑步跑得很快。",
+      "promptPinyin": "Wǒ yóuyǒng yóu de hěn ( ), dàn wǒ pǎobù pǎo de hěn kuài.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "经常",
+        "pinyin": "jīngcháng",
+        "vi": "thường xuyên"
+       },
+       {
+        "id": "2",
+        "zh": "慢",
+        "pinyin": "màn",
+        "vi": "chậm"
+       },
+       {
+        "id": "3",
+        "zh": "时",
+        "pinyin": "shí",
+        "vi": "khi; lúc"
+       },
+       {
+        "id": "4",
+        "zh": "身体",
+        "pinyin": "shēntǐ",
+        "vi": "cơ thể; sức khỏe"
+       },
+       {
+        "id": "5",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.100. Đáp án 慢： bơi rất chậm nhưng chạy bộ rất nhanh — hai vế đối lập chậm/nhanh.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 116,
+        "printedPage": 100,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-fill-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.100): chọn từ trong khung A 经常 / B 慢 / C 时 / D 身体 / E 路上 để điền vào chỗ trống.",
+      "promptZh": "A：星期天我（）跟朋友去踢球。B：我也喜欢踢球，下次叫我一起去吧。",
+      "promptPinyin": "A: Xīngqītiān wǒ ( ) gēn péngyou qù tī qiú. B: Wǒ yě xǐhuan tī qiú, xià cì jiào wǒ yìqǐ qù ba.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "经常",
+        "pinyin": "jīngcháng",
+        "vi": "thường xuyên"
+       },
+       {
+        "id": "2",
+        "zh": "慢",
+        "pinyin": "màn",
+        "vi": "chậm"
+       },
+       {
+        "id": "3",
+        "zh": "时",
+        "pinyin": "shí",
+        "vi": "khi; lúc"
+       },
+       {
+        "id": "4",
+        "zh": "身体",
+        "pinyin": "shēntǐ",
+        "vi": "cơ thể; sức khỏe"
+       },
+       {
+        "id": "5",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.100. Đáp án 经常： chủ nhật tôi thường đi đá bóng với bạn.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 116,
+        "printedPage": 100,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l11-fill-5",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.100): chọn từ trong khung A 经常 / B 慢 / C 时 / D 身体 / E 路上 để điền vào chỗ trống.",
+      "promptZh": "A：昨天雪太大，公交车开得很慢。B：是啊，我到家（）都快9点了。",
+      "promptPinyin": "A: Zuótiān xuě tài dà, gōngjiāochē kāi de hěn màn. B: Shì a, wǒ dào jiā ( ) dōu kuài 9 diǎn le.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "经常",
+        "pinyin": "jīngcháng",
+        "vi": "thường xuyên"
+       },
+       {
+        "id": "2",
+        "zh": "慢",
+        "pinyin": "màn",
+        "vi": "chậm"
+       },
+       {
+        "id": "3",
+        "zh": "时",
+        "pinyin": "shí",
+        "vi": "khi; lúc"
+       },
+       {
+        "id": "4",
+        "zh": "身体",
+        "pinyin": "shēntǐ",
+        "vi": "cơ thể; sức khỏe"
+       },
+       {
+        "id": "5",
+        "zh": "路上",
+        "pinyin": "lùshang",
+        "vi": "trên đường"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.100. Đáp án 时： lúc tôi về đến nhà đã gần 9 giờ rồi.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 116,
+        "printedPage": 100,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "wb2l11-ext-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài mở rộng từ vựng (Workbook tr.102): chọn cụm 身旁 / 水果店 / 泳裤 để điền vào chỗ trống.",
+      "promptZh": "妈妈给小明买了一条黑色的（），他很喜欢。",
+      "promptPinyin": "Māma gěi Xiǎomíng mǎile yì tiáo hēisè de ( ), tā hěn xǐhuan.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "身旁",
+        "pinyin": "shēnpáng",
+        "vi": "bên cạnh (người)"
+       },
+       {
+        "id": "2",
+        "zh": "水果店",
+        "pinyin": "shuǐguǒdiàn",
+        "vi": "cửa hàng hoa quả"
+       },
+       {
+        "id": "3",
+        "zh": "泳裤",
+        "pinyin": "yǒngkù",
+        "vi": "quần bơi"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài mở rộng từ vựng in tại Workbook tr.102 （做一做）. Đáp án 泳裤： mẹ mua cho Tiểu Minh một chiếc quần bơi màu đen (lượng từ 条 dùng cho quần).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 109,
+        "printedPage": 102,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l11-ext-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài mở rộng từ vựng (Workbook tr.102): chọn cụm 身旁 / 水果店 / 泳裤 để điền vào chỗ trống.",
+      "promptZh": "我（）的那个男孩儿就是你男朋友吧？",
+      "promptPinyin": "Wǒ ( ) de nàge nánháir jiù shì nǐ nánpéngyou ba?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "身旁",
+        "pinyin": "shēnpáng",
+        "vi": "bên cạnh (người)"
+       },
+       {
+        "id": "2",
+        "zh": "水果店",
+        "pinyin": "shuǐguǒdiàn",
+        "vi": "cửa hàng hoa quả"
+       },
+       {
+        "id": "3",
+        "zh": "泳裤",
+        "pinyin": "yǒngkù",
+        "vi": "quần bơi"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài mở rộng từ vựng in tại Workbook tr.102 （做一做）. Đáp án 身旁： cậu con trai ở bên cạnh tôi chính là bạn trai của bạn phải không.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 109,
+        "printedPage": 102,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l11-ext-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài mở rộng từ vựng (Workbook tr.102): chọn cụm 身旁 / 水果店 / 泳裤 để điền vào chỗ trống.",
+      "promptZh": "我们问问前边那个人吧，看看去（）要往哪边走。",
+      "promptPinyin": "Wǒmen wènwen qiánbian nàge rén ba, kànkan qù ( ) yào wǎng nǎ biān zǒu.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "身旁",
+        "pinyin": "shēnpáng",
+        "vi": "bên cạnh (người)"
+       },
+       {
+        "id": "2",
+        "zh": "水果店",
+        "pinyin": "shuǐguǒdiàn",
+        "vi": "cửa hàng hoa quả"
+       },
+       {
+        "id": "3",
+        "zh": "泳裤",
+        "pinyin": "yǒngkù",
+        "vi": "quần bơi"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài mở rộng từ vựng in tại Workbook tr.102 （做一做）. Đáp án 水果店： hỏi người phía trước xem đi cửa hàng hoa quả thì phải đi về phía nào.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 109,
+        "printedPage": 102,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     }
+    ]
+   },
+   "selfCheckTasks": [
+    {
+     "id": "st-h2l11-01",
+     "kind": "speaking",
+     "titleVi": "Hoạt động lớp: đóng vai bác sĩ – bệnh nhân (Textbook tr.101)",
+     "instructionVi": "Làm việc theo cặp như hoạt động lớp ở Textbook tr.101: một người đóng vai bác sĩ, một người đóng vai bệnh nhân. Bệnh nhân đau đầu nên đến bệnh viện khám; bác sĩ hỏi đau từ khi nào, đã uống thuốc chưa, gần đây đã làm những gì… Cố gắng dùng từ mới và ngữ pháp của bài （着、最、经常、身体、药…). Đây là bài tự luyện, app không chấm tự động.",
+     "prompts": [
+      "A：你哪里不舒服？",
+      "B：头疼，不能动，一动就疼。",
+      "……"
+     ],
+     "draftPromptVi": "Gợi ý: viết nháp 4–5 lượt thoại (bác sĩ hỏi từ khi nào đau, đã uống thuốc chưa; bệnh nhân trả lời và hỏi lại cách uống thuốc), rồi đọc to theo hai vai.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 117,
+       "printedPage": 101,
+       "section": "课堂活动 · 角色扮演"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l11-02",
+     "kind": "speaking",
+     "titleVi": "Nhìn hình, hoàn thành câu (Textbook tr.100)",
+     "instructionVi": "Dùng từ mới và điểm ngôn ngữ của bài để hoàn thành 4 câu dưới mỗi hình như bài tập mô tả hình ở Textbook tr.100. Nói to câu hoàn chỉnh rồi tự đối chiếu gợi ý trong caption từng hình. Đây là bài tự luyện, app không chấm tự động.",
+     "prompts": [
+      "他是我的老师，也是我______好的朋友。",
+      "这是离我家最近的______，我不舒服时就来这儿买药。",
+      "他生病了，______。",
+      "看完电影，她还在那里______。"
+     ],
+     "promptImages": [
+      {
+       "src": "assets/hsk2-lesson-11/desc-highfive.webp",
+       "alt": "Tranh vẽ minh họa: thầy giáo và học sinh đập tay nhau vui vẻ trong lớp học",
+       "captionVi": "Tranh vẽ lại (Textbook tr.100, hình 1): thầy trò đập tay — gợi ý đáp án: 最 （他是我的老师，也是我最好的朋友).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 116,
+         "printedPage": 100,
+         "section": "综合练习 · 描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-11/desc-pharmacy.webp",
+       "alt": "Tranh vẽ minh họa: dược sĩ trong hiệu thuốc đang tư vấn cho khách hàng",
+       "captionVi": "Tranh vẽ lại (Textbook tr.100, hình 2): hiệu thuốc — gợi ý đáp án: 药店 （这是离我家最近的药店，我不舒服时就来这儿买药).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 116,
+         "printedPage": 100,
+         "section": "综合练习 · 描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-11/desc-doctor.webp",
+       "alt": "Tranh vẽ minh họa: người đàn ông ôm đầu đau đớn ngồi trước bác sĩ",
+       "captionVi": "Tranh vẽ lại (Textbook tr.100, hình 3): khám bệnh — gợi ý đáp án: 头疼 / 身体不舒服 （他生病了，头疼).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 116,
+         "printedPage": 100,
+         "section": "综合练习 · 描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-11/desc-cinema-seat.webp",
+       "alt": "Tranh vẽ minh họa: bé gái vẫn ngồi một mình trong rạp chiếu phim tối sau buổi chiếu",
+       "captionVi": "Tranh vẽ lại (Textbook tr.100, hình 4): rạp phim — gợi ý đáp án: 坐着 （看完电影，她还在那里坐着).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 116,
+         "printedPage": 100,
+         "section": "综合练习 · 描述图片"
+        }
+       ]
+      }
+     ],
+     "draftPromptVi": "Viết lại 4 câu hoàn chỉnh của bạn vào đây trước khi đối chiếu gợi ý trong caption từng hình.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 116,
+       "printedPage": 100,
+       "section": "综合练习 · 描述图片"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l11-03",
+     "kind": "speaking",
+     "titleVi": "Khởi động 2: dùng động từ miêu tả hình (Textbook tr.093)",
+     "instructionVi": "Như bài Khởi động 2 ở Textbook tr.093: dùng một động từ hoặc cụm động từ để miêu tả 4 hình trong sách, ưu tiên dùng mẫu “着” của bài (ví dụ: 下着雪、听着音乐、开着门、拿着水).",
+     "prompts": [
+      "① 夜里下着雪的街道",
+      "② 戴着耳机听音乐的女孩儿",
+      "③ 用手开门",
+      "④ 手里拿着一瓶水"
+     ],
+     "draftPromptVi": "Gợi ý nói mẫu: ① 外边下着雪。② 她听着音乐。③ 他开着门。④ 她拿着一瓶水。",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 109,
+       "printedPage": 93,
+       "section": "热身 2 · 用一个动词或动词短语描述图片"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l11-04",
+     "kind": "speaking",
+     "titleVi": "Tiểu Ngữ giảng đường: hoàn thành đối thoại (Textbook tr.095, 097, 099)",
+     "instructionVi": "Chín câu đối thoại luyện tập in dưới 3 điểm 小语讲堂 của sách: tự hoàn thành chỗ trống bằng trợ từ “着” và phó từ “最”, sau đó đọc to cả cặp hội thoại.",
+     "prompts": [
+      "A：你看见我的手机了吗？ B：别找了，我______呢。",
+      "A：小雪回来了吗？ B：回来了，在她的房间______呢。",
+      "A：房间的门______，但是刘爷爷没在里边。 B：他出去了吧？我给他打个电话。",
+      "A：安妮，你看见我了吗？我穿着______。 B：看见了，你快过来吧。",
+      "A：外边______，你别出去跑步了。 B：好吧，那就在家运动运动。",
+      "A：小明，电视______？ B：没有，我们都没看电视。",
+      "A：你来过这家饭馆吗？ B：来过，这里的鱼做得______。",
+      "A：你最想去哪儿旅游？ B：我______。",
+      "A：你最喜欢什么颜色？ B：我______。"
+     ],
+     "draftPromptVi": "Gợi ý tham khảo: (1) 拿着；(2) 坐着/休息着；(3) 开着；(4) 红色的衣服 (tùy ý); (5) 下着雪/下着雨；(6) 开着没有；(7) 最好；(8) 最想去西安旅游 (tùy ý); (9) 最喜欢红色 (tùy ý).",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 111,
+       "printedPage": 95,
+       "section": "小语讲堂 1 · 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 113,
+       "printedPage": 97,
+       "section": "小语讲堂 2 · 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 115,
+       "printedPage": 99,
+       "section": "小语讲堂 3 · 完成对话"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l11-05",
+     "kind": "speaking",
+     "titleVi": "Đọc hội thoại và trả lời câu hỏi mở (Textbook tr.095, 096, 098)",
+     "instructionVi": "Sáu câu hỏi in dưới 3 đoạn hội thoại （分角色朗读对话，读后回答问题）: đóng vai đọc lại đoạn và tự trả lời bằng tiếng Trung.",
+     "prompts": [
+      "Đoạn 1 (1): 白家月为什么不回家？",
+      "Đoạn 1 (2): 白家月现在能不能动？为什么？",
+      "Đoạn 2 (1): 王一飞为什么要开慢一点儿？",
+      "Đoạn 2 (2): 李文一会儿要做什么？",
+      "Đoạn 3 (1): 白家月为什么头不那么疼了？",
+      "Đoạn 3 (2): 李文让白家月做什么？"
+     ],
+     "draftPromptVi": "Gợi ý: Đ1 (1) 她头疼，不太舒服；(2) 不能动，一动就疼；Đ2 (1) 路上车多，还下着雪；(2) 一会儿去看看白家月；Đ3 (1) 医生开了一些药，吃完就好多了；(2) 让她吃点儿东西，身体不舒服时更要好好吃饭。",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 111,
+       "printedPage": 95,
+       "section": "课文 1 · 读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 112,
+       "printedPage": 96,
+       "section": "课文 2 · 读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 114,
+       "printedPage": 98,
+       "section": "课文 3 · 读后回答问题"
+      }
+     ]
+    }
+   ],
+   "selfCheckIntroVi": "Năm bài tự luyện dưới đây bám đúng các hoạt động của sách (hoạt động lớp đóng vai bác sĩ – bệnh nhân, mô tả hình, khởi động miêu tả bằng động từ, hoàn thành đối thoại và trả lời câu hỏi sau đoạn). Chúng không được chấm tự động — hãy nói/viết ra rồi tự đối chiếu với gợi ý.",
+   "selfCheckListenVi": null,
+   "apply": {
+    "titleVi": "Dùng ngay: mô tả tình trạng cơ thể và nói điều mình thích nhất",
+    "instructionVi": "Hai nhiệm vụ nói dùng đúng tình huống trọng tâm của bài: mô tả cơn đau đầu bằng “着” và nói món ăn mình thích nhất bằng “最”.",
+    "audioTrackId": "trk-tb2-l11-5",
+    "noteVi": "Câu mẫu lấy từ chính Đoạn 1 và Đoạn 3 của sách (tr.094, 098).",
+    "sourceRefs": [
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 110,
+      "printedPage": 94,
+      "section": "课文 1"
+     },
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 114,
+      "printedPage": 98,
+      "section": "课文 3"
+     }
+    ],
+    "samplePassageIds": [
+     "h2l11-text-1",
+     "h2l11-text-3"
+    ],
+    "tasks": [
+     {
+      "id": "speak-h2l11-headache",
+      "kind": "speaking",
+      "titleVi": "Mô tả lúc mình không khỏe",
+      "promptVi": "Đọc to câu mẫu (Đoạn 1), rồi tự nói 2–3 câu mô tả một lần mình đau đầu hoặc không thoải mái: đau ở đâu, có cử động được không, đã uống thuốc chưa.",
+      "sampleZh": "我头疼，不太舒服。现在不能动，一动就疼。",
+      "samplePinyin": "Wǒ tóu téng, bú tài shūfu. Xiànzài bù néng dòng, yí dòng jiù téng.",
+      "sampleVi": "Em đau đầu, không được thoải mái lắm. Bây giờ không cử động được, cứ động là đau. (Đoạn 1, tr.094)"
+     },
+     {
+      "id": "speak-h2l11-favorite",
+      "kind": "speaking",
+      "titleVi": "Nói món ăn mình thích nhất",
+      "promptVi": "Dựa vào Đoạn 3 (tr.098), nói món ăn mình thích nhất bằng “最喜欢吃…”, rồi hỏi lại bạn học món họ thích nhất.",
+      "sampleZh": "你最喜欢吃中国菜，我做几个中国菜吧。",
+      "samplePinyin": "Nǐ zuì xǐhuan chī Zhōngguó cài, wǒ zuò jǐ gè Zhōngguó cài ba.",
+      "sampleVi": "Em thích ăn món Trung Quốc nhất, cô làm mấy món Trung Quốc nhé. (Đoạn 3, tr.098)"
+     }
+    ]
+   },
+   "foundationWords": [],
+   "prepSummaryVi": "13 từ mới xếp theo 4 đoạn: đau đầu trong lớp （头/疼/经常/动/着）, trên xe trời tuyết （路上/慢）, Lý Văn đến thăm （进/药/身体/时/最）, trang nhật ký （药店）.",
+   "learningPath": [
+    {
+     "step": 1,
+     "titleVi": "Xem bối cảnh đau đầu đi bệnh viện và mục tiêu bài",
+     "descVi": "Bắt đầu: 3 mục tiêu của sách — mô tả tình trạng cơ thể/bệnh tình, trợ từ “着” và phó từ “最”.",
+     "sectionId": "intro"
+    },
+    {
+     "step": 2,
+     "titleVi": "Học 13 từ mới theo 4 đoạn",
+     "descVi": "Từ cần biết: mỗi nhóm từ nghe bằng đúng track từ mới của đoạn.",
+     "sectionId": "prep",
+     "dialogueId": "h2l11-text-1"
+    },
+    {
+     "step": 3,
+     "titleVi": "Nắm “着” (1)(2) và “最”",
+     "descVi": "Hiểu cách dùng: 3 điểm ngữ pháp + 2 mẹo “没什么事” / “开” kê đơn + phần Hán tự nền tảng （亻/疒）.",
+     "sectionId": "knowledge"
+    },
+    {
+     "step": 4,
+     "titleVi": "Nghe và đọc 4 đoạn (26 câu)",
+     "descVi": "Nghe & đọc: mỗi đoạn nghe track riêng và trả lời ngay câu hỏi in trong sách ở dưới đoạn.",
+     "sectionId": "reader",
+     "dialogueId": "h2l11-text-1"
+    },
+    {
+     "step": 5,
+     "titleVi": "Làm 12 câu luyện tập chính & 30 câu Workbook",
+     "descVi": "Luyện tập: 4 câu nối hình, 5 câu điền từ tổng hợp, 3 câu mở rộng và 30 câu mô phỏng Workbook.",
+     "sectionId": "exercises"
+    },
+    {
+     "step": 6,
+     "titleVi": "Tự nói và tổng kết",
+     "descVi": "Tự nói: mô tả lúc không khỏe và nói món mình thích nhất; Tổng kết: 5 ý chính cần nhớ của bài.",
+     "sectionId": "apply"
+    }
+   ],
+   "summaryPoints": [
+    {
+     "titleVi": "1. Trợ từ “着” (1): hành động/trạng thái tiếp diễn",
+     "bodyVi": "Công thức: Động từ + 着. Phủ định: 没（有）+ Động từ + 着. ⚠ Bẫy hay sai: phủ định “着” bằng “不” — phải dùng “没（有）” (“门没开着”).",
+     "exampleZh": "那你在这儿坐着。",
+     "examplePinyin": "Nà nǐ zài zhèr zuòzhe.",
+     "exampleVi": "Thế em cứ ngồi ở đây. (sách tr.095 — Đoạn 1)"
+    },
+    {
+     "titleVi": "2. Trợ từ “着” (2): tân ngữ đứng sau “着” và ba dạng câu hỏi",
+     "bodyVi": "Công thức: Động từ + 着 + Tân ngữ. Hỏi ba dạng: …着吗？ / …着没有？ / Động từ+没+Động từ+着？ ⚠ Bẫy hay sai: đặt tân ngữ chen giữa động từ và “着”.",
+     "exampleZh": "现在路上车多，还下着雪，我开慢一点儿。",
+     "examplePinyin": "Xiànzài lùshang chē duō, hái xiàzhe xuě, wǒ kāi màn yìdiǎnr.",
+     "exampleVi": "Bây giờ trên đường nhiều xe, trời còn đang rơi tuyết, cô lái chậm một chút. (sách tr.097 — Đoạn 2)"
+    },
+    {
+     "titleVi": "3. Phó từ mức độ “最”: nhất trong nhóm",
+     "bodyVi": "Công thức: 最 + Tính từ / Động từ tâm lý, chỉ tính chất vượt mọi người/vật cùng loại. ⚠ Bẫy hay sai: đặt “最” sau tính từ — “最” luôn đứng trước tính từ/động từ tâm lý.",
+     "exampleZh": "你最喜欢吃中国菜。",
+     "examplePinyin": "Nǐ zuì xǐhuan chī Zhōngguó cài.",
+     "exampleVi": "Em thích ăn món Trung Quốc nhất. (sách tr.099 — Đoạn 3)"
+    },
+    {
+     "titleVi": "4. Hai mẹo ngữ cảnh: “没什么事” và “开” kê đơn",
+     "bodyVi": "“没什么事” = không có việc gì quan trọng (trả lời xã giao khi người kia đang bận). “开” trong “医生开了一些药” là kê/viết đơn thuốc, không phải “mở”.",
+     "exampleZh": "医生开了一些药，吃完就好多了。",
+     "examplePinyin": "Yīshēng kāile yìxiē yào, chīwán jiù hǎoduō le.",
+     "exampleVi": "Bác sĩ kê một ít thuốc, uống xong thì đỡ nhiều rồi. (Đoạn 3)"
+    },
+    {
+     "titleVi": "5. Mở rộng từ ghép và hai bộ chữ 亻 / 疒",
+     "bodyVi": "Ghép từ đã biết ở Workbook tr.102: 身 + 旁 → 身旁 (bên cạnh), 水果 + 店 → 水果店 (cửa hàng hoa quả), 泳 + 裤 → 泳裤 (quần bơi). Bốn chữ luyện viết gắn hai bộ: 单人旁 亻 （他， 体） và 病字头 疒 （病， 疼）.",
+     "exampleZh": "我这几天经常头疼，从药店买了点儿药，没去医院。",
+     "examplePinyin": "Wǒ zhè jǐ tiān jīngcháng tóu téng, cóng yàodiàn mǎile diǎnr yào, méi qù yīyuàn.",
+     "exampleVi": "Mấy hôm nay mình thường xuyên đau đầu, mua một ít thuốc ở hiệu thuốc, không đi bệnh viện. (Đoạn 4)"
+    }
+   ],
+   "lookup": {
+    "introVi": "Chạm vào một từ trong câu (ở Nghe & đọc và các ví dụ) để xem Pinyin, Hán–Việt và nghĩa. Từ điển gồm toàn bộ từ mới của dự án cộng các mục bổ sung riêng cho bài này.",
+    "extras": [
+     {
+      "zh": "王一飞",
+      "pinyin": "Wáng Yīfēi",
+      "hanViet": "VƯƠNG NHẤT PHI",
+      "vi": "Vương Nhất Phi — cô giáo tiếng Trung (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "白家月",
+      "pinyin": "Bái Jiāyuè",
+      "hanViet": "BẠCH GIA NGUYỆT",
+      "vi": "Bạch Gia Nguyệt — sinh viên, nhân vật chính của bài (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "家月",
+      "pinyin": "Jiāyuè",
+      "hanViet": "GIA NGUYỆT",
+      "vi": "Gia Nguyệt — cách gọi tắt tên Bạch Gia Nguyệt (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "李文",
+      "pinyin": "Lǐ Wén",
+      "hanViet": "LÝ VĂN",
+      "vi": "Lý Văn — bạn học của Gia Nguyệt (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "王老师",
+      "pinyin": "Wáng lǎoshī",
+      "hanViet": "VƯƠNG LÃO SƯ",
+      "vi": "cô Vương (cách gọi cô giáo họ Vương)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "安妮",
+      "pinyin": "Ānnī",
+      "hanViet": null,
+      "vi": "An Ni (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "陈天中",
+      "pinyin": "Chén Tiānzhōng",
+      "hanViet": "TRẦN THIÊN TRUNG",
+      "vi": "Trần Thiên Trung (tên người trong ví dụ của sách)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "小雪",
+      "pinyin": "Xiǎoxuě",
+      "hanViet": "TIỂU TUYẾT",
+      "vi": "Tiểu Tuyết (tên người trong câu luyện tập của sách)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "刘爷爷",
+      "pinyin": "Liú yéye",
+      "hanViet": "LƯU GIA GIA",
+      "vi": "ông Lưu (tên người trong câu luyện tập của sách)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "小明",
+      "pinyin": "Xiǎomíng",
+      "hanViet": "TIỂU MINH",
+      "vi": "Tiểu Minh (tên người trong câu luyện tập của sách)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "下课",
+      "pinyin": "xiàkè",
+      "hanViet": "HẠ KHÓA",
+      "vi": "tan học; hết giờ học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "回家",
+      "pinyin": "huí jiā",
+      "hanViet": "HỒI GIA",
+      "vi": "về nhà",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "头疼",
+      "pinyin": "tóuténg",
+      "hanViet": "ĐẦU ĐÔNG",
+      "vi": "đau đầu",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "舒服",
+      "pinyin": "shūfu",
+      "hanViet": "THƯ PHỤC",
+      "vi": "thoải mái; dễ chịu",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "医院",
+      "pinyin": "yīyuàn",
+      "hanViet": "Y VIỆN",
+      "vi": "bệnh viện",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "休息",
+      "pinyin": "xiūxi",
+      "hanViet": "HƯU TỨC",
+      "vi": "nghỉ ngơi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "开车",
+      "pinyin": "kāichē",
+      "hanViet": "KHAI XA",
+      "vi": "lái xe",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "送",
+      "pinyin": "sòng",
+      "hanViet": "TỐNG",
+      "vi": "đưa; tiễn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "雪",
+      "pinyin": "xuě",
+      "hanViet": "TUYẾT",
+      "vi": "tuyết",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "没问题",
+      "pinyin": "méi wèntí",
+      "hanViet": "MỘT VẤN ĐỀ",
+      "vi": "không vấn đề gì; không sao",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "电话",
+      "pinyin": "diànhuà",
+      "hanViet": "ĐIỆN THOẠI",
+      "vi": "điện thoại",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "接",
+      "pinyin": "jiē",
+      "hanViet": "TIẾP",
+      "vi": "nghe (điện thoại); đón",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "喂",
+      "pinyin": "wéi",
+      "hanViet": "ÚY",
+      "vi": "a lô",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "没什么事",
+      "pinyin": "méi shénme shì",
+      "hanViet": "MỘT THẬM MA SỰ",
+      "vi": "không có việc gì quan trọng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "医生",
+      "pinyin": "yīshēng",
+      "hanViet": "Y SINH",
+      "vi": "bác sĩ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "吃完",
+      "pinyin": "chīwán",
+      "hanViet": "NGẬT HOÀN",
+      "vi": "ăn/uống xong",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "好多",
+      "pinyin": "hǎoduō",
+      "hanViet": "HẢO ĐA",
+      "vi": "đỡ nhiều; tốt hơn nhiều",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "东西",
+      "pinyin": "dōngxi",
+      "hanViet": "ĐÔNG TÂY",
+      "vi": "đồ; thứ gì đó",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "好吃",
+      "pinyin": "hǎochī",
+      "hanViet": "HẢO NGẬT",
+      "vi": "ngon",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "中国菜",
+      "pinyin": "Zhōngguó cài",
+      "hanViet": "TRUNG QUỐC THÁI",
+      "vi": "món ăn Trung Quốc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "睡觉",
+      "pinyin": "shuìjiào",
+      "hanViet": "THỤY GIÁC",
+      "vi": "ngủ; đi ngủ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "买",
+      "pinyin": "mǎi",
+      "hanViet": "MÃI",
+      "vi": "mua",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "教室",
+      "pinyin": "jiàoshì",
+      "hanViet": "GIÁO THẤT",
+      "vi": "phòng học; lớp học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "门",
+      "pinyin": "mén",
+      "hanViet": "MÔN",
+      "vi": "cửa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "房间",
+      "pinyin": "fángjiān",
+      "hanViet": "PHÒNG GIAN",
+      "vi": "căn phòng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "手机",
+      "pinyin": "shǒujī",
+      "hanViet": "THỦ CƠ",
+      "vi": "điện thoại di động",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "电视",
+      "pinyin": "diànshì",
+      "hanViet": "ĐIỆN THỊ",
+      "vi": "tivi, truyền hình",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "咖啡",
+      "pinyin": "kāfēi",
+      "hanViet": null,
+      "vi": "cà phê",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "裤子",
+      "pinyin": "kùzi",
+      "hanViet": "KHỐ TỬ",
+      "vi": "quần dài",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "白色",
+      "pinyin": "báisè",
+      "hanViet": "BẠCH SẮC",
+      "vi": "màu trắng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "饭馆",
+      "pinyin": "fànguǎn",
+      "hanViet": "PHẠN QUÁN",
+      "vi": "nhà hàng; quán ăn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "颜色",
+      "pinyin": "yánsè",
+      "hanViet": "NHAN SẮC",
+      "vi": "màu sắc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "旅游",
+      "pinyin": "lǚyóu",
+      "hanViet": "LỮ DU",
+      "vi": "du lịch",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "生病",
+      "pinyin": "shēngbìng",
+      "hanViet": "SINH BỆNH",
+      "vi": "bị bệnh; ốm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "他们",
+      "pinyin": "tāmen",
+      "hanViet": "THA MÔN",
+      "vi": "họ; chúng nó",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "爷爷",
+      "pinyin": "yéye",
+      "hanViet": "GIA GIA",
+      "vi": "ông (nội)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "身旁",
+      "pinyin": "shēnpáng",
+      "hanViet": "THÂN BÀNG",
+      "vi": "bên cạnh (người)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "水果店",
+      "pinyin": "shuǐguǒdiàn",
+      "hanViet": "THỦY QUẢ ĐIẾM",
+      "vi": "cửa hàng hoa quả",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "泳裤",
+      "pinyin": "yǒngkù",
+      "hanViet": "VỊNH KHỐ",
+      "vi": "quần bơi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "旁边",
+      "pinyin": "pángbiān",
+      "hanViet": "BÀNG BIÊN",
+      "vi": "bên cạnh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "水果",
+      "pinyin": "shuǐguǒ",
+      "hanViet": "THỦY QUẢ",
+      "vi": "hoa quả; trái cây",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "游泳",
+      "pinyin": "yóuyǒng",
+      "hanViet": "DU VỊNH",
+      "vi": "bơi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一",
+      "pinyin": "yī",
+      "hanViet": "NHẤT",
+      "vi": "một; cứ (一…就…: cứ… là…)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "点儿",
+      "pinyin": "diǎnr",
+      "hanViet": "ĐIỂM NHI",
+      "vi": "một chút (sau động từ/tính từ)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "班",
+      "pinyin": "bān",
+      "hanViet": "BAN",
+      "vi": "lớp học",
+      "status": "verified-editorial"
+     }
+    ],
+    "phrases": []
+   },
+   "wbListening": {
+    "titleZh": "一、听力",
+    "titleEn": "Listening",
+    "titleVi": "Nghe theo Workbook",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 11 — 模拟测练 · 一、听力， trang in 103–105 (PDF tr. 110–112).",
+    "trackId": "trk-wb2-l11-1",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án được đối chiếu từ audio của sách: ghi lại lời đọc, rà soát ngữ nghĩa theo đúng các lựa chọn in trong sách. Đây không phải đáp án chính thức của nhà xuất bản.",
+    "segmentNoteVi": "Mốc đoạn theo nhận dạng giọng nói máy (ASR), chưa nghe kiểm chứng; phát đúng khoảng của từng câu trong track duy nhất của bài.",
+    "introVi": "Toàn bộ phần nghe của Bài 11 trong sách bài tập, tái dựng đúng bố cục sách: 3 phần, 10 câu, mỗi câu nghe hai lần trong track. Hình là tranh vẽ lại theo ảnh gốc trong sách.",
+    "parts": [
+     {
+      "id": "wb2-l11-p1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第1—3题：听一句话，选择正确图片。每题听两次。",
+      "instructionVi": "Câu 1–3: nghe một câu, chọn hình đúng. Mỗi câu nghe hai lần.",
+      "kind": "picture",
+      "example": {
+       "id": "wb2-l11-p1-ex",
+       "audio": {
+        "trackId": "trk-wb2-l11-1",
+        "start": 57.9,
+        "end": 61.8,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "我每天坐公交车去上班。",
+         "pinyin": "Wǒ měi tiān zuò gōngjiāochē qù shàngbān."
+        }
+       ],
+       "options": [
+        {
+         "id": "A",
+         "image": "assets/hsk2-lesson-01/wb-ex-bus.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn A"
+        },
+        {
+         "id": "B",
+         "image": "assets/hsk2-lesson-01/wb-ex-plane.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn B"
+        },
+        {
+         "id": "C",
+         "image": "assets/hsk2-lesson-01/wb-ex-bike.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn C"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-p1-q1",
+        "no": 1,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 79.8,
+         "end": 85.8,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "从昨天开始，他的头就很疼。",
+          "pinyin": "Cóng zuótiān kāishǐ, tā de tóu jiù hěn téng."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-11/wb-q1-driver.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-11/wb-q1-headache.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-11/wb-q1-sneeze.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Câu nghe nói từ hôm qua đầu anh ấy đã rất đau (“从昨天开始，他的头就很疼”), khớp hình B (người ôm đầu vì đau)."
+       },
+       {
+        "id": "wb2-l11-p1-q2",
+        "no": 2,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 100.8,
+         "end": 106.3,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "因为下着大雪，所以他走得很慢。",
+          "pinyin": "Yīnwèi xiàzhe dà xuě, suǒyǐ tā zǒu de hěn màn."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-11/wb-q2-umbrella.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-11/wb-q2-snow.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-11/wb-q2-cycle.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Câu nghe nói vì tuyết đang rơi to nên anh ấy đi rất chậm (“因为下着大雪，所以他走得很慢”), khớp hình B (người đi chậm trong tuyết)."
+       },
+       {
+        "id": "wb2-l11-p1-q3",
+        "no": 3,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 121.5,
+         "end": 129.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "跑步、游泳什么的我都喜欢，但我最喜欢踢球。",
+          "pinyin": "Pǎobù, yóuyǒng shénme de wǒ dōu xǐhuan, dàn wǒ zuì xǐhuan tī qiú."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-11/wb-q3-drawing.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-11/wb-q3-headphones.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-11/wb-q3-soccer.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Câu nghe nói chạy bộ, bơi lội gì cũng thích nhưng thích nhất là đá bóng (“但我最喜欢踢球”), khớp hình C (đá bóng)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l11-p2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第4—6题：听对话，选择最匹配的图片。每题听两次。",
+      "instructionVi": "Câu 4–6: nghe hội thoại, chọn hình khớp nhất trong bộ 4 hình chung. Mỗi hội thoại nghe hai lần.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-11/wb-p2-tired.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-11/wb-p2-running.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-11/wb-p2-medicinebox.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-11/wb-p2-juggling.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "id": "wb2-l11-p2-ex",
+       "audio": {
+        "trackId": "trk-wb2-l11-1",
+        "start": 157.3,
+        "end": 163.9,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "你喜欢什么运动？",
+         "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "我最喜欢踢足球。",
+         "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "answer": "D"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-p2-q4",
+        "no": 4,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 189.4,
+         "end": 198.5,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "外边下着雨，你还去跑步吗？",
+          "pinyin": "Wàibian xiàzhe yǔ, nǐ hái qù pǎobù ma?"
+         },
+         {
+          "zh": "雨不大，可以去跑步。",
+          "pinyin": "Yǔ bú dà, kěyǐ qù pǎobù."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Hội thoại nói ngoài trời đang mưa nhưng mưa không to, vẫn đi chạy bộ được (“雨不大，可以去跑步”), khớp hình B (chạy bộ)."
+       },
+       {
+        "id": "wb2-l11-p2-q5",
+        "no": 5,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 220.9,
+         "end": 228.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "我的药你看见了吗？",
+          "pinyin": "Wǒ de yào nǐ kànjiàn le ma?"
+         },
+         {
+          "zh": "在桌子上，你快去吃吧。",
+          "pinyin": "Zài zhuōzi shang, nǐ kuài qù chī ba."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Hội thoại hỏi thuốc của tôi đâu, trả lời thuốc ở trên bàn (“在桌子上，你快去吃吧”), khớp hình C (hộp thuốc trên bàn)."
+       },
+       {
+        "id": "wb2-l11-p2-q6",
+        "no": 6,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 249.5,
+         "end": 260.3,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "下课了，你别在这儿坐着，出去运动运动。",
+          "pinyin": "Xiàkè le, nǐ bié zài zhèr zuòzhe, chūqù yùndòng yùndòng."
+         },
+         {
+          "zh": "老师，我不太舒服，想休息一下。",
+          "pinyin": "Lǎoshī, wǒ bú tài shūfu, xiǎng xiūxi yíxià."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Hội thoại: tan học rồi đừng ngồi đây nữa, ra ngoài vận động đi — nhưng học sinh nói không được thoải mái, muốn nghỉ một chút (“我不太舒服，想休息一下”), khớp hình A (học sinh mệt trong lớp)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l11-p3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第7—10题：听对话，选择正确答案。每题听两次。",
+      "instructionVi": "Câu 7–10: nghe hội thoại, chọn đáp án đúng. Mỗi hội thoại nghe hai lần.",
+      "kind": "choice",
+      "example": {
+       "id": "wb2-l11-p3-ex",
+       "audio": {
+        "trackId": "trk-wb2-l11-1",
+        "start": 295.0,
+        "end": 307.1,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "给您笔，请在这儿写一下您的姓名。",
+         "pinyin": "Gěi nín bǐ, qǐng zài zhèr xiě yíxià nín de xìngmíng.",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "好的，是这儿吗？",
+         "pinyin": "Hǎo de, shì zhèr ma?",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "questionZh": "女的要写什么？",
+       "questionPinyin": "Nǚ de yào xiě shénme?",
+       "options": [
+        {
+         "id": "1",
+         "zh": "姓名",
+         "pinyin": "xìngmíng",
+         "vi": "họ tên"
+        },
+        {
+         "id": "2",
+         "zh": "时间",
+         "pinyin": "shíjiān",
+         "vi": "thời gian"
+        },
+        {
+         "id": "3",
+         "zh": "问题",
+         "pinyin": "wèntí",
+         "vi": "câu hỏi; vấn đề"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-p3-q7",
+        "no": 7,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 341.5,
+         "end": 353.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "爸，您也过来看电视吧。",
+          "pinyin": "Bà, nín yě guòlai kàn diànshì ba."
+         },
+         {
+          "zh": "你们看着，我去洗点儿水果。",
+          "pinyin": "Nǐmen kànzhe, wǒ qù xǐ diǎnr shuǐguǒ."
+         }
+        ],
+        "questionZh": "男的要去做什么？",
+        "questionPinyin": "Nán de yào qù zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "看电视",
+          "pinyin": "kàn diànshì",
+          "vi": "xem tivi"
+         },
+         {
+          "id": "2",
+          "zh": "洗水果",
+          "pinyin": "xǐ shuǐguǒ",
+          "vi": "rửa hoa quả"
+         },
+         {
+          "id": "3",
+          "zh": "去吃饭",
+          "pinyin": "qù chī fàn",
+          "vi": "đi ăn cơm"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Người bố nói các con cứ xem đi, bố đi rửa ít hoa quả (“你们看着，我去洗点儿水果”), nên đáp án là B 洗水果."
+       },
+       {
+        "id": "wb2-l11-p3-q8",
+        "no": 8,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 381.9,
+         "end": 394.7,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "天气不好，你慢点儿开。",
+          "pinyin": "Tiānqì bù hǎo, nǐ màn diǎnr kāi.",
+          "speakerVi": "Nam"
+         },
+         {
+          "zh": "没问题。",
+          "pinyin": "Méi wèntí.",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "你身体不舒服，就好好休息吧。",
+          "pinyin": "Nǐ shēntǐ bù shūfu, jiù hǎohǎo xiūxi ba.",
+          "speakerVi": "Nữ"
+         }
+        ],
+        "questionZh": "女的在做什么？",
+        "questionPinyin": "Nǚ de zài zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "开车",
+          "pinyin": "kāichē",
+          "vi": "lái xe"
+         },
+         {
+          "id": "2",
+          "zh": "看病",
+          "pinyin": "kànbìng",
+          "vi": "khám bệnh"
+         },
+         {
+          "id": "3",
+          "zh": "休息",
+          "pinyin": "xiūxi",
+          "vi": "nghỉ ngơi"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Đáp án A 开车： người nam dặn “天气不好，你慢点儿开” (thời tiết không tốt, lái chậm thôi), người nữ đáp “没问题” rồi bảo người nam cơ thể không khỏe thì nghỉ ngơi cho tốt. Người nữ là người đang lái xe."
+       },
+       {
+        "id": "wb2-l11-p3-q9",
+        "no": 9,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 424.5,
+         "end": 445.8,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "医生，我这几天经常头疼。",
+          "pinyin": "Yīshēng, wǒ zhè jǐ tiān jīngcháng tóu téng.",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "晚上睡觉睡得怎么样？",
+          "pinyin": "Wǎnshang shuìjiào shuì de zěnmeyàng?",
+          "speakerVi": "Nam"
+         },
+         {
+          "zh": "睡得不好。",
+          "pinyin": "Shuì de bù hǎo.",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "我给你开点儿药，吃药后睡个好觉，头就不疼了。",
+          "pinyin": "Wǒ gěi nǐ kāi diǎnr yào, chī yào hòu shuì gè hǎo jiào, tóu jiù bù téng le.",
+          "speakerVi": "Nam"
+         }
+        ],
+        "questionZh": "女的现在在哪儿？",
+        "questionPinyin": "Nǚ de xiànzài zài nǎr?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "家里",
+          "pinyin": "jiā li",
+          "vi": "ở nhà"
+         },
+         {
+          "id": "2",
+          "zh": "公司",
+          "pinyin": "gōngsī",
+          "vi": "công ty"
+         },
+         {
+          "id": "3",
+          "zh": "医院",
+          "pinyin": "yīyuàn",
+          "vi": "bệnh viện"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Người nữ gọi “医生” và được bác sĩ kê thuốc (“我给你开点儿药”), nên cô ấy đang ở bệnh viện — đáp án C 医院."
+       },
+       {
+        "id": "wb2-l11-p3-q10",
+        "no": 10,
+        "audio": {
+         "trackId": "trk-wb2-l11-1",
+         "start": 483.4,
+         "end": 517.2,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "陈雪，你好！我是李文的朋友，我叫李明。",
+          "pinyin": "Chén Xuě, nǐ hǎo! Wǒ shì Lǐ Wén de péngyou, wǒ jiào Lǐ Míng.",
+          "speakerVi": "Nam"
+         },
+         {
+          "zh": "李明，你好！",
+          "pinyin": "Lǐ Míng, nǐ hǎo!",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "我已经到了，穿着红色的衣服，你一出来就能看见我。",
+          "pinyin": "Wǒ yǐjīng dào le, chuānzhe hóngsè de yīfu, nǐ yì chūlai jiù néng kànjiàn wǒ.",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "太好了，我穿着一条白色的裤子，现在往外走呢。",
+          "pinyin": "Tài hǎo le, wǒ chuānzhe yì tiáo báisè de kùzi, xiànzài wǎng wài zǒu ne.",
+          "speakerVi": "Nam"
+         },
+         {
+          "zh": "我看见你了，你往前走吧。",
+          "pinyin": "Wǒ kànjiàn nǐ le, nǐ wǎng qián zǒu ba.",
+          "speakerVi": "Nữ"
+         }
+        ],
+        "questionZh": "李明穿着什么颜色的裤子？",
+        "questionPinyin": "Lǐ Míng chuānzhe shénme yánsè de kùzi?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "白色",
+          "pinyin": "báisè",
+          "vi": "màu trắng"
+         },
+         {
+          "id": "2",
+          "zh": "黑色",
+          "pinyin": "hēisè",
+          "vi": "màu đen"
+         },
+         {
+          "id": "3",
+          "zh": "红色",
+          "pinyin": "hóngsè",
+          "vi": "màu đỏ"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Đáp án A 白色： Trần Tuyết nói mình đã đến và mặc áo màu đỏ (“我已经到了，穿着红色的衣服”), Lý Minh đáp mình mặc một chiếc quần màu trắng (“我穿着一条白色的裤子”). Câu hỏi hỏi quần của Lý Minh màu gì, nên đáp án là màu trắng."
+       }
+      ]
+     }
+    ]
+   },
+   "wbReading": {
+    "titleZh": "阅读",
+    "titleEn": "Reading",
+    "titleVi": "Đọc",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 11 — 模拟测练 · 二、阅读， trang in 106–109 (PDF tr. 113–116).",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; sách gốc không in đáp án và đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần đọc giữ nguyên bố cục sách in: câu, đoạn và lựa chọn đều kèm pinyin như trên trang sách. Hình ở Phần I là tranh vẽ lại theo ảnh gốc trong sách.",
+    "parts": [
+     {
+      "id": "wb2-l11-r1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第11—13题：选择与句子最匹配的图片。",
+      "instructionVi": "Câu 11–13: Chọn hình phù hợp nhất với câu.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-11/wb-r1-snowroad.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-11/wb-r1-pain.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-11/wb-r1-watch.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-11/wb-r1-basketball.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "sentenceZh": "每个星期六，我都去打篮球。",
+       "sentencePinyin": "Měi gè Xīngqīliù, wǒ dōu qù dǎ lánqiú.",
+       "sentenceEn": "I go to play basketball every Saturday.",
+       "answer": "D",
+       "id": "wb2-l11-r1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-r1-q11",
+        "no": 11,
+        "sentenceZh": "这是我们店里最贵的手表。",
+        "sentencePinyin": "Zhè shì wǒmen diàn li zuì guì de shǒubiǎo.",
+        "answer": "C",
+        "explainVi": "Câu nói đây là chiếc đồng hồ đeo tay đắt nhất trong cửa hàng (“店里最贵的手表”), khớp hình C (đồng hồ đeo tay)."
+       },
+       {
+        "id": "wb2-l11-r1-q12",
+        "no": 12,
+        "sentenceZh": "下雪时，路上的车都开得很慢。",
+        "sentencePinyin": "Xià xuě shí, lùshang de chē dōu kāi de hěn màn.",
+        "answer": "A",
+        "explainVi": "Câu nói khi tuyết rơi, xe trên đường đều chạy rất chậm (“路上的车都开得很慢”), khớp hình A (xe chạy trên đường tuyết)."
+       },
+       {
+        "id": "wb2-l11-r1-q13",
+        "no": 13,
+        "sentenceZh": "虽然吃了药，但她还是觉得疼。",
+        "sentencePinyin": "Suīrán chīle yào, dàn tā háishi juéde téng.",
+        "answer": "B",
+        "explainVi": "Câu nói tuy đã uống thuốc nhưng cô ấy vẫn thấy đau (“虽然吃了药，但她还是觉得疼”), khớp hình B (người ôm má vì đau)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l11-r2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第14—17题：选词填空。",
+      "instructionVi": "Câu 14–17: Chọn từ trong khung điền vào chỗ trống; mỗi từ chỉ dùng một lần.",
+      "kind": "word-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "药店",
+        "pinyin": "yàodiàn"
+       },
+       {
+        "id": "B",
+        "zh": "疼",
+        "pinyin": "téng"
+       },
+       {
+        "id": "C",
+        "zh": "最",
+        "pinyin": "zuì"
+       },
+       {
+        "id": "D",
+        "zh": "进",
+        "pinyin": "jìn"
+       },
+       {
+        "id": "E",
+        "zh": "完",
+        "pinyin": "wán"
+       }
+      ],
+      "example": {
+       "id": "wb2-l11-r2-ex",
+       "lines": [
+        {
+         "zh": "题太多了，所以我没做（　）。",
+         "pinyin": "Tí tài duō le, suǒyǐ wǒ méi zuò ( )."
+        }
+       ],
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-r2-q14",
+        "no": 14,
+        "lines": [
+         {
+          "zh": "我一（　）门就看见爷爷在那儿坐着。",
+          "pinyin": "Wǒ yí ( ) mén jiù kànjiàn yéye zài nàr zuòzhe."
+         }
+        ],
+        "answer": "D",
+        "explainVi": "“我一进门就看见爷爷在那儿坐着” — vừa bước vào cửa đã thấy ông ngồi ở đó; đáp án D 进."
+       },
+       {
+        "id": "wb2-l11-r2-q15",
+        "no": 15,
+        "lines": [
+         {
+          "zh": "我儿子是学校里个子（　）高的男孩儿。",
+          "pinyin": "Wǒ érzi shì xuéxiào li gèzi ( ) gāo de nánháir."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "“学校里个子最高的男孩儿” — cậu bé cao nhất trường; “最” đứng trước tính từ 高， đáp án C 最."
+       },
+       {
+        "id": "wb2-l11-r2-q16",
+        "no": 16,
+        "lines": [
+         {
+          "zh": "女：你怎么了？",
+          "pinyin": "Nǚ: Nǐ zěnme le?"
+         },
+         {
+          "zh": "男：这几天我晚上没睡好，现在头很（　）。",
+          "pinyin": "Nán: Zhè jǐ tiān wǒ wǎnshang méi shuìhǎo, xiànzài tóu hěn ( )."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Mấy hôm nay ngủ không ngon nên bây giờ đầu rất đau (“现在头很疼”); đáp án B 疼."
+       },
+       {
+        "id": "wb2-l11-r2-q17",
+        "no": 17,
+        "lines": [
+         {
+          "zh": "男：请问，这儿有（　）吗？",
+          "pinyin": "Nán: Qǐngwèn, zhèr yǒu ( ) ma?"
+         },
+         {
+          "zh": "女：有一个，从这儿往右走，十分钟就到了。",
+          "pinyin": "Nǚ: Yǒu yí gè, cóng zhèr wǎng yòu zǒu, shí fēnzhōng jiù dào le."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Hỏi ở đây có hiệu thuốc không, trả lời có một cái, đi về phía phải mười phút là tới; đáp án A 药店."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l11-r3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第18—21题：匹配句子。",
+      "instructionVi": "Câu 18–21: Chọn câu trả lời trong khung phù hợp với mỗi câu hỏi/câu nói.",
+      "kind": "match-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "你打电话时，我正在上课呢。",
+        "pinyin": "Nǐ dǎ diànhuà shí, wǒ zhèngzài shàngkè ne."
+       },
+       {
+        "id": "B",
+        "zh": "没事，我慢点儿开。",
+        "pinyin": "Méishì, wǒ màn diǎnr kāi."
+       },
+       {
+        "id": "C",
+        "zh": "好的，我会跟他说的。",
+        "pinyin": "Hǎo de, wǒ huì gēn tā shuō de."
+       },
+       {
+        "id": "D",
+        "zh": "现在没有昨天那么疼了。",
+        "pinyin": "Xiànzài méiyǒu zuótiān nàme téng le."
+       },
+       {
+        "id": "E",
+        "zh": "他出去了，一会儿就回来。",
+        "pinyin": "Tā chūqù le, yíhuìr jiù huílái."
+       }
+      ],
+      "example": {
+       "id": "wb2-l11-r3-ex",
+       "zh": "请问李老师在吗？",
+       "pinyin": "Qǐngwèn Lǐ lǎoshī zài ma?",
+       "en": "Excuse me, is Mr. Li here?",
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-r3-q18",
+        "no": 18,
+        "zh": "你怎么没接电话？",
+        "pinyin": "Nǐ zěnme méi jiē diànhuà?",
+        "answer": "A",
+        "explainVi": "Hỏi sao không nghe điện thoại, trả lời lúc bạn gọi tôi đang học (“你打电话时，我正在上课呢”); đáp án A."
+       },
+       {
+        "id": "wb2-l11-r3-q19",
+        "no": 19,
+        "zh": "外边下着雪，你别开车了。",
+        "pinyin": "Wàibian xiàzhe xuě, nǐ bié kāichē le.",
+        "answer": "B",
+        "explainVi": "Ngoài trời đang tuyết, khuyên đừng lái xe; đáp lại không sao, tôi lái chậm thôi (“没事，我慢点儿开”); đáp án B."
+       },
+       {
+        "id": "wb2-l11-r3-q20",
+        "no": 20,
+        "zh": "你现在动一动手，看看还疼不疼。",
+        "pinyin": "Nǐ xiànzài dòng yi dòng shǒu, kànkan hái téng bu téng.",
+        "answer": "D",
+        "explainVi": "Bảo cử động tay xem còn đau không, trả lời bây giờ không đau như hôm qua nữa (“现在没有昨天那么疼了”); đáp án D."
+       },
+       {
+        "id": "wb2-l11-r3-q21",
+        "no": 21,
+        "zh": "爷爷身体不好，你记得让他吃药。",
+        "pinyin": "Yéye shēntǐ bù hǎo, nǐ jìde ràng tā chī yào.",
+        "answer": "C",
+        "explainVi": "Nhắc nhớ cho ông uống thuốc, đáp lại vâng, tôi sẽ nói với ông (“好的，我会跟他说的”); đáp án C."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l11-r4",
+      "no": 4,
+      "titleZh": "第四部分",
+      "titleEn": "Part IV",
+      "instructionZh": "第22—24题：选择正确答案。",
+      "instructionVi": "Câu 22–24: Đọc đoạn ngắn rồi chọn đáp án đúng.",
+      "kind": "passage-choice",
+      "example": {
+       "passageZh": "我爱跳舞，但跳得不太好。",
+       "passagePinyin": "Wǒ ài tiàowǔ, dàn tiào de bú tài hǎo.",
+       "passageEn": "I love dancing, but I'm not good at it.",
+       "questionZh": "他：",
+       "questionPinyin": "Tā:",
+       "questionEn": "He:",
+       "options": [
+        {
+         "id": "A",
+         "zh": "下课了",
+         "pinyin": "xiàkè le",
+         "en": "finished class",
+         "vi": "đã tan học"
+        },
+        {
+         "id": "B",
+         "zh": "喜欢跳舞",
+         "pinyin": "xǐhuan tiàowǔ",
+         "en": "likes dancing",
+         "vi": "thích nhảy múa"
+        },
+        {
+         "id": "C",
+         "zh": "是小学生",
+         "pinyin": "shì xiǎoxuéshēng",
+         "en": "is a primary school student",
+         "vi": "là học sinh tiểu học"
+        }
+       ],
+       "answer": "B",
+       "id": "wb2-l11-r4-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-r4-q22",
+        "no": 22,
+        "passageZh": "女儿生病了，医生开了很多药。白色的药一天三次，绿色的药一天两次，红色的药一天一次。",
+        "passagePinyin": "Nǚ’ér shēngbìng le, yīshēng kāile hěn duō yào. Báisè de yào yì tiān sān cì, lǜsè de yào yì tiān liǎng cì, hóngsè de yào yì tiān yí cì.",
+        "questionZh": "白色的药怎么吃？",
+        "questionPinyin": "Báisè de yào zěnme chī?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "一天一次",
+          "pinyin": "yì tiān yí cì",
+          "vi": "một ngày một lần"
+         },
+         {
+          "id": "2",
+          "zh": "一天两次",
+          "pinyin": "yì tiān liǎng cì",
+          "vi": "một ngày hai lần"
+         },
+         {
+          "id": "3",
+          "zh": "一天三次",
+          "pinyin": "yì tiān sān cì",
+          "vi": "một ngày ba lần"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nói “白色的药一天三次” — thuốc màu trắng uống một ngày ba lần; đáp án C."
+       },
+       {
+        "id": "wb2-l11-r4-q23",
+        "no": 23,
+        "passageZh": "上小学时，爷爷经常走路送我上学。上中学后，爷爷就没送过我了，学校离家远，我都是自己坐车去。",
+        "passagePinyin": "Shàng xiǎoxué shí, yéye jīngcháng zǒulù sòng wǒ shàngxué. Shàng zhōngxué hòu, yéye jiù méi sòngguo wǒ le, xuéxiào lí jiā yuǎn, wǒ dōu shì zìjǐ zuò chē qù.",
+        "questionZh": "上小学时，爷爷是怎么送他的？",
+        "questionPinyin": "Shàng xiǎoxué shí, yéye shì zěnme sòng tā de?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "开车",
+          "pinyin": "kāichē",
+          "vi": "lái xe"
+         },
+         {
+          "id": "2",
+          "zh": "坐车",
+          "pinyin": "zuò chē",
+          "vi": "ngồi xe"
+         },
+         {
+          "id": "3",
+          "zh": "走路",
+          "pinyin": "zǒulù",
+          "vi": "đi bộ"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn mở đầu “上小学时，爷爷经常走路送我上学” — hồi tiểu học ông thường đi bộ đưa đi học; đáp án C 走路."
+       },
+       {
+        "id": "wb2-l11-r4-q24",
+        "no": 24,
+        "passageZh": "我经常早早地到公司。但是今天早上我头疼，路上我开得很慢，是最晚到公司的。",
+        "passagePinyin": "Wǒ jīngcháng zǎozǎo de dào gōngsī. Dànshì jīntiān zǎoshang wǒ tóu téng, lùshang wǒ kāi de hěn màn, shì zuì wǎn dào gōngsī de.",
+        "questionZh": "他今天：",
+        "questionPinyin": "Tā jīntiān:",
+        "options": [
+         {
+          "id": "1",
+          "zh": "头疼",
+          "pinyin": "tóu téng",
+          "vi": "đau đầu"
+         },
+         {
+          "id": "2",
+          "zh": "起床晚了",
+          "pinyin": "qǐchuáng wǎn le",
+          "vi": "dậy muộn"
+         },
+         {
+          "id": "3",
+          "zh": "没休息好",
+          "pinyin": "méi xiūxi hǎo",
+          "vi": "nghỉ ngơi chưa tốt"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Đoạn văn nói “今天早上我头疼” — sáng nay tôi đau đầu nên lái chậm và đến công ty muộn nhất; đáp án A 头疼."
+       }
+      ]
+     }
+    ]
+   },
+   "wbWriting": {
+    "titleZh": "书写",
+    "titleEn": "Writing",
+    "titleVi": "Viết",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 11 — 模拟测练 · 三、书写， trang in 110 (PDF tr. 117).",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; sách gốc không in đáp án và đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần viết giữ nguyên bố cục sách in: Phần I chọn bộ phận còn thiếu để ghép thành chữ trong ô 田字格； Phần II nhìn pinyin in trên chỗ trống rồi tự gõ chữ Hán.",
+    "parts": [
+     {
+      "id": "wb2-l11-w1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第25—27题：根据部件组字。",
+      "instructionVi": "Câu 25–27: Chọn bộ phận còn thiếu để ghép thành chữ đúng trong ô chữ.",
+      "kind": "component-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "纟"
+       },
+       {
+        "id": "B",
+        "zh": "艹"
+       },
+       {
+        "id": "C",
+        "zh": "疒"
+       },
+       {
+        "id": "D",
+        "zh": "十"
+       }
+      ],
+      "example": {
+       "chars": [
+        {
+         "pinyin": "shén",
+         "full": "什",
+         "shown": "亻",
+         "gap": true
+        },
+        {
+         "pinyin": "me",
+         "full": "么",
+         "shown": "么"
+        }
+       ],
+       "answer": "D",
+       "id": "wb2-l11-w1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-w1-q25",
+        "no": 25,
+        "chars": [
+         {
+          "pinyin": "tóu",
+          "full": "头",
+          "shown": "头"
+         },
+         {
+          "pinyin": "téng",
+          "full": "疼",
+          "shown": "冬",
+          "gap": true
+         }
+        ],
+        "answer": "C",
+        "explainVi": "疼 ghép từ bộ Bệnh 疒 (bao phía trên) và 冬 (phía dưới); ô chữ 疼 đang hiện 冬 nên bộ phận thiếu là 疒 — chọn C."
+       },
+       {
+        "id": "wb2-l11-w1-q26",
+        "no": 26,
+        "chars": [
+         {
+          "pinyin": "jīng",
+          "full": "经",
+          "shown": "圣",
+          "gap": true
+         },
+         {
+          "pinyin": "cháng",
+          "full": "常",
+          "shown": "常"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "经 ghép từ bộ Mịch 纟 (bên trái) và 圣 (bên phải); ô chữ 经 đang hiện 圣 nên bộ phận thiếu là 纟 — chọn A."
+       },
+       {
+        "id": "wb2-l11-w1-q27",
+        "no": 27,
+        "chars": [
+         {
+          "pinyin": "yào",
+          "full": "药",
+          "shown": "约",
+          "gap": true
+         },
+         {
+          "pinyin": "diàn",
+          "full": "店",
+          "shown": "店"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "药 ghép từ bộ Thảo 艹 (phía trên) và 约 (phía dưới); ô chữ 药 đang hiện 约 nên bộ phận thiếu là 艹 — chọn B."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l11-w2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第28—30题：根据拼音写汉字。",
+      "instructionVi": "Câu 28–30: Gõ chữ Hán theo pinyin in trên chỗ trống.",
+      "kind": "pinyin-write",
+      "example": {
+       "stemZh": "你想喝茶还（　）喝咖啡？",
+       "stemPinyin": "Nǐ xiǎng hē chá hái (shì) hē kāfēi?",
+       "stemEn": "Would you like tea or coffee?",
+       "blankPinyin": "shì",
+       "answerZh": "是",
+       "id": "wb2-l11-w2-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l11-w2-q28",
+        "no": 28,
+        "stemZh": "李爷爷，您请（　）。",
+        "stemPinyin": "Lǐ yéye, nín qǐng (jìn).",
+        "blankPinyin": "jìn",
+        "answerZh": "进",
+        "explainVi": "Chỗ trống có pinyin “jìn”, đứng sau 请 tạo thành 请进 (mời vào); đáp án 进."
+       },
+       {
+        "id": "wb2-l11-w2-q29",
+        "no": 29,
+        "stemZh": "我到家（　），妈妈已经做好了饭菜。",
+        "stemPinyin": "Wǒ dào jiā (shí), māma yǐjīng zuòhǎole fàncài.",
+        "blankPinyin": "shí",
+        "answerZh": "时",
+        "explainVi": "Chỗ trống có pinyin “shí”, đứng sau 到家 tạo thành 到家时 (khi về đến nhà); đáp án 时."
+       },
+       {
+        "id": "wb2-l11-w2-q30",
+        "no": 30,
+        "stemZh": "我每天都去跑步，但是跑得很（　）。",
+        "stemPinyin": "Wǒ měi tiān dōu qù pǎobù, dànshì pǎo de hěn (màn).",
+        "blankPinyin": "màn",
+        "answerZh": "慢",
+        "explainVi": "Chỗ trống có pinyin “màn”, đứng sau 跑得很 tạo thành 跑得很慢 (chạy rất chậm); đáp án 慢."
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "writingSets": [
@@ -94590,6 +99071,138 @@
        "pdfPage": 10,
        "printedPage": 10,
        "section": "明"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing-hsk2-l11",
+   "lessonId": "hsk2-l11",
+   "titleVi": "Luyện viết Bài 11 · 他 / 体 / 病 / 疼",
+   "introVi": "Bốn chữ của Bài 11 theo đúng thứ tự sách luyện viết chữ Hán HSK 2 (trang 11): mỗi chữ đi từ nhận diện nét, xem thứ tự nét, viết theo hướng dẫn, tự viết, đối chiếu, rồi ghi vào vở giấy. Hai bộ của bài — Đơn nhân bàng 亻 và Bệnh tự đầu 疒 — cũng là điểm Hán tự nền tảng trong Workbook tr.101.",
+   "sourceRefs": [
+    {
+     "sourceId": "src-hsk2-writing-pdf",
+     "pdfPage": 11,
+     "printedPage": 11,
+     "section": "Sách viết tr.11 (trang ảnh thứ 11)"
+    }
+   ],
+   "chars": [
+    {
+     "id": "w-h2l11-ta",
+     "char": "他",
+     "pinyin": "tā",
+     "hanViet": "THA",
+     "meaningVi": "anh ấy; ông ấy",
+     "strokeCount": 5,
+     "radical": "亻",
+     "radicalNameVi": "Đơn nhân bàng",
+     "word": {
+      "zh": "他们",
+      "pinyin": "tāmen",
+      "vi": "họ; chúng nó"
+     },
+     "sentence": {
+      "zh": "他们穿着黑色的衣服。",
+      "pinyin": "Tāmen chuānzhe hēisè de yīfu.",
+      "vi": "Họ đang mặc quần áo màu đen."
+     },
+     "tipVi": "他 = 亻（2 nét bên trái) + 也 (3 nét bên phải). Bộ 人 khi đứng bên trái rút gọn thành 亻: nét phẩy rồi nét sổ.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 11,
+       "printedPage": 11,
+       "section": "他"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l11-ti",
+     "char": "体",
+     "pinyin": "tǐ",
+     "hanViet": "THỂ",
+     "meaningVi": "cơ thể; thân thể",
+     "strokeCount": 7,
+     "radical": "亻",
+     "radicalNameVi": "Đơn nhân bàng",
+     "word": {
+      "zh": "身体",
+      "pinyin": "shēntǐ",
+      "vi": "cơ thể; sức khỏe"
+     },
+     "sentence": {
+      "zh": "爷爷身体很好。",
+      "pinyin": "Yéye shēntǐ hěn hǎo.",
+      "vi": "Ông có sức khỏe rất tốt."
+     },
+     "tipVi": "体 = 亻（2 nét bên trái) + 本 (5 nét bên phải). Cùng bộ Đơn nhân bàng với 他.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 11,
+       "printedPage": 11,
+       "section": "体"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l11-bing",
+     "char": "病",
+     "pinyin": "bìng",
+     "hanViet": "BỆNH",
+     "meaningVi": "bệnh; bị bệnh",
+     "strokeCount": 10,
+     "radical": "疒",
+     "radicalNameVi": "Bệnh tự đầu",
+     "word": {
+      "zh": "生病",
+      "pinyin": "shēngbìng",
+      "vi": "bị bệnh; ốm"
+     },
+     "sentence": {
+      "zh": "你生病了，坐着吧。",
+      "pinyin": "Nǐ shēngbìng le, zuòzhe ba.",
+      "vi": "Bạn bị bệnh rồi, cứ ngồi đi."
+     },
+     "tipVi": "病 = 疒 bao phía trên bên trái + 丙 phía dưới. Bệnh tự đầu 疒 viết trước: chấm, ngang, phẩy, chấm, chấm rồi nét đề.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 11,
+       "printedPage": 11,
+       "section": "病"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l11-teng",
+     "char": "疼",
+     "pinyin": "téng",
+     "hanViet": "ĐÔNG",
+     "meaningVi": "đau",
+     "strokeCount": 10,
+     "radical": "疒",
+     "radicalNameVi": "Bệnh tự đầu",
+     "word": {
+      "zh": "头疼",
+      "pinyin": "tóuténg",
+      "vi": "đau đầu"
+     },
+     "sentence": {
+      "zh": "我头疼，不能动，一动就疼。",
+      "pinyin": "Wǒ tóu téng, bù néng dòng, yí dòng jiù téng.",
+      "vi": "Tôi đau đầu, không cử động được, cứ động là đau."
+     },
+     "tipVi": "疼 = 疒 bao phía trên + 冬 phía dưới. Cùng bộ Bệnh tự đầu với 病; nhớ 疼 là chữ chỉ cơn đau trong bài (头疼).",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 11,
+       "printedPage": 11,
+       "section": "疼"
       }
      ]
     }

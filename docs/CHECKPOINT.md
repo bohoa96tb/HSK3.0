@@ -507,3 +507,9 @@
 - Kiểm thử: `node scripts/validate.mjs` OK, `npm run check` chạy trước khi mở PR (kết quả ghi ở PR). Chưa nghe thẩm định toàn bộ MP3 trên điện thoại thật.
 - Trạng thái: Hoa duyệt kịch bản và chỉ đạo tạo audio + phát hành lên `main` ngày 2026-12-01; nghiệm thu live card Audio tóm tắt thực hiện ngay sau merge.
 - nextTask: các bài đã biên soạn còn lại (HSK 1 Bài 1–15, HSK 2 Bài 7–8) chưa có summaryAudio — làm tiếp từng bài theo quy trình `/gen-audio` khi Hoa chỉ định mã bài.
+
+## 2026-12-11 — HSK 2 Bài 11 《我最喜欢吃中国菜》 trọn gói (Hoa chỉ đạo làm Bài 11–15 liên tục)
+- Phạm vi: bài học chuẩn Bài 8 (TB in 093–101) + Workbook 30 (WB in 101–110) + bộ viết 他/体/病/疼 + nghe ôn; contentVersion `20261211-hsk2-l11-wb`. 26 câu/4 đoạn, 13 từ, 6 KP （着（1)/着（2)/最 + 2 mẹo + foundation 单人旁/病字头）, 10 checkItems tại đoạn, exerciseSet 12, selfCheck 5; nghe ôn nhanh 41 / chi tiết 196. Chưa có summaryAudio (chờ Hoa duyệt kịch bản).
+- QA độc lập: vòng 1 CHƯA ĐẠT (2 HIGH: hình hộp thuốc vẽ thành hộp cơm; Q10 gán ngược người nói/câu hỏi — phán quyết pitch+ASR: câu hỏi 李明穿着什么颜色的裤子？, đáp án A 白色； Q8 người nữ lái xe, đáp án A 开车）; sửa trong nhánh (vẽ lại 2 hình, sửa transcript/lời giải/liên kết mẹo 开）; vòng 2 ĐẠT. Báo cáo đầy đủ: workspace hsk3-work/hsk2/QA_L11_REPORT.md.
+- Kiểm thử: validate OK; npm run check 414/414; audit-standard đủ cột, tra từ 47/47. Mốc audio asr-draft, chưa nghe bằng tai, chưa kiểm thiết bị thật. Hán–Việt 疼=ĐÔNG, 着=TRƯỚC được QA xác nhận chuẩn.
+- nextTask: HSK 2 Bài 12 《这里比北京冷多了》 trọn gói theo D44 (kiểm kê L12_AUDIT.md đã xong).

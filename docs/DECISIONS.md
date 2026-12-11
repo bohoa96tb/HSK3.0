@@ -448,3 +448,9 @@ Hoa kiểm trên điện thoại và KHÔNG nghiệm thu: (1) ô chép hiện s�
 - Hai đính chính trong vòng: (1) ảnh Nghe Q2 lựa chọn C trong kiểm kê đầu bị mô tả sai ("ván trượt") — crop 300 dpi cho thấy là người chạy bộ; hình vẽ đầu đã làm lại, đáp án C giữ nguyên. (2) QA LOW: hình mái ngói (Nghe Q4) vẽ lại trời xám âm u cho sát ảnh gốc; chú thích trang bài tự luyện sửa tr.059 → tr.060.
 - QA độc lập: ĐẠT CÓ ĐIỀU KIỆN (0 HIGH / 0 MEDIUM / 2 LOW — cả hai đã sửa trong nhánh và Manager kiểm lại trực tiếp: chuỗi instructionVi đã đổi; hình mái ngói mới đã xem). Phán quyết QA: Nghe Q4 = C chấp nhận (ghép 1–1 theo thiết kế sách); Viết ngân hàng B = 王 (không phải 玉）; Viết II Q29 = 爱 (chữ 好 in sẵn); cửa sổ từ 得 hợp lý. ASR độc lập của QA khớp 10/10 đáp án Nghe.
 - Phát hành: PR (xem CHECKPOINT), contentVersion `20261115-hsk2-l7-wb`. Mốc vẫn asr-draft; chưa kiểm máy thật/390px.
+
+## D48 — 2026-12-11 · HSK 2 Bài 11 《我最喜欢吃中国菜》 trọn gói (Hoa chỉ đạo làm Bài 11–15 liên tục)
+
+- Bài 11 làm trọn gói theo D44: bài học (TB in 093–101) + Workbook 30 (WB in 101–110) + bộ viết 他/体/病/疼 + nghe ôn (nhanh 41 / chi tiết 196). 26 câu/4 đoạn, 13 từ (5/2/5/1), KP 着（1)/着（2)/最 + 2 mẹo 小语助力 （没什么事； 开 = kê đơn) + foundation 单人旁/病字头. contentVersion `20261211-hsk2-l11-wb`. Chưa summaryAudio (chờ duyệt kịch bản).
+- QA độc lập vòng 1 CHƯA ĐẠT (2 HIGH): hình đáp án Nghe Q5 vẽ hộp cơm thay hộp thuốc; Q10 transcript gán ngược người nói — phán quyết bằng pitch F0 + ASR cắt đoạn: câu hỏi thật "李明穿着什么颜色的裤子？", Trần Tuyết mặc áo đỏ, Lý Minh mặc quần trắng, đáp án A 白色； Q8 người nữ lái xe (pitch 119/211/226 Hz), đáp án A 开车. Sửa trong nhánh, vòng 2 ĐẠT. Hán–Việt 疼=ĐÔNG, 着=TRƯỚC xác nhận chuẩn một âm.
+- Kiểm kê nhật ký Đoạn 4 là 4 câu (không phải 5 như ghi chép đầu). Mốc audio asr-draft; chưa nghe bằng tai, chưa kiểm thiết bị thật.

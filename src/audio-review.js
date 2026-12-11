@@ -2,7 +2,7 @@
 // Device TTS only; never presented as publisher recordings or verified audio.
 // A lesson is enabled only after its own content QA (user-approved sample:
 // HSK 2 Lesson 1, PR #112–#115; rollout one lesson per round, D31).
-export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10',
+export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10', 'hsk2-l11',
  'hsk1-l01', 'hsk1-l02', 'hsk1-l03', 'hsk1-l04', 'hsk1-l05', 'hsk1-l06', 'hsk1-l07', 'hsk1-l08',
  'hsk1-l09', 'hsk1-l10', 'hsk1-l11', 'hsk1-l12', 'hsk1-l13', 'hsk1-l14', 'hsk1-l15'];
 export const REVIEW_LESSON = REVIEW_LESSONS[0];
@@ -185,6 +185,19 @@ export const REVIEW_WORD_SEGMENTS = {
  'h2l10-w12': {start: 0.28, end: 2.51},
  'h2l10-w13': {start: 2.51, end: 5.00},
  'h2l10-w14': {start: 0.14, end: 2.56},
+ 'h2l11-w01': {start: 0.32, end: 2.43},
+ 'h2l11-w02': {start: 2.45, end: 4.72},
+ 'h2l11-w03': {start: 4.74, end: 7.48},
+ 'h2l11-w04': {start: 7.5, end: 9.56},
+ 'h2l11-w05': {start: 9.58, end: 10.81},
+ 'h2l11-w06': {start: 0.44, end: 3.11},
+ 'h2l11-w07': {start: 3.13, end: 4.88},
+ 'h2l11-w08': {start: 0.61, end: 2.82},
+ 'h2l11-w09': {start: 2.84, end: 4.85},
+ 'h2l11-w10': {start: 4.87, end: 7.91},
+ 'h2l11-w11': {start: 7.93, end: 10.14},
+ 'h2l11-w12': {start: 10.16, end: 11.95},
+ 'h2l11-w13': {start: 0.38, end: 2.86},
  // D35 (Hoa, 2026-11-08): HSK 1 rollout — same double-reading span
  // method as D34, derived per track from RMS speech regions plus
  // per-region crop-ASR verification; entries carry their trackId so
@@ -602,6 +615,11 @@ export const REVIEW_PATTERN_SPEECH = {
  'kp-hsk2-l10-sppredicate': 'Mẫu câu: chủ ngữ đứng đầu câu, ngay sau đó là một cụm trọn vẹn gồm chủ ngữ nhỏ và vị ngữ nhỏ, cả cụm này làm vị ngữ cho chủ ngữ lớn. Dùng để nói rõ một đặc điểm gắn liền với chủ ngữ, như đồ đạc của ai đang ở đâu, một bộ phận cơ thể thế nào, hay một việc mà ai đó đã biết.',
  'kp-hsk2-l10-haishi': 'Mẫu câu hỏi lựa chọn: nêu phương án thứ nhất, tiếp theo là chữ có nghĩa là hay là, rồi nêu phương án thứ hai; đầu câu có thể thêm chữ có nghĩa là là. Người nghe cần chọn một trong hai phương án để trả lời, không trả lời đúng hay sai.',
  'kp-hsk2-l10-yao-le': 'Mẫu câu: đặt chữ có nghĩa là sắp ngay trước động từ, cuối câu thêm trợ từ chỉ sự thay đổi. Nếu trong câu có cụm chỉ thời gian cụ thể thì thêm chữ có nghĩa là liền ngay trước chữ sắp; nếu không nói rõ thời gian thì chỉ dùng chữ sắp mà thôi.',
+ 'kp-hsk2-l11-zhe1': 'Mẫu câu: đặt trợ từ chỉ tiếp diễn ngay sau động từ để nói hành động hoặc trạng thái đang kéo dài, chẳng hạn ngồi, mở, cầm. Muốn phủ định, đặt từ phủ định chỉ chưa xảy ra ngay trước động từ, tuyệt đối không dùng từ phủ định thông thường.',
+ 'kp-hsk2-l11-zhe2': 'Mẫu câu: động từ đứng trước, tiếp theo là trợ từ chỉ tiếp diễn, rồi mới đến tân ngữ. Hỏi có đang hay không theo ba cách: thêm trợ từ hỏi ở cuối câu, thêm cụm có hay không ở cuối câu, hoặc lặp lại động từ kèm từ phủ định ở giữa.',
+ 'kp-hsk2-l11-zui': 'Mẫu câu: đặt phó từ chỉ mức độ nhất ngay trước tính từ hoặc động từ chỉ tâm lý, chẳng hạn thích, yêu, nhớ. Phó từ này cho biết tính chất vượt mọi người hoặc vật cùng loại, và luôn đứng trước tính từ chứ không đứng sau.',
+ 'kp-hsk2-l11-tip-meishenmeshi': 'Mẹo ngữ cảnh: cụm có nghĩa là không có việc gì quan trọng dùng để trả lời xã giao khi người kia đang bận, cho biết việc mình tìm không gấp.',
+ 'kp-hsk2-l11-tip-kai': 'Mẹo ngữ cảnh: chữ khai trong câu bác sĩ kê thuốc mang nghĩa kê hoặc viết đơn thuốc, không mang nghĩa mở như khi nói mở cửa.',
  // D35: HSK 1 grammar points, paraphrased from each point's verified
  // pattern, position and explanation in the lesson data.
  'kp-hsk1-l01-men': 'Mẫu câu: để nói về một nhóm người, thêm trợ từ chỉ số nhiều ngay sau đại từ hoặc danh từ chỉ người; trợ từ này không đứng một mình.',

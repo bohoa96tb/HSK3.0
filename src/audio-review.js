@@ -2,7 +2,7 @@
 // Device TTS only; never presented as publisher recordings or verified audio.
 // A lesson is enabled only after its own content QA (user-approved sample:
 // HSK 2 Lesson 1, PR #112–#115; rollout one lesson per round, D31).
-export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10', 'hsk2-l11', 'hsk2-l12', 'hsk2-l13',
+export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10', 'hsk2-l11', 'hsk2-l12', 'hsk2-l13', 'hsk2-l14',
  'hsk1-l01', 'hsk1-l02', 'hsk1-l03', 'hsk1-l04', 'hsk1-l05', 'hsk1-l06', 'hsk1-l07', 'hsk1-l08',
  'hsk1-l09', 'hsk1-l10', 'hsk1-l11', 'hsk1-l12', 'hsk1-l13', 'hsk1-l14', 'hsk1-l15'];
 export const REVIEW_LESSON = REVIEW_LESSONS[0];
@@ -222,6 +222,18 @@ export const REVIEW_WORD_SEGMENTS = {
  'h2l13-w11': {start: 6.21, end: 8.68},
  'h2l13-w12': {start: 0.12, end: 2.46},
  'h2l13-w13': {start: 2.87, end: 4.77},
+ 'h2l14-w01': {start: 0.27, end: 2.47},
+ 'h2l14-w02': {start: 2.49, end: 4.63},
+ 'h2l14-w03': {start: 0.18, end: 3.04},
+ 'h2l14-w04': {start: 3.06, end: 6.07},
+ 'h2l14-w05': {start: 6.09, end: 8.05},
+ 'h2l14-w06': {start: 8.07, end: 10.87},
+ 'h2l14-w07': {start: 0.26, end: 3.05},
+ 'h2l14-w08': {start: 3.07, end: 5.88},
+ 'h2l14-w09': {start: 5.9, end: 8.67},
+ 'h2l14-w10': {start: 0.32, end: 3.12},
+ 'h2l14-w11': {start: 3.14, end: 5.91},
+ 'h2l14-w12': {start: 5.93, end: 8.89},
  // D35 (Hoa, 2026-11-08): HSK 1 rollout — same double-reading span
  // method as D34, derived per track from RMS speech regions plus
  // per-region crop-ASR verification; entries carry their trackId so
@@ -652,6 +664,10 @@ export const REVIEW_PATTERN_SPEECH = {
  'kp-hsk2-l13-bi7': 'Mẫu câu: nêu sự vật thứ nhất, tiếp theo là chữ có nghĩa là so với, rồi sự vật thứ hai, tính từ, và cuối cùng là cụm số lượng nói rõ hơn kém bao nhiêu, chẳng hạn hơn mười từ, hơn ba tuổi hay nhanh hơn năm tiếng.',
  'kp-hsk2-l13-bi8': 'Mẫu câu: nêu sự vật thứ nhất, tiếp theo là chữ có nghĩa là so với, rồi sự vật thứ hai, tính từ, và cuối cùng là cụm có nghĩa là một chút. Mẫu này cho biết chênh lệch giữa hai sự vật rất nhỏ.',
  'kp-hsk2-l13-tip-kafeibei': 'Mẹo đoán nghĩa: từ ghép chỉ cốc cà phê gồm chữ cà phê đứng trước và chữ cốc đứng sau; tách các chữ đã học rồi ghép nghĩa lại sẽ đoán được nhiều từ ghép mới.',
+ 'kp-hsk2-l14-cunxian2': 'Mẫu câu: nêu nơi chốn trước, tiếp theo là động từ, rồi trợ từ chỉ trạng thái đang tiếp diễn, cuối cùng là người hoặc vật không xác định đang ở nơi đó.',
+ 'kp-hsk2-l14-duo': 'Mẫu câu: chủ ngữ đứng đầu, tiếp theo là phó từ cảm thán chỉ mức độ rất cao, rồi tính từ hoặc cụm được cảm thán, cuối câu thường có trợ từ cảm thán.',
+ 'kp-hsk2-l14-quxiang': 'Mẫu câu: động từ đứng trước, bổ ngữ xu hướng phức hợp đứng ngay sau để chỉ hướng của hành động, chẳng hạn chạy lên, đi xuống, ra ngoài, trở về hay đứng dậy; tân ngữ địa điểm đứng trước phần chỉ hướng về phía người nói hay xa người nói.',
+ 'kp-hsk2-l14-tip-xihuan-shang': 'Mẹo ngữ cảnh: cụm chỉ bắt đầu thích một người hay một việc và cứ thích mãi về sau; phần chỉ xu hướng đứng ngay sau động từ thích.',
  // D35: HSK 1 grammar points, paraphrased from each point's verified
  // pattern, position and explanation in the lesson data.
  'kp-hsk1-l01-men': 'Mẫu câu: để nói về một nhóm người, thêm trợ từ chỉ số nhiều ngay sau đại từ hoặc danh từ chỉ người; trợ từ này không đứng một mình.',

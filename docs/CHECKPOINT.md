@@ -524,3 +524,8 @@
 
 - TB in 112–120, WB in 121–130, viết 都/那/教 (10/6/11 nét), nghe ôn nhanh 39 / chi tiết 199, 28 hình WebP, contentVersion `20261211-hsk2-l13-wb`, test 436/436, validate OK. QA độc lập vòng 1 đạt có điều kiện (2 hình vẽ lại), vòng 2 đạt. Chưa summaryAudio (chờ Hoa duyệt kịch bản); mốc asr-draft.
 - nextTask: HSK 2 Bài 14 《一个人过年多没意思啊》 trọn gói (TB in 121–129, WB in 131–140, viết 眼/睡/站） theo D44, rồi Bài 15.
+
+## 2026-12-11 — HSK 2 Bài 14 《一个人过年多没意思啊》 trọn gói ĐÃ PHÁT HÀNH (D51)
+
+- TB in 121–129, WB in 131–140, viết 眼/睡/站 (11/13/10 nét), nghe ôn nhanh 38 / chi tiết 175, 30 hình WebP, contentVersion `20261211-hsk2-l14-wb`, test 447/447, validate OK. QA vòng 1 chưa đạt (đáp án Nghe Q1), sửa trong nhánh, vòng 2 đạt. Chưa summaryAudio (chờ Hoa duyệt kịch bản); mốc asr-draft.
+- nextTask: HSK 2 Bài 15 《我想再去一次中国》 trọn gói (TB in 130–138, WB in 141–150, viết 姐/姓/期/脑） theo D44 — bài cuối HSK 2.

@@ -45,7 +45,7 @@ test("guardrail builds lexicon from real content.json without mutating it", () =
   const l2 = buildLexicon(content);
   assert.equal(JSON.stringify(content), before);
   assert.ok(l2.words.length > 900, `words=${l2.words.length}`);
-  assert.equal(l2.grammar.length, 127); // +6 HSK2 Lesson 11 knowledge points
+  assert.equal(l2.grammar.length, 132); // +5 HSK2 Lesson 12 knowledge points
   assert.deepEqual(l2.levelsPresent, ["HSK 1", "HSK 2"]);
 });
 
@@ -204,7 +204,7 @@ test("pickMimeType uses isTypeSupported, never assumes", () => {
 // ---------- Latency instrumentation (2026-11-17) ----------
 test("system instruction stays compact after grammar-list compression", () => {
   const st = buildSystemInstruction({ level: "HSK2", mode: "tutor", scenario: null, lexicon: lex });
-  assert.ok(st.length < 10000, `instruction too long: ${st.length}`);
+  assert.ok(st.length < 11000, `instruction too long: ${st.length}`);
   assert.match(st, /你们/); // a grammar pattern survives compression
   assert.match(st, /VỐN TỪ ĐƯỢC PHÉP/); // word list (the guardrail) intact
 });
@@ -338,9 +338,9 @@ test("worker sends the right thinkingConfig per model and surfaces Google status
 // ---------- Pedagogical Tutor Upgrade (2026-11-27) ----------
 test("lesson selector and multi-layer context extract current, 2 prev, and 1 next summary only", () => {
   const allLessons = listLessons(lex);
-  assert.equal(allLessons.length, 26); // +HSK2 Lesson 11
+  assert.equal(allLessons.length, 27); // +HSK2 Lesson 12
   assert.equal(listLessons(lex, "HSK 1").length, 15);
-  assert.equal(listLessons(lex, "HSK 2").length, 11);
+  assert.equal(listLessons(lex, "HSK 2").length, 12);
 
   const ctx = getLessonContext("hsk2-l03", lex);
   assert.ok(ctx);

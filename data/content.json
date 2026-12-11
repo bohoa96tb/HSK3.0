@@ -1,5 +1,5 @@
 {
- "contentVersion": "20261211-hsk2-l11-wb",
+ "contentVersion": "20261211-hsk2-l12-wb",
  "generatedNote": "Dữ liệu đã duyệt thủ công từ nguồn Baulchino ngày 2026-10-31. Không có nội dung tự sinh.",
  "sources": [
   {
@@ -1286,11 +1286,17 @@
      "section": "Bài 12 · 这里比北京冷多了"
     }
    ],
-   "textbookAudioTrackCount": null,
-   "workbookAudioTrackCount": null,
-   "publicationStatus": "catalogued",
-   "publicationNote": "Đã có trong mục lục đã đối chiếu bản in (Textbook HSK 2). Nội dung chưa biên soạn.",
-   "grammarIds": [],
+   "textbookAudioTrackCount": 8,
+   "workbookAudioTrackCount": 1,
+   "publicationStatus": "pilot-ready",
+   "publicationNote": "Đã biên soạn trọn gói theo kiểm kê trực tiếp Textbook (tr. in 102–111), Workbook (tr. in 111–120) và Sách luyện viết (tr. 12), theo mẫu Bài 11 HSK 2 + chuẩn D27/D28. 4 đoạn, 24 câu print-verified; 11 từ mới (4 nhóm); 5 điểm kiến thức (3 ngữ pháp so sánh + 1 mẹo 小语助力 + 1 Hán tự nền tảng); 10 câu hỏi in trong sách đặt tại đoạn theo D28; bộ chính 12 câu; 5 bài tự luyện; khu Workbook 模拟测练 đủ 30 câu (nghe 10, đọc 14, viết 6); khu Luyện viết bộ 4 chữ （铁/钱/阴/院）. Mốc đoạn audio là asr-draft, chưa nghe kiểm chứng bởi người.",
+   "grammarIds": [
+    "kp-hsk2-l12-bi4",
+    "kp-hsk2-l12-bi5",
+    "kp-hsk2-l12-bi6",
+    "kp-hsk2-l12-tip-daqingtian",
+    "kp-hsk2-l12-characters"
+   ],
    "sectionIds": [
     "intro",
     "prep",
@@ -97671,6 +97677,5608 @@
      }
     ]
    }
+  },
+  {
+   "lessonId": "hsk2-l12",
+   "intro": {
+    "goalVi": "Học cách nghe hiểu và đàm luận tình hình thời tiết; mô tả chênh lệch giữa các trạng thái hành động; nắm vững cách dùng câu so sánh “比” để nói rõ chênh lệch rất lớn giữa các sự vật (mục tiêu in tại Textbook tr.102).",
+    "estimatedMinutes": 75,
+    "sections": [
+     {
+      "id": "intro",
+      "titleVi": "Bắt đầu"
+     },
+     {
+      "id": "prep",
+      "titleVi": "Từ cần biết"
+     },
+     {
+      "id": "knowledge",
+      "titleVi": "Hiểu cách dùng"
+     },
+     {
+      "id": "reader",
+      "titleVi": "Nghe & đọc"
+     },
+     {
+      "id": "exercises",
+      "titleVi": "Luyện tập"
+     },
+     {
+      "id": "apply",
+      "titleVi": "Tự nói"
+     },
+     {
+      "id": "summary",
+      "titleVi": "Tổng kết"
+     }
+    ],
+    "leadVi": "Ba cuộc điện thoại và một trang nhật ký xoay quanh thời tiết: Gia Nguyệt gọi cho cô Vương Nhất Tuyết — chỗ em lạnh hơn Bắc Kinh nhiều, ngoài trời đang có tuyết rơi; chị Nhất Tuyết gọi cho em gái Nhất Phi dặn mặc thêm áo, mua nhiều đồ ăn một lần; rồi Lý Văn rủ Gia Nguyệt ra ngoài chạy bộ trong ngày nắng đẹp. Cả bài luyện ba mẫu câu so sánh “比” để nói chênh lệch lớn và so sánh cách thức hành động.",
+    "outcomesVi": [
+     "Nghe hiểu và đàm luận được tình hình thời tiết （晴天/阴天/下雪/大晴天）.",
+     "Dùng “A比B + tính từ + 多了/得多” nói chênh lệch rất lớn.",
+     "So sánh cách thức hành động bằng bổ ngữ trạng thái, đặt “比” trước hoặc sau động từ.",
+     "Xử lý đúng động từ có tân ngữ và từ ly hợp trong câu so sánh （跑步跑得比我快）.",
+     "Dùng 11 từ mới của bài （事情/晴/正/外面/阴/从小/地铁/楼/站/小时候/好） trong hội thoại thời tiết.",
+     "Nhận diện bộ Kim tự bàng 钅 và bộ Tả nhĩ bàng 阝, viết được 铁/钱/阴/院."
+    ],
+    "contextImage": {
+     "src": "assets/hsk2-lesson-12/context-snow.webp",
+     "alt": "Tranh minh họa: cô gái trẻ đứng bên cửa sổ nhìn tuyết rơi ngoài trời, tay cầm điện thoại",
+     "caption": "Tranh vẽ minh họa theo bối cảnh bài học (Textbook tr.102–103): gọi điện đàm luận thời tiết, bên ngoài đang có tuyết rơi.",
+     "width": 1280,
+     "height": 853
+    },
+    "studyTipVi": "Ba điểm dễ nhầm của bài: (1) mẫu chênh lệch lớn là “tính từ + 多了/得多”, không thêm “很” trước tính từ; (2) động từ có bổ ngữ trạng thái thì “比” đặt trước hay sau động từ đều được; (3) từ ly hợp như 跑步 phải lặp yếu tố động từ — “跑步跑得比我快”, không nói “跑步得比我快”.",
+    "foundationSummaryVi": "Phần Hán tự (Workbook tr.111 + sách viết Bài 12): hai bộ 金字旁 钅 (kim loại, tiền bạc) và 左耳旁 阝 với bốn chữ luyện viết 铁/钱/阴/院.",
+    "courseTagsVi": "HSK 2 · Bài 12 · 这里比北京冷多了",
+    "priorLessonNoteVi": "Nối tiếp Bài 11 (trợ từ “着”, phó từ “最”): bài này mở rộng câu so sánh “比” đã học ở các bài trước thành ba mẫu nâng cao — chênh lệch lớn với 多了/得多 và so sánh bổ ngữ trạng thái.",
+    "priorLessonId": "hsk2-l11"
+   },
+   "prepWords": [
+    {
+     "id": "h2l12-w01",
+     "zh": "事情",
+     "pinyin": "shìqing",
+     "vi": "việc; chuyện",
+     "hanViet": "SỰ TÌNH",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 119,
+       "printedPage": 103,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-2",
+      "start": 0.38,
+      "end": 1.41,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l12-w02",
+     "zh": "晴",
+     "pinyin": "qíng",
+     "vi": "nắng; quang đãng",
+     "hanViet": "TÌNH",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 119,
+       "printedPage": 103,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-2",
+      "start": 3.29,
+      "end": 4.17,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l12-w03",
+     "zh": "正",
+     "pinyin": "zhèng",
+     "vi": "đang (diễn ra)",
+     "hanViet": "CHÍNH",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 119,
+       "printedPage": 103,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-2",
+      "start": 5.73,
+      "end": 6.45,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l12-w04",
+     "zh": "外面",
+     "pinyin": "wàimiàn",
+     "vi": "bên ngoài",
+     "hanViet": "NGOẠI DIỆN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 121,
+       "printedPage": 105,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-4",
+      "start": 0.32,
+      "end": 1.37,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l12-w05",
+     "zh": "阴",
+     "pinyin": "yīn",
+     "vi": "âm u; nhiều mây",
+     "hanViet": "ÂM",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 121,
+       "printedPage": 105,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-4",
+      "start": 3.39,
+      "end": 4.23,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l12-w06",
+     "zh": "从小",
+     "pinyin": "cóngxiǎo",
+     "vi": "từ nhỏ",
+     "hanViet": "TÒNG TIỂU",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 123,
+       "printedPage": 107,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-6",
+      "start": 0.36,
+      "end": 1.83,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l12-w07",
+     "zh": "地铁",
+     "pinyin": "dìtiě",
+     "vi": "tàu điện ngầm",
+     "hanViet": "ĐỊA THIẾT",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 123,
+       "printedPage": 107,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-6",
+      "start": 3.54,
+      "end": 4.91,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l12-w08",
+     "zh": "楼",
+     "pinyin": "lóu",
+     "vi": "tòa nhà; nhà lầu",
+     "hanViet": "LÂU",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 123,
+       "printedPage": 107,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-6",
+      "start": 6.72,
+      "end": 7.63,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l12-w09",
+     "zh": "站",
+     "pinyin": "zhàn",
+     "vi": "ga; trạm",
+     "hanViet": "TRẠM",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 125,
+       "printedPage": 109,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-8",
+      "start": 0.29,
+      "end": 0.98,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    },
+    {
+     "id": "h2l12-w10",
+     "zh": "小时候",
+     "pinyin": "xiǎoshíhou",
+     "vi": "hồi nhỏ; lúc nhỏ",
+     "hanViet": "TIỂU THỜI HẬU",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 125,
+       "printedPage": 109,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-8",
+      "start": 2.37,
+      "end": 3.6,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    },
+    {
+     "id": "h2l12-w11",
+     "zh": "好",
+     "pinyin": "hǎo",
+     "vi": "rất; lắm (phó từ mức độ)",
+     "hanViet": "HẢO",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 125,
+       "printedPage": 109,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l12-8",
+      "start": 5.39,
+      "end": 6.31,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    }
+   ],
+   "prepGroups": [
+    {
+     "id": "h2l12-g1",
+     "dialogueId": "h2l12-text-1",
+     "titleVi": "Từ mới Đoạn 1 · Gọi điện hỏi thời tiết",
+     "trackId": "trk-tb2-l12-2",
+     "trackLabelVi": "Track 12-2 · Từ mới Đoạn 1"
+    },
+    {
+     "id": "h2l12-g2",
+     "dialogueId": "h2l12-text-2",
+     "titleVi": "Từ mới Đoạn 2 · Tuyết rơi, mặc thêm áo",
+     "trackId": "trk-tb2-l12-4",
+     "trackLabelVi": "Track 12-4 · Từ mới Đoạn 2"
+    },
+    {
+     "id": "h2l12-g3",
+     "dialogueId": "h2l12-text-3",
+     "titleVi": "Từ mới Đoạn 3 · Rủ nhau chạy bộ",
+     "trackId": "trk-tb2-l12-6",
+     "trackLabelVi": "Track 12-6 · Từ mới Đoạn 3"
+    },
+    {
+     "id": "h2l12-g4",
+     "dialogueId": "h2l12-text-4",
+     "titleVi": "Từ mới Đoạn 4 · Nhật ký ngày nắng đẹp",
+     "trackId": "trk-tb2-l12-8",
+     "trackLabelVi": "Track 12-8 · Từ mới Đoạn 4"
+    }
+   ],
+   "knowledgePoints": [
+    {
+     "id": "kp-hsk2-l12-bi4",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu so sánh “比” (4): chênh lệch lớn với “多了 / 得多”",
+     "explanationVi": "Trong câu so sánh dùng “比”, đặt “多了” hoặc “得多” sau tính từ để biểu thị chênh lệch rất lớn (Textbook tr.104).",
+     "pattern": "A + 比 + B + Tính từ + 多了 / 得多",
+     "useWhenVi": "Dùng khi hai sự vật chênh nhau rõ rệt: lạnh hơn nhiều, nhanh hơn nhiều, ngon hơn nhiều.",
+     "positionVi": "“多了/得多” đứng ngay sau tính từ, cuối câu; không đặt “很” trước tính từ trong mẫu này.",
+     "examples": [
+      {
+       "zh": "我这里比北京冷多了。",
+       "pinyin": "Wǒ zhèli bǐ Běijīng lěngduō le.",
+       "noteVi": "Chỗ em lạnh hơn Bắc Kinh nhiều. (ví dụ trong sách, tr.104 — cũng là câu Đoạn 1)"
+      },
+      {
+       "zh": "坐飞机比坐火车快得多。",
+       "pinyin": "Zuò fēijī bǐ zuò huǒchē kuài de duō.",
+       "noteVi": "Đi máy bay nhanh hơn đi tàu hỏa nhiều. (ví dụ trong sách, tr.104)"
+      },
+      {
+       "zh": "他觉得红茶比绿茶好喝得多。",
+       "pinyin": "Tā juéde hóngchá bǐ lǜchá hǎohē de duō.",
+       "noteVi": "Anh ấy thấy hồng trà ngon hơn trà xanh nhiều. (ví dụ trong sách, tr.104)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “chỗ tôi lạnh hơn Bắc Kinh nhiều”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "我这里比北京很冷多了。",
+        "vi": "thêm 很 trước tính từ — sai"
+       },
+       {
+        "zh": "我这里比北京冷多了。",
+        "vi": "tính từ + 多了 — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.104): mẫu là A比B + tính từ + 多了/得多, không thêm “很” trước tính từ."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 120,
+       "printedPage": 104,
+       "section": "小语讲堂 · 比较句（4）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l12-s6"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l12-bi5",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu so sánh “比” (5): động từ có bổ ngữ trạng thái",
+     "explanationVi": "Trong câu so sánh dùng “比”, nếu động từ mang bổ ngữ trạng thái (động từ + 得 + tính từ) thì “比” đặt trước hay sau động từ đều được (Textbook tr.106).",
+     "pattern": "A + 比 + B + Động từ + 得 + Tính từ · hoặc A + Động từ + 得 + 比 + B + Tính từ",
+     "useWhenVi": "Dùng khi so sánh mức độ, cách thức của một hành động: ai chạy nhanh hơn, ai ngủ muộn hơn, tuyết rơi to hơn.",
+     "positionVi": "Hai vị trí của “比” đều đúng: “昨天比今天下得大” và “李文跑得比白家月快” cùng một mẫu.",
+     "examples": [
+      {
+       "zh": "昨天比今天下得大。",
+       "pinyin": "Zuótiān bǐ jīntiān xià de dà.",
+       "noteVi": "Hôm qua (tuyết) rơi to hơn hôm nay. (ví dụ trong sách, tr.106 — cũng là câu Đoạn 2)"
+      },
+      {
+       "zh": "妈妈比我睡得晚。",
+       "pinyin": "Māma bǐ wǒ shuì de wǎn.",
+       "noteVi": "Mẹ ngủ muộn hơn tôi. (ví dụ trong sách, tr.106)"
+      },
+      {
+       "zh": "李文跑得比白家月快。",
+       "pinyin": "Lǐ Wén pǎo de bǐ Bái Jiāyuè kuài.",
+       "noteVi": "Lý Văn chạy nhanh hơn Bạch Gia Nguyệt. (ví dụ trong sách, tr.106)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Câu nào cũng đúng nghĩa với “昨天比今天下得大”?",
+      "stemZh": "选意思相同的句子：",
+      "options": [
+       {
+        "zh": "昨天比今天下得大。",
+        "vi": "giữ nguyên — chưa đổi vị trí 比"
+       },
+       {
+        "zh": "昨天下得比今天大。",
+        "vi": "比 chuyển sau động từ + 得 — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.106): khi động từ có bổ ngữ trạng thái, “比” đặt trước hay sau động từ đều được."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 122,
+       "printedPage": 106,
+       "section": "小语讲堂 · 比较句（5）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l12-s8"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l12-bi6",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu so sánh “比” (6): động từ có tân ngữ và bổ ngữ trạng thái",
+     "explanationVi": "Trong câu so sánh dùng “比”, nếu động từ vừa có tân ngữ vừa có bổ ngữ trạng thái thì có thể đưa tân ngữ lên đầu câu, hoặc lặp lại động từ. Nếu động từ là từ ly hợp (như 跑步) thì phải lặp yếu tố động từ của nó (Textbook tr.108).",
+     "pattern": "Tân ngữ + Động từ + 得 + 比 + B + Tính từ · hoặc A + Động từ + Tân ngữ + Động từ + 得 + 比 + B + Tính từ",
+     "useWhenVi": "Dùng khi so sánh một hành động có đối tượng cụ thể: viết chữ Hán đẹp hơn ai, đá bóng giỏi hơn ai, chạy bộ nhanh hơn ai.",
+     "positionVi": "Không nói “你跑步得比我快”: với từ ly hợp 跑步 phải lặp 跑 thành “你跑步跑得比我快”.",
+     "examples": [
+      {
+       "zh": "你跑步跑得比我快。",
+       "pinyin": "Nǐ pǎobù pǎo de bǐ wǒ kuài.",
+       "noteVi": "Bạn chạy bộ nhanh hơn mình. (ví dụ trong sách, tr.108 — cũng là câu Đoạn 3)"
+      },
+      {
+       "zh": "白家月汉字写得比陈天中好。",
+       "pinyin": "Bái Jiāyuè Hànzì xiě de bǐ Chén Tiānzhōng hǎo.",
+       "noteVi": "Bạch Gia Nguyệt viết chữ Hán đẹp hơn Trần Thiên Trung. (ví dụ trong sách, tr.108)"
+      },
+      {
+       "zh": "他踢足球比我踢得好。",
+       "pinyin": "Tā tī zúqiú bǐ wǒ tī de hǎo.",
+       "noteVi": "Anh ấy đá bóng giỏi hơn tôi đá. (ví dụ trong sách, tr.108)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG với từ ly hợp “跑步”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "你跑步得比我快。",
+        "vi": "thiếu lặp yếu tố động từ — sai"
+       },
+       {
+        "zh": "你跑步跑得比我快。",
+        "vi": "lặp 跑 — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.108): động từ ly hợp phải lặp yếu tố động từ — “跑步跑得比我快”."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 124,
+       "printedPage": 108,
+       "section": "小语讲堂 · 比较句（6）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l12-s15"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l12-tip-daqingtian",
+     "kind": "grammar",
+     "kindLabel": "Mẹo · 小语助力",
+     "title": "Mẹo ngữ cảnh: “大晴天” — trời nắng đẹp",
+     "explanationVi": "Theo Tiểu Ngữ trợ lực của sách (tr.108), “大晴天” có nghĩa là thời tiết rất quang đãng, nắng đẹp (“天气很晴朗”). Chữ “大” ở đây không phải “to lớn” mà nhấn mạnh trời nắng rõ, không mây.",
+     "pattern": "大晴天 = 天气很晴朗",
+     "useWhenVi": "Dùng khi mô tả một ngày nắng đẹp, thích hợp ra ngoài: “今天是个大晴天”.",
+     "positionVi": "“大晴天” thường đứng sau “是（个）” hoặc làm chủ ngữ nói về thời tiết hôm nay.",
+     "examples": [
+      {
+       "zh": "今天是个大晴天，李文让我跟他去外面跑步。",
+       "pinyin": "Jīntiān shì gè dà qíngtiān, Lǐ Wén ràng wǒ gēn tā qù wàimian pǎobù.",
+       "noteVi": "Hôm nay trời nắng đẹp, Lý Văn rủ mình ra ngoài chạy bộ cùng cậu ấy. (Đoạn 4, Textbook tr.108)"
+      }
+     ],
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 124,
+       "printedPage": 108,
+       "section": "小语助力 · 大晴天"
+      }
+     ],
+     "sentenceIds": [
+      "h2l12-s22"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l12-characters",
+     "kind": "foundation-characters",
+     "kindLabel": "Hán tự nền tảng",
+     "title": "Hán tự nền tảng: bộ Kim tự bàng 金字旁 （钅） và bộ Tả nhĩ bàng 左耳旁 （阝）",
+     "explanationVi": "Workbook (tr.111) giới thiệu hai bộ thủ: 金字旁 (jīnzìpáng — bộ Kim đứng bên trái, liên quan đến kim loại) với chữ ví dụ 铁、钱； và 左耳旁 (zuǒ’ěrpáng — bộ Phụ bên trái) với chữ ví dụ 阴、院.",
+     "pattern": "钅 + 失 = 铁 · 钅 + 戋 = 钱 · 阝 + 月 = 阴 · 阝 + 完 = 院",
+     "useWhenVi": "Gặp bộ 钅 bên trái thường liên quan đến kim loại, tiền bạc （铁， 钱）; gặp bộ 阝 bên trái xuất hiện trong 阴 (âm u) và 院 (viện, như 医院 bệnh viện).",
+     "positionVi": "Cả hai bộ đều nằm ở nửa bên trái của chữ: 钅 viết 5 nét, 阝 viết 2 nét (nét ngang gập móc rồi nét sổ).",
+     "examples": [
+      {
+       "zh": "地铁",
+       "pinyin": "dìtiě",
+       "noteVi": "tàu điện ngầm — chữ mẫu 铁 có bộ 钅 (Workbook tr.111)"
+      },
+      {
+       "zh": "我的钱",
+       "pinyin": "wǒ de qián",
+       "noteVi": "tiền của tôi — chữ mẫu 钱 có bộ 钅 (Workbook tr.111)"
+      },
+      {
+       "zh": "阴天",
+       "pinyin": "yīntiān",
+       "noteVi": "trời âm u — chữ mẫu 阴 có bộ 阝 (Workbook tr.111)"
+      },
+      {
+       "zh": "医院",
+       "pinyin": "yīyuàn",
+       "noteVi": "bệnh viện — chữ mẫu 院 có bộ 阝 (Workbook tr.112)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chữ nào sau đây mang bộ 金字旁 （钅）?",
+      "stemZh": "选有“金字旁”的字：",
+      "options": [
+       {
+        "zh": "阴",
+        "vi": "阝 + 月 — mang bộ 左耳旁"
+       },
+       {
+        "zh": "钱",
+        "vi": "钅 + 戋 — đúng, mang bộ 金字旁"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "钱 = 钅 + 戋 （金字旁 — liên quan đến tiền bạc kim loại); còn 阴 mang bộ 左耳旁 阝 (Workbook tr.111)."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-workbook-pdf",
+       "pdfPage": 118,
+       "printedPage": 111,
+       "section": "汉字 · 金字旁 / 左耳旁"
+      }
+     ],
+     "sentenceIds": [],
+     "exerciseIds": []
+    }
+   ],
+   "reader": {
+    "passageId": "reader-hsk2-l12",
+    "titleVi": "Nghe và đọc bốn đoạn của bài",
+    "headingVi": "Bốn đoạn: gọi điện hỏi thời tiết Bắc Kinh — dặn em gái mặc ấm mua đồ ăn — rủ nhau chạy bộ ngày nắng — nhật ký đi tàu điện ngầm hai ga.",
+    "noteVi": "Mỗi đoạn có track riêng của sách; từ mới của đoạn đọc ở track chẵn ngay sau đó. Câu hỏi in trong sách nằm ngay dưới đoạn theo chuẩn D28.",
+    "sentences": [
+     {
+      "id": "h2l12-s1",
+      "speaker": "Vương Nhất Tuyết",
+      "zh": "喂，家月，是你啊！有什么事情吗？",
+      "pinyin": "Wèi, Jiāyuè, shì nǐ a! Yǒu shénme shìqing ma?",
+      "vi": "A lô, Gia Nguyệt, là em à! Có việc gì không?",
+      "passageId": "h2l12-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 103,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-1",
+       "start": 0.05,
+       "end": 5.57,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s2",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "没什么事，就想跟您说说话。",
+      "pinyin": "Méi shénme shì, jiù xiǎng gēn nín shuōshuo huà.",
+      "vi": "Không có việc gì đâu ạ, em chỉ muốn nói chuyện với cô thôi.",
+      "passageId": "h2l12-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 103,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-1",
+       "start": 6.53,
+       "end": 10.13,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s3",
+      "speaker": "Vương Nhất Tuyết",
+      "zh": "好啊。你今天没课吗？",
+      "pinyin": "Hǎo a. Nǐ jīntiān méi kè ma?",
+      "vi": "Được chứ. Hôm nay em không có tiết học à?",
+      "passageId": "h2l12-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 103,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-1",
+       "start": 11.05,
+       "end": 14.05,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s4",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "下午有课。您那里天气怎么样？",
+      "pinyin": "Xiàwǔ yǒu kè. Nín nàli tiānqì zěnmeyàng?",
+      "vi": "Chiều em có tiết ạ. Chỗ cô thời tiết thế nào ạ?",
+      "passageId": "h2l12-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 103,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-1",
+       "start": 15.09,
+       "end": 18.81,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s5",
+      "speaker": "Vương Nhất Tuyết",
+      "zh": "北京这几天虽然是晴天，但是有点儿冷。",
+      "pinyin": "Běijīng zhè jǐ tiān suīrán shì qíngtiān, dànshì yǒudiǎnr lěng.",
+      "vi": "Bắc Kinh mấy hôm nay tuy trời nắng nhưng hơi lạnh.",
+      "passageId": "h2l12-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 103,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-1",
+       "start": 20.15,
+       "end": 24.43,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s6",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "我这里比北京冷多了，外边还正下着雪呢！",
+      "pinyin": "Wǒ zhèli bǐ Běijīng lěngduō le, wàibian hái zhèng xiàzhe xuě ne!",
+      "vi": "Chỗ em lạnh hơn Bắc Kinh nhiều, bên ngoài còn đang có tuyết rơi nữa!",
+      "passageId": "h2l12-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 103,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-1",
+       "start": 25.89,
+       "end": 31.35,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s7",
+      "speaker": "Vương Nhất Tuyết",
+      "zh": "喂，一飞，听家月说你那边下雪了，下得大不大？",
+      "pinyin": "Wèi, Yīfēi, tīng Jiāyuè shuō nǐ nàbian xià xuě le, xià de dà bu dà?",
+      "vi": "A lô, Nhất Phi, nghe Gia Nguyệt nói bên em có tuyết rơi, rơi có to không?",
+      "passageId": "h2l12-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-3",
+       "start": 0.05,
+       "end": 6.55,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s8",
+      "speaker": "Vương Nhất Phi",
+      "zh": "今天不大，昨天比今天下得大。",
+      "pinyin": "Jīntiān bú dà, zuótiān bǐ jīntiān xià de dà.",
+      "vi": "Hôm nay không to, hôm qua rơi to hơn hôm nay.",
+      "passageId": "h2l12-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-3",
+       "start": 7.21,
+       "end": 10.99,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s9",
+      "speaker": "Vương Nhất Tuyết",
+      "zh": "天气不好，你去外面的时候多穿点儿衣服。",
+      "pinyin": "Tiānqì bù hǎo, nǐ qù wàimian de shíhou duō chuān diǎnr yīfu.",
+      "vi": "Thời tiết không tốt, khi ra ngoài em mặc thêm áo vào nhé.",
+      "passageId": "h2l12-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-3",
+       "start": 11.73,
+       "end": 15.49,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s10",
+      "speaker": "Vương Nhất Phi",
+      "zh": "这几天我在网上上课，没出去过。",
+      "pinyin": "Zhè jǐ tiān wǒ zài wǎngshang shàngkè, méi chūqùguo.",
+      "vi": "Mấy hôm nay em dạy học trên mạng, chưa ra ngoài lần nào.",
+      "passageId": "h2l12-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-3",
+       "start": 16.01,
+       "end": 19.67,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s11",
+      "speaker": "Vương Nhất Tuyết",
+      "zh": "那就好，有事记得给我打电话。",
+      "pinyin": "Nà jiù hǎo, yǒu shì jìde gěi wǒ dǎ diànhuà.",
+      "vi": "Thế thì tốt, có việc nhớ gọi điện cho chị nhé.",
+      "passageId": "h2l12-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-3",
+       "start": 20.19,
+       "end": 23.69,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s12",
+      "speaker": "Vương Nhất Phi",
+      "zh": "好的。现在不下雪了，我出去买点儿吃的。",
+      "pinyin": "Hǎo de. Xiànzài bú xià xuě le, wǒ chūqù mǎi diǎnr chī de.",
+      "vi": "Vâng ạ. Bây giờ tuyết ngừng rồi, em ra ngoài mua chút đồ ăn.",
+      "passageId": "h2l12-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-3",
+       "start": 24.07,
+       "end": 28.85,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s13",
+      "speaker": "Vương Nhất Tuyết",
+      "zh": "一次多买点儿，阴天下雪什么的就少出去吧。",
+      "pinyin": "Yí cì duō mǎi diǎnr, yīntiān xià xuě shénmede jiù shǎo chūqù ba.",
+      "vi": "Mua nhiều một lần vào, trời âm u hay tuyết rơi gì đó thì ít ra ngoài thôi.",
+      "passageId": "h2l12-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-3",
+       "start": 29.39,
+       "end": 34.41,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s14",
+      "speaker": "Lý Văn",
+      "zh": "喂，家月，今天天气不错，我们去跑步吧！",
+      "pinyin": "Wèi, Jiāyuè, jīntiān tiānqì búcuò, wǒmen qù pǎobù ba!",
+      "vi": "A lô, Gia Nguyệt, hôm nay thời tiết đẹp, chúng mình đi chạy bộ đi!",
+      "passageId": "h2l12-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-5",
+       "start": 0.41,
+       "end": 6.75,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s15",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "你跑步跑得比我快，我们能一起跑吗？",
+      "pinyin": "Nǐ pǎobù pǎo de bǐ wǒ kuài, wǒmen néng yìqǐ pǎo ma?",
+      "vi": "Bạn chạy bộ nhanh hơn mình, chúng mình chạy cùng nhau được không?",
+      "passageId": "h2l12-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-5",
+       "start": 7.37,
+       "end": 12.35,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s16",
+      "speaker": "Lý Văn",
+      "zh": "可以的，我慢慢跑，等着你。",
+      "pinyin": "Kěyǐ de, wǒ mànman pǎo, děngzhe nǐ.",
+      "vi": "Được chứ, mình chạy chậm thôi, chờ bạn.",
+      "passageId": "h2l12-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-5",
+       "start": 13.21,
+       "end": 17.21,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s17",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "好吧。你真爱跑步啊！",
+      "pinyin": "Hǎo ba. Nǐ zhēn ài pǎobù a!",
+      "vi": "Được rồi. Bạn đúng là mê chạy bộ thật đấy!",
+      "passageId": "h2l12-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-5",
+       "start": 17.41,
+       "end": 20.83,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s18",
+      "speaker": "Lý Văn",
+      "zh": "我从小就经常跟爸爸跑步，跑步能让人快乐！",
+      "pinyin": "Wǒ cóngxiǎo jiù jīngcháng gēn bàba pǎobù, pǎobù néng ràng rén kuàilè!",
+      "vi": "Mình từ nhỏ đã thường chạy bộ cùng bố, chạy bộ làm người ta vui vẻ!",
+      "passageId": "h2l12-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-5",
+       "start": 21.37,
+       "end": 27.73,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s19",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "好，那我准备一下。",
+      "pinyin": "Hǎo, nà wǒ zhǔnbèi yíxià.",
+      "vi": "Được, vậy mình chuẩn bị một chút.",
+      "passageId": "h2l12-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-5",
+       "start": 28.41,
+       "end": 31.31,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s20",
+      "speaker": "Lý Văn",
+      "zh": "我现在坐地铁去找你，一会儿楼下见。",
+      "pinyin": "Wǒ xiànzài zuò dìtiě qù zhǎo nǐ, yíhuìr lóu xià jiàn.",
+      "vi": "Bây giờ mình đi tàu điện ngầm đến tìm bạn, lát nữa gặp nhau dưới nhà nhé.",
+      "passageId": "h2l12-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-5",
+       "start": 32.01,
+       "end": 35.93,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s21",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "前几天天气不好，我没走路，每天坐两站地铁去学校。",
+      "pinyin": "Qián jǐ tiān tiānqì bù hǎo, wǒ méi zǒulù, měi tiān zuò liǎng zhàn dìtiě qù xuéxiào.",
+      "vi": "Mấy hôm trước thời tiết không tốt, mình không đi bộ, mỗi ngày đi tàu điện ngầm hai ga đến trường.",
+      "passageId": "h2l12-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 124,
+        "printedPage": 108,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-7",
+       "start": 0.43,
+       "end": 7.59,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s22",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "今天是个大晴天，李文让我跟他去外面跑步。",
+      "pinyin": "Jīntiān shì gè dà qíngtiān, Lǐ Wén ràng wǒ gēn tā qù wàimian pǎobù.",
+      "vi": "Hôm nay trời nắng đẹp, Lý Văn rủ mình ra ngoài chạy bộ cùng cậu ấy.",
+      "passageId": "h2l12-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 124,
+        "printedPage": 108,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-7",
+       "start": 7.89,
+       "end": 13.21,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s23",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "他小时候经常跑步，跑得比我快，但是他会等我。",
+      "pinyin": "Tā xiǎoshíhou jīngcháng pǎobù, pǎo de bǐ wǒ kuài, dànshì tā huì děng wǒ.",
+      "vi": "Hồi nhỏ cậu ấy thường chạy bộ, chạy nhanh hơn mình, nhưng cậu ấy sẽ chờ mình.",
+      "passageId": "h2l12-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 124,
+        "printedPage": 108,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-7",
+       "start": 13.61,
+       "end": 19.83,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l12-s24",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "跟李文一起跑步，我好高兴啊！",
+      "pinyin": "Gēn Lǐ Wén yìqǐ pǎobù, wǒ hǎo gāoxìng a!",
+      "vi": "Chạy bộ cùng Lý Văn, mình vui quá!",
+      "passageId": "h2l12-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 124,
+        "printedPage": 108,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l12-7",
+       "start": 20.03,
+       "end": 23.85,
+       "status": "asr-draft"
+      }
+     }
+    ],
+    "vocab": [],
+    "audioTracks": [
+     {
+      "id": "trk-tb2-l12-1",
+      "label": "Track 12-1 · Đoạn 1 (Gia Nguyệt gọi điện cho cô Nhất Tuyết)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-1.mp3",
+      "durationSec": 32.31,
+      "bookRef": "Textbook HSK 2 track 12-1",
+      "segments": [
+       {
+        "sentenceId": "h2l12-s1",
+        "start": 0.05,
+        "end": 5.57,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s2",
+        "start": 6.53,
+        "end": 10.13,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s3",
+        "start": 11.05,
+        "end": 14.05,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s4",
+        "start": 15.09,
+        "end": 18.81,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s5",
+        "start": 20.15,
+        "end": 24.43,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s6",
+        "start": 25.89,
+        "end": 31.35,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l12-2",
+      "label": "Track 12-2 · Từ mới Đoạn 1",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-2.mp3",
+      "durationSec": 8.45,
+      "bookRef": "Textbook HSK 2 track 12-2",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l12-3",
+      "label": "Track 12-3 · Đoạn 2 (chị Nhất Tuyết gọi cho Nhất Phi)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-3.mp3",
+      "durationSec": 35.43,
+      "bookRef": "Textbook HSK 2 track 12-3",
+      "segments": [
+       {
+        "sentenceId": "h2l12-s7",
+        "start": 0.05,
+        "end": 6.55,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s8",
+        "start": 7.21,
+        "end": 10.99,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s9",
+        "start": 11.73,
+        "end": 15.49,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s10",
+        "start": 16.01,
+        "end": 19.67,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s11",
+        "start": 20.19,
+        "end": 23.69,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s12",
+        "start": 24.07,
+        "end": 28.85,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s13",
+        "start": 29.39,
+        "end": 34.41,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l12-4",
+      "label": "Track 12-4 · Từ mới Đoạn 2",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-4.mp3",
+      "durationSec": 6.05,
+      "bookRef": "Textbook HSK 2 track 12-4",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l12-5",
+      "label": "Track 12-5 · Đoạn 3 (Lý Văn rủ Gia Nguyệt chạy bộ)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-5.mp3",
+      "durationSec": 37.16,
+      "bookRef": "Textbook HSK 2 track 12-5",
+      "segments": [
+       {
+        "sentenceId": "h2l12-s14",
+        "start": 0.41,
+        "end": 6.75,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s15",
+        "start": 7.37,
+        "end": 12.35,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s16",
+        "start": 13.21,
+        "end": 17.21,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s17",
+        "start": 17.41,
+        "end": 20.83,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s18",
+        "start": 21.37,
+        "end": 27.73,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s19",
+        "start": 28.41,
+        "end": 31.31,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s20",
+        "start": 32.01,
+        "end": 35.93,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l12-6",
+      "label": "Track 12-6 · Từ mới Đoạn 3",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-6.mp3",
+      "durationSec": 9.22,
+      "bookRef": "Textbook HSK 2 track 12-6",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l12-7",
+      "label": "Track 12-7 · Đoạn 4 (nhật ký của Gia Nguyệt)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-7.mp3",
+      "durationSec": 24.94,
+      "bookRef": "Textbook HSK 2 track 12-7",
+      "segments": [
+       {
+        "sentenceId": "h2l12-s21",
+        "start": 0.43,
+        "end": 7.59,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s22",
+        "start": 7.89,
+        "end": 13.21,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s23",
+        "start": 13.61,
+        "end": 19.83,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l12-s24",
+        "start": 20.03,
+        "end": 23.85,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l12-8",
+      "label": "Track 12-8 · Từ mới Đoạn 4",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-12/12-8.mp3",
+      "durationSec": 7.9,
+      "bookRef": "Textbook HSK 2 track 12-8",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-wb2-l12-1",
+      "label": "Track Workbook 12-1 · 模拟测练 phần Nghe (câu 1–10)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-workbook/lesson-12/12-1.mp3",
+      "durationSec": 577.45,
+      "bookRef": "Workbook HSK 2 track 12-1",
+      "segmentsStatus": "unverified"
+     }
+    ],
+    "passages": [
+     {
+      "id": "h2l12-text-1",
+      "title": "课文 1 · Gia Nguyệt gọi điện cho cô Nhất Tuyết",
+      "context": "Trong phòng, Vương Nhất Tuyết nhận được điện thoại của Bạch Gia Nguyệt (Textbook tr.103).",
+      "audioTrackId": "trk-tb2-l12-1",
+      "sentenceIds": [
+       "h2l12-s1",
+       "h2l12-s2",
+       "h2l12-s3",
+       "h2l12-s4",
+       "h2l12-s5",
+       "h2l12-s6"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 103,
+        "section": "课文 1"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l12-text1-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (in trong sách, Textbook tr.103, track 12-1): Hôm nay Bạch Gia Nguyệt có tiết học khi nào?",
+        "promptZh": "白家月今天什么时候有课？",
+        "promptPinyin": "Bái Jiāyuè jīntiān shénme shíhou yǒu kè?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "上午",
+          "pinyin": "shàngwǔ",
+          "vi": "buổi sáng"
+         },
+         {
+          "id": "2",
+          "zh": "下午",
+          "pinyin": "xiàwǔ",
+          "vi": "buổi chiều"
+         },
+         {
+          "id": "3",
+          "zh": "晚上",
+          "pinyin": "wǎnshang",
+          "vi": "buổi tối"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.103. Đáp án B 下午： Gia Nguyệt nói “下午有课” (Đoạn 1, câu 4).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 119,
+          "printedPage": 103,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-1",
+         "start": 15.09,
+         "end": 18.81,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l12-text1-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (Textbook tr.103): Thời tiết ở Bắc Kinh thế nào?",
+        "promptZh": "北京天气怎么样？",
+        "promptPinyin": "Běijīng tiānqì zěnmeyàng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "不是晴天",
+          "pinyin": "bú shì qíngtiān",
+          "vi": "không phải trời nắng"
+         },
+         {
+          "id": "2",
+          "zh": "正下着雪",
+          "pinyin": "zhèng xiàzhe xuě",
+          "vi": "đang có tuyết rơi"
+         },
+         {
+          "id": "3",
+          "zh": "有点儿冷",
+          "pinyin": "yǒudiǎnr lěng",
+          "vi": "hơi lạnh"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 有点儿冷： Vương Nhất Tuyết nói “北京这几天虽然是晴天，但是有点儿冷” (Đoạn 1, câu 5); tuyết rơi là chỗ của Gia Nguyệt, không phải Bắc Kinh.",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 119,
+          "printedPage": 103,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-1",
+         "start": 20.15,
+         "end": 24.43,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l12-text-2",
+      "title": "课文 2 · Chị Nhất Tuyết gọi điện cho Nhất Phi",
+      "context": "Trong phòng khách, Vương Nhất Tuyết gọi điện cho Vương Nhất Phi (Textbook tr.105).",
+      "audioTrackId": "trk-tb2-l12-3",
+      "sentenceIds": [
+       "h2l12-s7",
+       "h2l12-s8",
+       "h2l12-s9",
+       "h2l12-s10",
+       "h2l12-s11",
+       "h2l12-s12",
+       "h2l12-s13"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 121,
+        "printedPage": 105,
+        "section": "课文 2"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l12-text2-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.105, track 12-3): Thời tiết chỗ Vương Nhất Phi thế nào?",
+        "promptZh": "王一飞那里的天气怎么样？",
+        "promptPinyin": "Wáng Yīfēi nàli de tiānqì zěnmeyàng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "晴",
+          "pinyin": "qíng",
+          "vi": "nắng"
+         },
+         {
+          "id": "2",
+          "zh": "阴",
+          "pinyin": "yīn",
+          "vi": "âm u"
+         },
+         {
+          "id": "3",
+          "zh": "下雪",
+          "pinyin": "xià xuě",
+          "vi": "tuyết rơi"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án B 阴： Nhất Phi nói “现在不下雪了” (tuyết đã ngừng, Đoạn 2 câu 12) nên C 下雪 sai ở hiện tại; chị dặn “阴天下雪什么的就少出去吧” (câu 13) — trời hiện tại âm u sau tuyết. QA độc lập đã phán quyết giữ B.",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 121,
+          "printedPage": 105,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-3",
+         "start": 24.07,
+         "end": 28.85,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l12-text2-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.105): Bây giờ Vương Nhất Phi sắp đi làm gì?",
+        "promptZh": "王一飞现在要去做什么？",
+        "promptPinyin": "Wáng Yīfēi xiànzài yào qù zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "上课",
+          "pinyin": "shàngkè",
+          "vi": "dạy/học trên lớp"
+         },
+         {
+          "id": "2",
+          "zh": "穿衣服",
+          "pinyin": "chuān yīfu",
+          "vi": "mặc quần áo"
+         },
+         {
+          "id": "3",
+          "zh": "买吃的",
+          "pinyin": "mǎi chī de",
+          "vi": "mua đồ ăn"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 买吃的： Nhất Phi nói “我出去买点儿吃的” (Đoạn 2, câu 12).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 121,
+          "printedPage": 105,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-3",
+         "start": 24.07,
+         "end": 28.85,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l12-text-3",
+      "title": "课文 3 · Lý Văn rủ Gia Nguyệt chạy bộ",
+      "context": "Trong phòng, Lý Văn gọi điện cho Bạch Gia Nguyệt (Textbook tr.106–107).",
+      "audioTrackId": "trk-tb2-l12-5",
+      "sentenceIds": [
+       "h2l12-s14",
+       "h2l12-s15",
+       "h2l12-s16",
+       "h2l12-s17",
+       "h2l12-s18",
+       "h2l12-s19",
+       "h2l12-s20"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 123,
+        "printedPage": 107,
+        "section": "课文 3"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l12-text3-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.106, track 12-5): Lý Văn tìm Bạch Gia Nguyệt để làm gì?",
+        "promptZh": "李文找白家月做什么？",
+        "promptPinyin": "Lǐ Wén zhǎo Bái Jiāyuè zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "一起去跑步",
+          "pinyin": "yìqǐ qù pǎobù",
+          "vi": "cùng đi chạy bộ"
+         },
+         {
+          "id": "2",
+          "zh": "一起坐地铁",
+          "pinyin": "yìqǐ zuò dìtiě",
+          "vi": "cùng đi tàu điện ngầm"
+         },
+         {
+          "id": "3",
+          "zh": "一起见朋友",
+          "pinyin": "yìqǐ jiàn péngyou",
+          "vi": "cùng gặp bạn"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 一起去跑步： Lý Văn mở đầu “今天天气不错，我们去跑步吧！” (Đoạn 3, câu 14).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 122,
+          "printedPage": 106,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-5",
+         "start": 0.41,
+         "end": 6.75,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l12-text3-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.106): Lý Văn đến tìm Bạch Gia Nguyệt bằng cách nào?",
+        "promptZh": "李文怎么去找白家月？",
+        "promptPinyin": "Lǐ Wén zěnme qù zhǎo Bái Jiāyuè?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "跑步",
+          "pinyin": "pǎobù",
+          "vi": "chạy bộ"
+         },
+         {
+          "id": "2",
+          "zh": "打车",
+          "pinyin": "dǎchē",
+          "vi": "bắt taxi"
+         },
+         {
+          "id": "3",
+          "zh": "坐地铁",
+          "pinyin": "zuò dìtiě",
+          "vi": "đi tàu điện ngầm"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 坐地铁： Lý Văn nói “我现在坐地铁去找你” (Đoạn 3, câu 20).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 122,
+          "printedPage": 106,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-5",
+         "start": 32.01,
+         "end": 35.93,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l12-text-4",
+      "title": "课文 4 · Nhật ký của Gia Nguyệt",
+      "context": "Trong phòng, Bạch Gia Nguyệt đang viết nhật ký (Textbook tr.108–109).",
+      "audioTrackId": "trk-tb2-l12-7",
+      "sentenceIds": [
+       "h2l12-s21",
+       "h2l12-s22",
+       "h2l12-s23",
+       "h2l12-s24"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 124,
+        "printedPage": 108,
+        "section": "课文 4"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l12-text4-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.108, track 12-7): Hôm nay trời nắng đẹp, Bạch Gia Nguyệt ra ngoài chạy bộ.",
+        "promptZh": "今天是个晴天，白家月去外面跑步了。",
+        "promptPinyin": "Jīntiān shì gè qíngtiān, Bái Jiāyuè qù wàimian pǎobù le.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "ĐÚNG: nhật ký viết “今天是个大晴天，李文让我跟他去外面跑步” (Đoạn 4, câu 22).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 124,
+          "printedPage": 108,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-7",
+         "start": 7.89,
+         "end": 13.21,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l12-text4-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.108): Bạch Gia Nguyệt rất thích chạy bộ cùng Lý Văn.",
+        "promptZh": "白家月很喜欢跟李文一起跑步。",
+        "promptPinyin": "Bái Jiāyuè hěn xǐhuan gēn Lǐ Wén yìqǐ pǎobù.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "ĐÚNG: nhật ký kết “跟李文一起跑步，我好高兴啊！” (Đoạn 4, câu 24).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 124,
+          "printedPage": 108,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-7",
+         "start": 20.03,
+         "end": 23.85,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l12-text4-3",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.109): Mấy hôm nay Bạch Gia Nguyệt đến trường bằng cách nào?",
+        "promptZh": "这几天白家月是怎么去学校的？",
+        "promptPinyin": "Zhè jǐ tiān Bái Jiāyuè shì zěnme qù xuéxiào de?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "跑步",
+          "pinyin": "pǎobù",
+          "vi": "chạy bộ"
+         },
+         {
+          "id": "2",
+          "zh": "走路",
+          "pinyin": "zǒulù",
+          "vi": "đi bộ"
+         },
+         {
+          "id": "3",
+          "zh": "坐地铁",
+          "pinyin": "zuò dìtiě",
+          "vi": "đi tàu điện ngầm"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 坐地铁： nhật ký viết “我没走路，每天坐两站地铁去学校” (Đoạn 4, câu 21).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 125,
+          "printedPage": 109,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-7",
+         "start": 0.43,
+         "end": 7.59,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l12-text4-4",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.109): Lý Văn rủ Bạch Gia Nguyệt cùng đi làm gì?",
+        "promptZh": "李文让白家月跟他去做什么？",
+        "promptPinyin": "Lǐ Wén ràng Bái Jiāyuè gēn tā qù zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "跑步",
+          "pinyin": "pǎobù",
+          "vi": "chạy bộ"
+         },
+         {
+          "id": "2",
+          "zh": "坐地铁",
+          "pinyin": "zuò dìtiě",
+          "vi": "đi tàu điện ngầm"
+         },
+         {
+          "id": "3",
+          "zh": "等朋友",
+          "pinyin": "děng péngyou",
+          "vi": "chờ bạn"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 跑步： “李文让我跟他去外面跑步” (Đoạn 4, câu 22).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 125,
+          "printedPage": 109,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l12-7",
+         "start": 7.89,
+         "end": 13.21,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exerciseSet": {
+    "id": "exercises-hsk2-l12-main",
+    "title": "Luyện tập chính · Bài 12",
+    "items": [
+     {
+      "id": "tb2l12-warm-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.102): chọn HÌNH đúng cho từ “晴” (nắng).",
+      "promptZh": "晴",
+      "promptPinyin": "qíng",
+      "options": [
+       {
+        "id": "1",
+        "zh": "晴",
+        "pinyin": "qíng",
+        "vi": "nắng",
+        "image": "assets/hsk2-lesson-12/warm-sunny.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "楼",
+        "pinyin": "lóu",
+        "vi": "tòa nhà",
+        "image": "assets/hsk2-lesson-12/warm-building.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "地铁",
+        "pinyin": "dìtiě",
+        "vi": "tàu điện ngầm",
+        "image": "assets/hsk2-lesson-12/warm-subway.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "阴",
+        "pinyin": "yīn",
+        "vi": "âm u",
+        "image": "assets/hsk2-lesson-12/warm-cloudy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.102: 4 hình lần lượt là tàu điện ngầm ở ga / mặt trời trên trời xanh / trời âm u trên sông và thành phố / tòa nhà cao tầng; 4 từ in dưới hình là A 晴 B 楼 C 地铁 D 阴. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 118,
+        "printedPage": 102,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-warm-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.102): chọn HÌNH đúng cho từ “楼” (tòa nhà).",
+      "promptZh": "楼",
+      "promptPinyin": "lóu",
+      "options": [
+       {
+        "id": "1",
+        "zh": "晴",
+        "pinyin": "qíng",
+        "vi": "nắng",
+        "image": "assets/hsk2-lesson-12/warm-sunny.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "楼",
+        "pinyin": "lóu",
+        "vi": "tòa nhà",
+        "image": "assets/hsk2-lesson-12/warm-building.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "地铁",
+        "pinyin": "dìtiě",
+        "vi": "tàu điện ngầm",
+        "image": "assets/hsk2-lesson-12/warm-subway.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "阴",
+        "pinyin": "yīn",
+        "vi": "âm u",
+        "image": "assets/hsk2-lesson-12/warm-cloudy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.102: 4 hình lần lượt là tàu điện ngầm ở ga / mặt trời trên trời xanh / trời âm u trên sông và thành phố / tòa nhà cao tầng; 4 từ in dưới hình là A 晴 B 楼 C 地铁 D 阴. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 118,
+        "printedPage": 102,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-warm-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.102): chọn HÌNH đúng cho từ “地铁” (tàu điện ngầm).",
+      "promptZh": "地铁",
+      "promptPinyin": "dìtiě",
+      "options": [
+       {
+        "id": "1",
+        "zh": "晴",
+        "pinyin": "qíng",
+        "vi": "nắng",
+        "image": "assets/hsk2-lesson-12/warm-sunny.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "楼",
+        "pinyin": "lóu",
+        "vi": "tòa nhà",
+        "image": "assets/hsk2-lesson-12/warm-building.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "地铁",
+        "pinyin": "dìtiě",
+        "vi": "tàu điện ngầm",
+        "image": "assets/hsk2-lesson-12/warm-subway.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "阴",
+        "pinyin": "yīn",
+        "vi": "âm u",
+        "image": "assets/hsk2-lesson-12/warm-cloudy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.102: 4 hình lần lượt là tàu điện ngầm ở ga / mặt trời trên trời xanh / trời âm u trên sông và thành phố / tòa nhà cao tầng; 4 từ in dưới hình là A 晴 B 楼 C 地铁 D 阴. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 118,
+        "printedPage": 102,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-warm-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.102): chọn HÌNH đúng cho từ “阴” (âm u).",
+      "promptZh": "阴",
+      "promptPinyin": "yīn",
+      "options": [
+       {
+        "id": "1",
+        "zh": "晴",
+        "pinyin": "qíng",
+        "vi": "nắng",
+        "image": "assets/hsk2-lesson-12/warm-sunny.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "楼",
+        "pinyin": "lóu",
+        "vi": "tòa nhà",
+        "image": "assets/hsk2-lesson-12/warm-building.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "地铁",
+        "pinyin": "dìtiě",
+        "vi": "tàu điện ngầm",
+        "image": "assets/hsk2-lesson-12/warm-subway.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "阴",
+        "pinyin": "yīn",
+        "vi": "âm u",
+        "image": "assets/hsk2-lesson-12/warm-cloudy.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.102: 4 hình lần lượt là tàu điện ngầm ở ga / mặt trời trên trời xanh / trời âm u trên sông và thành phố / tòa nhà cao tầng; 4 từ in dưới hình là A 晴 B 楼 C 地铁 D 阴. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 118,
+        "printedPage": 102,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-fill-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.109): chọn từ trong khung A 事情 / B 正 / C 从小 / D 外面 / E 好 để điền vào chỗ trống.",
+      "promptZh": "你看，前边的那个人（）高啊！",
+      "promptPinyin": "Nǐ kàn, qiánbian de nàge rén ( ) gāo a!",
+      "options": [
+       {
+        "id": "1",
+        "zh": "事情",
+        "pinyin": "shìqing",
+        "vi": "việc; chuyện"
+       },
+       {
+        "id": "2",
+        "zh": "正",
+        "pinyin": "zhèng",
+        "vi": "đang"
+       },
+       {
+        "id": "3",
+        "zh": "从小",
+        "pinyin": "cóngxiǎo",
+        "vi": "từ nhỏ"
+       },
+       {
+        "id": "4",
+        "zh": "外面",
+        "pinyin": "wàimiàn",
+        "vi": "bên ngoài"
+       },
+       {
+        "id": "5",
+        "zh": "好",
+        "pinyin": "hǎo",
+        "vi": "rất; lắm"
+       }
+      ],
+      "answer": "5",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.109. Đáp án 好: “好高啊” — người phía trước cao quá; 好 là phó từ mức độ “rất”.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 125,
+        "printedPage": 109,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-fill-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.109): chọn từ trong khung A 事情 / B 正 / C 从小 / D 外面 / E 好 để điền vào chỗ trống.",
+      "promptZh": "今天的天气没有昨天好，（）正下着雨呢。",
+      "promptPinyin": "Jīntiān de tiānqì méiyǒu zuótiān hǎo, ( ) zhèng xiàzhe yǔ ne.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "事情",
+        "pinyin": "shìqing",
+        "vi": "việc; chuyện"
+       },
+       {
+        "id": "2",
+        "zh": "正",
+        "pinyin": "zhèng",
+        "vi": "đang"
+       },
+       {
+        "id": "3",
+        "zh": "从小",
+        "pinyin": "cóngxiǎo",
+        "vi": "từ nhỏ"
+       },
+       {
+        "id": "4",
+        "zh": "外面",
+        "pinyin": "wàimiàn",
+        "vi": "bên ngoài"
+       },
+       {
+        "id": "5",
+        "zh": "好",
+        "pinyin": "hǎo",
+        "vi": "rất; lắm"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.109. Đáp án 外面: “外面正下着雨呢” — bên ngoài đang mưa.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 125,
+        "printedPage": 109,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-fill-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.109): chọn từ trong khung A 事情 / B 正 / C 从小 / D 外面 / E 好 để điền vào chỗ trống.",
+      "promptZh": "对不起，公司这几天（）很多，太忙了，所以忘了你的生日。",
+      "promptPinyin": "Duìbuqǐ, gōngsī zhè jǐ tiān ( ) hěn duō, tài máng le, suǒyǐ wàngle nǐ de shēngrì.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "事情",
+        "pinyin": "shìqing",
+        "vi": "việc; chuyện"
+       },
+       {
+        "id": "2",
+        "zh": "正",
+        "pinyin": "zhèng",
+        "vi": "đang"
+       },
+       {
+        "id": "3",
+        "zh": "从小",
+        "pinyin": "cóngxiǎo",
+        "vi": "từ nhỏ"
+       },
+       {
+        "id": "4",
+        "zh": "外面",
+        "pinyin": "wàimiàn",
+        "vi": "bên ngoài"
+       },
+       {
+        "id": "5",
+        "zh": "好",
+        "pinyin": "hǎo",
+        "vi": "rất; lắm"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.109. Đáp án 事情: “事情很多” — công ty mấy hôm nay nhiều việc.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 125,
+        "printedPage": 109,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-fill-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.109): chọn từ trong khung A 事情 / B 正 / C 从小 / D 外面 / E 好 để điền vào chỗ trống.",
+      "promptZh": "A：我（）就爱动，经常跟朋友一起踢球、跑步。 B：所以你身体这么好！",
+      "promptPinyin": "A: Wǒ ( ) jiù ài dòng, jīngcháng gēn péngyou yìqǐ tī qiú, pǎobù. B: Suǒyǐ nǐ shēntǐ zhème hǎo!",
+      "options": [
+       {
+        "id": "1",
+        "zh": "事情",
+        "pinyin": "shìqing",
+        "vi": "việc; chuyện"
+       },
+       {
+        "id": "2",
+        "zh": "正",
+        "pinyin": "zhèng",
+        "vi": "đang"
+       },
+       {
+        "id": "3",
+        "zh": "从小",
+        "pinyin": "cóngxiǎo",
+        "vi": "từ nhỏ"
+       },
+       {
+        "id": "4",
+        "zh": "外面",
+        "pinyin": "wàimiàn",
+        "vi": "bên ngoài"
+       },
+       {
+        "id": "5",
+        "zh": "好",
+        "pinyin": "hǎo",
+        "vi": "rất; lắm"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.109. Đáp án 从小: “我从小就爱动” — tôi từ nhỏ đã thích vận động.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 125,
+        "printedPage": 109,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l12-fill-5",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.109): chọn từ trong khung A 事情 / B 正 / C 从小 / D 外面 / E 好 để điền vào chỗ trống.",
+      "promptZh": "A：小雪在做什么呢？ B：快要考试了，她（）看书呢。",
+      "promptPinyin": "A: Xiǎoxuě zài zuò shénme ne? B: Kuàiyào kǎoshì le, tā ( ) kàn shū ne.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "事情",
+        "pinyin": "shìqing",
+        "vi": "việc; chuyện"
+       },
+       {
+        "id": "2",
+        "zh": "正",
+        "pinyin": "zhèng",
+        "vi": "đang"
+       },
+       {
+        "id": "3",
+        "zh": "从小",
+        "pinyin": "cóngxiǎo",
+        "vi": "từ nhỏ"
+       },
+       {
+        "id": "4",
+        "zh": "外面",
+        "pinyin": "wàimiàn",
+        "vi": "bên ngoài"
+       },
+       {
+        "id": "5",
+        "zh": "好",
+        "pinyin": "hǎo",
+        "vi": "rất; lắm"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.109. Đáp án 正: “她正看书呢” — cô ấy đang đọc sách; 正 nhấn mạnh hành động đang diễn ra.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 125,
+        "printedPage": 109,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "wb2l12-ext-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài mở rộng từ ghép 做一做 (Workbook tr.112): chọn từ ghép mới học 阴天 / 晴天 / 地铁站 điền vào chỗ trống.",
+      "promptZh": "今天是个（），我们出去玩吧。",
+      "promptPinyin": "Jīntiān shì gè ( ), wǒmen chūqù wán ba.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "阴天",
+        "pinyin": "yīntiān",
+        "vi": "trời âm u"
+       },
+       {
+        "id": "2",
+        "zh": "晴天",
+        "pinyin": "qíngtiān",
+        "vi": "trời nắng"
+       },
+       {
+        "id": "3",
+        "zh": "地铁站",
+        "pinyin": "dìtiězhàn",
+        "vi": "ga tàu điện ngầm"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài 做一做 in tại Workbook tr.112, dùng 3 từ ghép 学一学 （阴+天=阴天， 晴+天=晴天， 地铁+站=地铁站）. Đáp án 晴天: “今天是个晴天” — hôm nay trời nắng, chúng mình ra ngoài chơi đi.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 112,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l12-ext-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài mở rộng từ ghép 做一做 (Workbook tr.112): chọn từ ghép mới học 阴天 / 晴天 / 地铁站 điền vào chỗ trống.",
+      "promptZh": "现在（）了，要下雨了，我们回家吧。",
+      "promptPinyin": "Xiànzài ( ) le, yào xià yǔ le, wǒmen huí jiā ba.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "阴天",
+        "pinyin": "yīntiān",
+        "vi": "trời âm u"
+       },
+       {
+        "id": "2",
+        "zh": "晴天",
+        "pinyin": "qíngtiān",
+        "vi": "trời nắng"
+       },
+       {
+        "id": "3",
+        "zh": "地铁站",
+        "pinyin": "dìtiězhàn",
+        "vi": "ga tàu điện ngầm"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài 做一做 in tại Workbook tr.112, dùng 3 từ ghép 学一学 （阴+天=阴天， 晴+天=晴天， 地铁+站=地铁站）. Đáp án 阴天: “现在阴天了” — bây giờ trời âm u rồi, sắp mưa.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 112,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l12-ext-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài mở rộng từ ghép 做一做 (Workbook tr.112): chọn từ ghép mới học 阴天 / 晴天 / 地铁站 điền vào chỗ trống.",
+      "promptZh": "我已经从（）出来了，没看到你，你到哪儿了？",
+      "promptPinyin": "Wǒ yǐjīng cóng ( ) chūlái le, méi kàndào nǐ, nǐ dào nǎr le?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "阴天",
+        "pinyin": "yīntiān",
+        "vi": "trời âm u"
+       },
+       {
+        "id": "2",
+        "zh": "晴天",
+        "pinyin": "qíngtiān",
+        "vi": "trời nắng"
+       },
+       {
+        "id": "3",
+        "zh": "地铁站",
+        "pinyin": "dìtiězhàn",
+        "vi": "ga tàu điện ngầm"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài 做一做 in tại Workbook tr.112, dùng 3 từ ghép 学一学 （阴+天=阴天， 晴+天=晴天， 地铁+站=地铁站）. Đáp án 地铁站: “从地铁站出来” — tôi đã ra khỏi ga tàu điện ngầm rồi.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 119,
+        "printedPage": 112,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     }
+    ]
+   },
+   "selfCheckTasks": [
+    {
+     "id": "st-h2l12-01",
+     "kind": "speaking",
+     "titleVi": "Hoạt động lớp: gọi điện đàm luận thời tiết (Textbook tr.110)",
+     "instructionVi": "Làm việc theo cặp như hoạt động lớp ở Textbook tr.110: gọi điện cho nhau, đàm luận tình hình thời tiết và so sánh chênh lệch thời tiết giữa các nơi khác nhau, cố gắng dùng từ mới và ngữ pháp của bài (mẫu của Tiểu Ngữ: “A：喂，家月，你在做什么呢？ B：我在家休息呢。……”）. Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "A：喂，你在做什么呢？",
+      "B：我在家休息呢。你那里天气怎么样？",
+      "A：我这里比你那里冷多了，外边正下着雪呢。"
+     ],
+     "draftPromptVi": "Gợi ý: viết nháp 5–6 lượt thoại (hỏi đang làm gì, thời tiết hai nơi, so sánh bằng “比……多了”, rủ nhau ra ngoài hay ở nhà).",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 126,
+       "printedPage": 110,
+       "section": "课堂活动 · 双人活动"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l12-02",
+     "kind": "speaking",
+     "titleVi": "Nhìn hình, hoàn thành câu (Textbook tr.110)",
+     "instructionVi": "Dùng từ mới và điểm ngôn ngữ của bài để hoàn thành 4 câu dưới mỗi hình như bài tập mô tả hình ở Textbook tr.110. Nói to câu hoàn chỉnh rồi tự đối chiếu gợi ý trong caption từng hình. Đây là bài tự luyện, app không chấm tự động.",
+     "prompts": [
+      "______我比弟弟高多了，但现在没有他高了。",
+      "明天的天气会______今天______得多。",
+      "弟弟跑得______姐姐______。",
+      "她______唱得______。"
+     ],
+     "promptImages": [
+      {
+       "src": "assets/hsk2-lesson-12/desc-brothers.webp",
+       "alt": "Tranh vẽ minh họa: hai anh em đứng cạnh nhau ngoài trời, anh cao hơn em",
+       "captionVi": "Tranh vẽ lại (Textbook tr.110, hình 1): hai anh em — gợi ý đáp án: 小时候 （小时候我比弟弟高多了，但现在没有他高了).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 126,
+         "printedPage": 110,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-12/desc-weather.webp",
+       "alt": "Tranh vẽ minh họa: bảng dự báo thời tiết hôm nay mưa, ngày mai nắng",
+       "captionVi": "Tranh vẽ lại (Textbook tr.110, hình 2): dự báo thời tiết (hôm nay mưa 19°C, ngày mai nắng 26°C) — gợi ý đáp án: 比 / 好 （明天的天气会比今天好得多).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 126,
+         "printedPage": 110,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-12/desc-running-kids.webp",
+       "alt": "Tranh vẽ minh họa: hai trẻ chạy trên bãi cỏ, em trai chạy phía trước",
+       "captionVi": "Tranh vẽ lại (Textbook tr.110, hình 3): hai trẻ chạy — gợi ý đáp án: 比 / 快 （弟弟跑得比姐姐快).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 126,
+         "printedPage": 110,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-12/desc-singer.webp",
+       "alt": "Tranh vẽ minh họa: nữ ca sĩ cầm micro hát trên sân khấu",
+       "captionVi": "Tranh vẽ lại (Textbook tr.110, hình 4): nữ ca sĩ trên sân khấu — gợi ý đáp án: 歌 / 好 （她歌唱得好).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 126,
+         "printedPage": 110,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      }
+     ],
+     "draftPromptVi": "Gợi ý đáp án tự đối chiếu: ①小时候 ②比 / 好 ③比 / 快 ④歌 / 好. Đọc lại câu hoàn chỉnh và tự ghi âm nếu muốn.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 126,
+       "printedPage": 110,
+       "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l12-03",
+     "kind": "speaking",
+     "titleVi": "Khởi động 2: tiểu khảo sát thói quen (Textbook tr.102)",
+     "instructionVi": "Khảo sát nhỏ ở Textbook tr.102: nhóm bốn người hoàn thành bảng — mỗi người trả lời ba câu hỏi dưới đây rồi so sánh với nhau bằng câu so sánh “比” (ai dậy sớm hơn, ai chạy nhanh hơn). Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "几点起床？",
+      "几点睡觉？",
+      "跑步快不快？"
+     ],
+     "draftPromptVi": "Gợi ý: điền câu trả lời của mình trước (ví dụ “我六点起床”), rồi hỏi bạn và nói một câu so sánh như “他比我起得早”.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 118,
+       "printedPage": 102,
+       "section": "热身 2 · 小调查"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l12-04",
+     "kind": "speaking",
+     "titleVi": "Tiểu Ngữ giảng đường: hoàn thành đối thoại (Textbook tr.104, 106, 108)",
+     "instructionVi": "Chín đoạn hội thoại “完成对话” sau ba điểm ngữ pháp của bài (Textbook tr.104, 106, 108): tự điền phần còn thiếu bằng mẫu so sánh vừa học rồi đọc to. Sách không in đáp án nên không chấm tự động.",
+     "prompts": [
+      "比较句（4）① A：左边这块手表好看还是右边那块好看？ B：左边这块，但是它______。",
+      "比较句（4）② A：走，我请你喝咖啡。 B：喝奶茶吧，奶茶店______。我有点儿累，不想走太远。",
+      "比较句（4）③ A：几年没见你女儿了，她个子很高了吧？ B：是啊，个子______。",
+      "比较句（5）① A：家月，你今天来得真早！ B：老师，天中______，他去外面跑步了。",
+      "比较句（5）② A：小明，你中午没吃饭吧？晚上吃得这么多！ B：多吗？您看看姐姐，她______。",
+      "比较句（5）③ A：一飞，这些汉字是外国人写的吗？ B：是啊！ A：真好看！我觉得______。",
+      "比较句（6）① A：你们几个谁打篮球打得好？ B：李文，他______。",
+      "比较句（6）② A：你会做菜吗？ B：会，但______，所以我更喜欢吃妈妈做的菜。",
+      "比较句（6）③ A：你唱歌唱得怎么样？ B：还可以，但家月______。"
+     ],
+     "draftPromptVi": "Gợi ý tự đối chiếu: （4）比右边那块贵多了 / 比咖啡店近得多 / 比我高多了；（5）比我来得早（天中来得比我早）/ 吃得比我多 / 他写得比我好；（6）打篮球打得比我们好 / 我做菜做得比妈妈差 / 唱歌唱得比我好. Nhiều cách điền đúng đều chấp nhận được.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 120,
+       "printedPage": 104,
+       "section": "小语讲堂 · 比较句（4）完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 122,
+       "printedPage": 106,
+       "section": "小语讲堂 · 比较句（5）完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 124,
+       "printedPage": 108,
+       "section": "小语讲堂 · 比较句（6）完成对话"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l12-05",
+     "kind": "speaking",
+     "titleVi": "Đọc hội thoại và trả lời câu hỏi mở (Textbook tr.104, 106, 107)",
+     "instructionVi": "Sáu câu hỏi mở “分角色朗读对话，读后回答问题” sau Đoạn 1–3 của sách: đọc phân vai từng đoạn rồi tự trả lời bằng tiếng Trung. Sách không in đáp án mẫu nên không chấm tự động.",
+     "prompts": [
+      "Đoạn 1 (1): 白家月为什么打电话？",
+      "Đoạn 1 (2): 白家月那里的天气怎么样？",
+      "Đoạn 2 (1): 王一飞这几天怎么给学生们上课？",
+      "Đoạn 2 (2): 王一雪为什么让王一飞多买点儿吃的？",
+      "Đoạn 3 (1): 李文是从什么时候开始跑步的？",
+      "Đoạn 3 (2): 李文和白家月在哪儿见？"
+     ],
+     "draftPromptVi": "Gợi ý: trả lời dựa đúng nội dung đoạn (ví dụ Đoạn 3 (2): 他们在楼下见）.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 120,
+       "printedPage": 104,
+       "section": "课文 1 · 分角色朗读对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 122,
+       "printedPage": 106,
+       "section": "课文 2 · 分角色朗读对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 123,
+       "printedPage": 107,
+       "section": "课文 3 · 分角色朗读对话"
+      }
+     ]
+    }
+   ],
+   "selfCheckIntroVi": "Năm bài tự luyện dưới đây bám đúng các hoạt động của sách (hoạt động lớp gọi điện đàm luận thời tiết, nhìn hình hoàn thành câu, khởi động tiểu khảo sát, hoàn thành đối thoại và trả lời câu hỏi sau đoạn). Chúng không được chấm tự động — hãy nói/viết ra rồi tự đối chiếu với gợi ý.",
+   "selfCheckListenVi": null,
+   "apply": {
+    "titleVi": "Dùng ngay: so sánh thời tiết hai nơi và rủ bạn chạy bộ",
+    "instructionVi": "Hai nhiệm vụ nói dùng đúng tình huống trọng tâm của bài: so sánh thời tiết chênh lệch lớn bằng “比……多了” và rủ bạn chạy bộ, hẹn gặp dưới nhà.",
+    "audioTrackId": "trk-tb2-l12-1",
+    "noteVi": "Câu mẫu lấy từ chính Đoạn 1 và Đoạn 3 của sách (tr.103, 107).",
+    "sourceRefs": [
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 119,
+      "printedPage": 103,
+      "section": "课文 1"
+     },
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 123,
+      "printedPage": 107,
+      "section": "课文 3"
+     }
+    ],
+    "samplePassageIds": [
+     "h2l12-text-1",
+     "h2l12-text-3"
+    ],
+    "tasks": [
+     {
+      "id": "speak-h2l12-weather",
+      "kind": "speaking",
+      "titleVi": "So sánh thời tiết hai nơi",
+      "promptVi": "Đọc to câu mẫu (Đoạn 1), rồi tự nói 2–3 câu so sánh thời tiết nơi mình ở với một nơi khác bằng “比……多了/得多”.",
+      "sampleZh": "我这里比北京冷多了，外边还正下着雪呢！",
+      "samplePinyin": "Wǒ zhèli bǐ Běijīng lěngduō le, wàibian hái zhèng xiàzhe xuě ne!",
+      "sampleVi": "Chỗ em lạnh hơn Bắc Kinh nhiều, bên ngoài còn đang có tuyết rơi nữa! (Đoạn 1, tr.103)"
+     },
+     {
+      "id": "speak-h2l12-running",
+      "kind": "speaking",
+      "titleVi": "Rủ bạn chạy bộ, hẹn gặp dưới nhà",
+      "promptVi": "Dựa vào Đoạn 3 (tr.107), rủ bạn đi chạy bộ, nói mình chạy chậm chờ bạn và hẹn gặp nhau ở đâu, bằng cách nào đến.",
+      "sampleZh": "我现在坐地铁去找你，一会儿楼下见。",
+      "samplePinyin": "Wǒ xiànzài zuò dìtiě qù zhǎo nǐ, yíhuìr lóu xià jiàn.",
+      "sampleVi": "Bây giờ mình đi tàu điện ngầm đến tìm bạn, lát nữa gặp nhau dưới nhà nhé. (Đoạn 3, tr.107)"
+     }
+    ]
+   },
+   "foundationWords": [],
+   "prepSummaryVi": "11 từ mới xếp theo 4 đoạn: gọi điện hỏi thời tiết （事情/晴/正）, tuyết rơi mặc thêm áo （外面/阴）, rủ nhau chạy bộ （从小/地铁/楼）, nhật ký ngày nắng đẹp （站/小时候/好）.",
+   "learningPath": [
+    {
+     "step": 1,
+     "titleVi": "Xem bối cảnh gọi điện hỏi thời tiết và mục tiêu bài",
+     "descVi": "Bắt đầu: 3 mục tiêu của sách — đàm luận thời tiết, mô tả chênh lệch trạng thái hành động, câu so sánh chênh lệch lớn.",
+     "sectionId": "intro"
+    },
+    {
+     "step": 2,
+     "titleVi": "Học 11 từ mới theo 4 đoạn",
+     "descVi": "事情/晴/正, 外面/阴, 从小/地铁/楼, 站/小时候/好 — nghe track từ mới của từng đoạn.",
+     "sectionId": "prep"
+    },
+    {
+     "step": 3,
+     "titleVi": "Hiểu ba mẫu câu so sánh “比” (4)(5)(6)",
+     "descVi": "Chênh lệch lớn với 多了/得多; bổ ngữ trạng thái; tân ngữ và từ ly hợp — kèm mẹo 大晴天 và hai bộ chữ 钅/阝.",
+     "sectionId": "knowledge"
+    },
+    {
+     "step": 4,
+     "titleVi": "Nghe & đọc 4 đoạn, làm câu hỏi tại đoạn",
+     "descVi": "Ba cuộc điện thoại và nhật ký; 10 câu hỏi in trong sách đặt ngay dưới đoạn.",
+     "sectionId": "reader"
+    },
+    {
+     "step": 5,
+     "titleVi": "Luyện tập chính và Workbook 模拟测练 30 câu",
+     "descVi": "Nối hình khởi động, điền từ tổng hợp, từ ghép mở rộng; rồi nghe 10 — đọc 14 — viết 6 theo Workbook.",
+     "sectionId": "exercises"
+    },
+    {
+     "step": 6,
+     "titleVi": "Tự nói: so sánh thời tiết, rủ bạn chạy bộ",
+     "descVi": "Dùng ngay mẫu câu của bài trong hai tình huống nói; nghe ôn nhanh/chi tiết ở Tổng kết.",
+     "sectionId": "apply"
+    }
+   ],
+   "summaryPoints": [
+    {
+     "titleVi": "1. Câu so sánh “比” (4): chênh lệch lớn",
+     "bodyVi": "Công thức: A比B + tính từ + 多了/得多. ⚠ Không thêm “很” trước tính từ.",
+     "exampleZh": "我这里比北京冷多了。",
+     "examplePinyin": "Wǒ zhèli bǐ Běijīng lěngduō le.",
+     "exampleVi": "Chỗ em lạnh hơn Bắc Kinh nhiều. (sách tr.104 — Đoạn 1)"
+    },
+    {
+     "titleVi": "2. Câu so sánh “比” (5): bổ ngữ trạng thái",
+     "bodyVi": "Động từ + 得 + tính từ: “比” đặt trước hay sau động từ đều được.",
+     "exampleZh": "昨天比今天下得大。",
+     "examplePinyin": "Zuótiān bǐ jīntiān xià de dà.",
+     "exampleVi": "Hôm qua tuyết rơi to hơn hôm nay. (sách tr.106 — Đoạn 2)"
+    },
+    {
+     "titleVi": "3. Câu so sánh “比” (6): tân ngữ và từ ly hợp",
+     "bodyVi": "Đưa tân ngữ lên đầu hoặc lặp động từ; từ ly hợp 跑步 phải lặp 跑.",
+     "exampleZh": "你跑步跑得比我快。",
+     "examplePinyin": "Nǐ pǎobù pǎo de bǐ wǒ kuài.",
+     "exampleVi": "Bạn chạy bộ nhanh hơn mình. (sách tr.108 — Đoạn 3)"
+    },
+    {
+     "titleVi": "4. Mẹo ngữ cảnh: “大晴天”",
+     "bodyVi": "“大晴天” = 天气很晴朗 — trời nắng đẹp, quang đãng; “大” không phải “to lớn”.",
+     "exampleZh": "今天是个大晴天。",
+     "examplePinyin": "Jīntiān shì gè dà qíngtiān.",
+     "exampleVi": "Hôm nay trời nắng đẹp. (sách tr.108 — Đoạn 4)"
+    },
+    {
+     "titleVi": "5. Mở rộng từ ghép và hai bộ chữ 钅 / 阝",
+     "bodyVi": "阴+天=阴天， 晴+天=晴天， 地铁+站=地铁站； bộ 钅 trong 铁/钱， bộ 阝 trong 阴/院.",
+     "exampleZh": "我已经从地铁站出来了。",
+     "examplePinyin": "Wǒ yǐjīng cóng dìtiězhàn chūlái le.",
+     "exampleVi": "Tôi đã ra khỏi ga tàu điện ngầm rồi. (Workbook tr.112)"
+    }
+   ],
+   "lookup": {
+    "introVi": "Chạm vào một từ trong câu (ở Nghe & đọc và các ví dụ) để xem pinyin, âm Hán–Việt và nghĩa tiếng Việt. Từ mới của bài nằm ở mục Từ cần biết; dưới đây là từ bổ trợ xuất hiện trong bài.",
+    "extras": [
+     {
+      "zh": "王一雪",
+      "pinyin": "Wáng Yīxuě",
+      "hanViet": "VƯƠNG NHẤT TUYẾT",
+      "vi": "Vương Nhất Tuyết — chị gái của Vương Nhất Phi (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "白家月",
+      "pinyin": "Bái Jiāyuè",
+      "hanViet": "BẠCH GIA NGUYỆT",
+      "vi": "Bạch Gia Nguyệt — học sinh (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "家月",
+      "pinyin": "Jiāyuè",
+      "hanViet": "GIA NGUYỆT",
+      "vi": "Gia Nguyệt (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "王一飞",
+      "pinyin": "Wáng Yīfēi",
+      "hanViet": "VƯƠNG NHẤT PHI",
+      "vi": "Vương Nhất Phi — cô giáo tiếng Trung (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一飞",
+      "pinyin": "Yīfēi",
+      "hanViet": "NHẤT PHI",
+      "vi": "Nhất Phi (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "李文",
+      "pinyin": "Lǐ Wén",
+      "hanViet": "LÝ VĂN",
+      "vi": "Lý Văn — bạn học (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "北京",
+      "pinyin": "Běijīng",
+      "hanViet": "BẮC KINH",
+      "vi": "Bắc Kinh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "陈天中",
+      "pinyin": "Chén Tiānzhōng",
+      "hanViet": "TRẦN THIÊN TRUNG",
+      "vi": "Trần Thiên Trung (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "天中",
+      "pinyin": "Tiānzhōng",
+      "hanViet": "THIÊN TRUNG",
+      "vi": "Thiên Trung (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "小雪",
+      "pinyin": "Xiǎoxuě",
+      "hanViet": "TIỂU TUYẾT",
+      "vi": "Tiểu Tuyết (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "小明",
+      "pinyin": "Xiǎomíng",
+      "hanViet": "TIỂU MINH",
+      "vi": "Tiểu Minh (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "大明",
+      "pinyin": "Dàmíng",
+      "hanViet": "ĐẠI MINH",
+      "vi": "Đại Minh (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "李先生",
+      "pinyin": "Lǐ xiānsheng",
+      "hanViet": "LÝ TIÊN SINH",
+      "vi": "ông Lý",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "天气",
+      "pinyin": "tiānqì",
+      "hanViet": "THIÊN KHÍ",
+      "vi": "thời tiết",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "晴天",
+      "pinyin": "qíngtiān",
+      "hanViet": "TÌNH THIÊN",
+      "vi": "trời nắng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "阴天",
+      "pinyin": "yīntiān",
+      "hanViet": "ÂM THIÊN",
+      "vi": "trời âm u",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "大晴天",
+      "pinyin": "dà qíngtiān",
+      "hanViet": "ĐẠI TÌNH THIÊN",
+      "vi": "trời nắng đẹp",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "下雪",
+      "pinyin": "xià xuě",
+      "hanViet": "HẠ TUYẾT",
+      "vi": "tuyết rơi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "下雨",
+      "pinyin": "xià yǔ",
+      "hanViet": "HẠ VŨ",
+      "vi": "mưa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "雪",
+      "pinyin": "xuě",
+      "hanViet": "TUYẾT",
+      "vi": "tuyết",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "雨",
+      "pinyin": "yǔ",
+      "hanViet": "VŨ",
+      "vi": "mưa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "冷",
+      "pinyin": "lěng",
+      "hanViet": "LÃNH",
+      "vi": "lạnh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "外边",
+      "pinyin": "wàibian",
+      "hanViet": "NGOẠI BIÊN",
+      "vi": "bên ngoài",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "这里",
+      "pinyin": "zhèli",
+      "hanViet": "GIÁ LÝ",
+      "vi": "ở đây; chỗ này",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "那里",
+      "pinyin": "nàli",
+      "hanViet": "NA LÝ",
+      "vi": "ở đó; chỗ đó",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "那边",
+      "pinyin": "nàbian",
+      "hanViet": "NA BIÊN",
+      "vi": "bên đó",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "前边",
+      "pinyin": "qiánbian",
+      "hanViet": "TIỀN BIÊN",
+      "vi": "phía trước",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "后面",
+      "pinyin": "hòumian",
+      "hanViet": "HẬU DIỆN",
+      "vi": "phía sau",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "楼下",
+      "pinyin": "lóu xià",
+      "hanViet": "LÂU HẠ",
+      "vi": "dưới nhà; dưới tòa nhà",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "大楼",
+      "pinyin": "dàlóu",
+      "hanViet": "ĐẠI LÂU",
+      "vi": "tòa nhà lớn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "地铁站",
+      "pinyin": "dìtiězhàn",
+      "hanViet": "ĐỊA THIẾT TRẠM",
+      "vi": "ga tàu điện ngầm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "车站",
+      "pinyin": "chēzhàn",
+      "hanViet": "XA TRẠM",
+      "vi": "bến xe; ga",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "公交车",
+      "pinyin": "gōngjiāochē",
+      "hanViet": "CÔNG GIAO XA",
+      "vi": "xe buýt",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "火车",
+      "pinyin": "huǒchē",
+      "hanViet": "HỎA XA",
+      "vi": "tàu hỏa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "飞机",
+      "pinyin": "fēijī",
+      "hanViet": "PHI CƠ",
+      "vi": "máy bay",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "打车",
+      "pinyin": "dǎchē",
+      "hanViet": "ĐẢ XA",
+      "vi": "bắt taxi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "开车",
+      "pinyin": "kāichē",
+      "hanViet": "KHAI XA",
+      "vi": "lái xe",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "跑步",
+      "pinyin": "pǎobù",
+      "hanViet": "BÀO BỘ",
+      "vi": "chạy bộ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "踢球",
+      "pinyin": "tī qiú",
+      "hanViet": "THÍCH CẦU",
+      "vi": "đá bóng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "打球",
+      "pinyin": "dǎ qiú",
+      "hanViet": "ĐẢ CẦU",
+      "vi": "chơi bóng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "打篮球",
+      "pinyin": "dǎ lánqiú",
+      "hanViet": "ĐẢ LAM CẦU",
+      "vi": "chơi bóng rổ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "踢足球",
+      "pinyin": "tī zúqiú",
+      "hanViet": "THÍCH TÚC CẦU",
+      "vi": "đá bóng đá",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "游泳",
+      "pinyin": "yóuyǒng",
+      "hanViet": "DU VỊNH",
+      "vi": "bơi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "跳舞",
+      "pinyin": "tiàowǔ",
+      "hanViet": "KHIÊU VŨ",
+      "vi": "nhảy múa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "唱歌",
+      "pinyin": "chànggē",
+      "hanViet": "XƯỚNG CA",
+      "vi": "hát",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "做菜",
+      "pinyin": "zuò cài",
+      "hanViet": "TỐ THÁI",
+      "vi": "nấu ăn; làm món ăn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "咖啡",
+      "pinyin": "kāfēi",
+      "hanViet": "CÀ PHÊ",
+      "vi": "cà phê",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "咖啡店",
+      "pinyin": "kāfēidiàn",
+      "hanViet": "CÀ PHÊ ĐIẾM",
+      "vi": "quán cà phê",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "奶茶",
+      "pinyin": "nǎichá",
+      "hanViet": "NÃI TRÀ",
+      "vi": "trà sữa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "奶茶店",
+      "pinyin": "nǎichádiàn",
+      "hanViet": "NÃI TRÀ ĐIẾM",
+      "vi": "quán trà sữa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "红茶",
+      "pinyin": "hóngchá",
+      "hanViet": "HỒNG TRÀ",
+      "vi": "hồng trà",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "绿茶",
+      "pinyin": "lǜchá",
+      "hanViet": "LỤC TRÀ",
+      "vi": "trà xanh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "好喝",
+      "pinyin": "hǎohē",
+      "hanViet": "HẢO HÁT",
+      "vi": "ngon (đồ uống)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "好吃",
+      "pinyin": "hǎochī",
+      "hanViet": "HẢO SÍ",
+      "vi": "ngon (đồ ăn)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "手表",
+      "pinyin": "shǒubiǎo",
+      "hanViet": "THỦ BIỂU",
+      "vi": "đồng hồ đeo tay",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "好看",
+      "pinyin": "hǎokàn",
+      "hanViet": "HẢO KHÁN",
+      "vi": "đẹp; hay (để xem)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "个子",
+      "pinyin": "gèzi",
+      "hanViet": "CÁ TỬ",
+      "vi": "vóc dáng; chiều cao",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "女儿",
+      "pinyin": "nǚ’ér",
+      "hanViet": "NỮ NHI",
+      "vi": "con gái",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "姐姐",
+      "pinyin": "jiějie",
+      "hanViet": "TỶ TỶ",
+      "vi": "chị gái",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "弟弟",
+      "pinyin": "dìdi",
+      "hanViet": "ĐỆ ĐỆ",
+      "vi": "em trai",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "哥哥",
+      "pinyin": "gēge",
+      "hanViet": "CA CA",
+      "vi": "anh trai",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "妈妈",
+      "pinyin": "māma",
+      "hanViet": "MA MA",
+      "vi": "mẹ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "爸爸",
+      "pinyin": "bàba",
+      "hanViet": "BA BA",
+      "vi": "bố",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "朋友",
+      "pinyin": "péngyou",
+      "hanViet": "BẰNG HỮU",
+      "vi": "bạn bè",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "学生",
+      "pinyin": "xuésheng",
+      "hanViet": "HỌC SINH",
+      "vi": "học sinh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "hanViet": "TIỂU HỌC SINH",
+      "vi": "học sinh tiểu học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "老师",
+      "pinyin": "lǎoshī",
+      "hanViet": "LÃO SƯ",
+      "vi": "giáo viên",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "同学",
+      "pinyin": "tóngxué",
+      "hanViet": "ĐỒNG HỌC",
+      "vi": "bạn học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "学校",
+      "pinyin": "xuéxiào",
+      "hanViet": "HỌC HIỆU",
+      "vi": "trường học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "教室",
+      "pinyin": "jiàoshì",
+      "hanViet": "GIÁO THẤT",
+      "vi": "phòng học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "小学",
+      "pinyin": "xiǎoxué",
+      "hanViet": "TIỂU HỌC",
+      "vi": "trường tiểu học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "中学",
+      "pinyin": "zhōngxué",
+      "hanViet": "TRUNG HỌC",
+      "vi": "trường trung học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "汉字",
+      "pinyin": "Hànzì",
+      "hanViet": "HÁN TỰ",
+      "vi": "chữ Hán",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "上课",
+      "pinyin": "shàngkè",
+      "hanViet": "THƯỢNG KHÓA",
+      "vi": "lên lớp; dạy/học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "下课",
+      "pinyin": "xiàkè",
+      "hanViet": "HẠ KHÓA",
+      "vi": "tan học",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "考试",
+      "pinyin": "kǎoshì",
+      "hanViet": "KHẢO THÍ",
+      "vi": "kỳ thi; thi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "网上",
+      "pinyin": "wǎngshang",
+      "hanViet": "VÕNG THƯỢNG",
+      "vi": "trên mạng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "电话",
+      "pinyin": "diànhuà",
+      "hanViet": "ĐIỆN THOẠI",
+      "vi": "điện thoại",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "hanViet": "ĐẢ ĐIỆN THOẠI",
+      "vi": "gọi điện thoại",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "接电话",
+      "pinyin": "jiē diànhuà",
+      "hanViet": "TIẾP ĐIỆN THOẠI",
+      "vi": "nghe điện thoại",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "电视",
+      "pinyin": "diànshì",
+      "hanViet": "ĐIỆN THỊ",
+      "vi": "tivi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "电影",
+      "pinyin": "diànyǐng",
+      "hanViet": "ĐIỆN ẢNH",
+      "vi": "phim; điện ảnh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "hanViet": "ĐIỆN ẢNH VIỆN",
+      "vi": "rạp chiếu phim",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "医院",
+      "pinyin": "yīyuàn",
+      "hanViet": "Y VIỆN",
+      "vi": "bệnh viện",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "酒店",
+      "pinyin": "jiǔdiàn",
+      "hanViet": "TỬU ĐIẾM",
+      "vi": "khách sạn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "饭店",
+      "pinyin": "fàndiàn",
+      "hanViet": "PHẠN ĐIẾM",
+      "vi": "nhà hàng; khách sạn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "商店",
+      "pinyin": "shāngdiàn",
+      "hanViet": "THƯƠNG ĐIẾM",
+      "vi": "cửa hàng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "超市",
+      "pinyin": "chāoshì",
+      "hanViet": "SIÊU THỊ",
+      "vi": "siêu thị",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "公司",
+      "pinyin": "gōngsī",
+      "hanViet": "CÔNG TY",
+      "vi": "công ty",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "生日",
+      "pinyin": "shēngrì",
+      "hanViet": "SINH NHẬT",
+      "vi": "sinh nhật",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "身体",
+      "pinyin": "shēntǐ",
+      "hanViet": "THÂN THỂ",
+      "vi": "cơ thể; sức khỏe",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "舒服",
+      "pinyin": "shūfu",
+      "hanViet": "THƯ PHỤC",
+      "vi": "dễ chịu; thoải mái",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "快乐",
+      "pinyin": "kuàilè",
+      "hanViet": "KHOÁI LẠC",
+      "vi": "vui vẻ; hạnh phúc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "高兴",
+      "pinyin": "gāoxìng",
+      "hanViet": "CAO HỨNG",
+      "vi": "vui mừng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "喜欢",
+      "pinyin": "xǐhuan",
+      "hanViet": "HỈ HOAN",
+      "vi": "thích",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "爱",
+      "pinyin": "ài",
+      "hanViet": "ÁI",
+      "vi": "yêu; thích (làm gì)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "爱好",
+      "pinyin": "àihào",
+      "hanViet": "ÁI HẢO",
+      "vi": "sở thích",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "运动",
+      "pinyin": "yùndòng",
+      "hanViet": "VẬN ĐỘNG",
+      "vi": "vận động; thể thao",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "休息",
+      "pinyin": "xiūxi",
+      "hanViet": "HƯU TỨC",
+      "vi": "nghỉ ngơi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "睡觉",
+      "pinyin": "shuìjiào",
+      "hanViet": "THỤY GIÁC",
+      "vi": "ngủ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "起床",
+      "pinyin": "qǐchuáng",
+      "hanViet": "KHỞI SÀNG",
+      "vi": "thức dậy; dậy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "走路",
+      "pinyin": "zǒulù",
+      "hanViet": "TẨU LỘ",
+      "vi": "đi bộ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "出去",
+      "pinyin": "chūqù",
+      "hanViet": "XUẤT KHỨ",
+      "vi": "ra ngoài; đi ra",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "出来",
+      "pinyin": "chūlái",
+      "hanViet": "XUẤT LAI",
+      "vi": "đi ra; ra đây",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "回来",
+      "pinyin": "huílái",
+      "hanViet": "HỒI LAI",
+      "vi": "trở về; quay lại",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "准备",
+      "pinyin": "zhǔnbèi",
+      "hanViet": "CHUẨN BỊ",
+      "vi": "chuẩn bị",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "记得",
+      "pinyin": "jìde",
+      "hanViet": "KÝ ĐẮC",
+      "vi": "nhớ (đừng quên)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "知道",
+      "pinyin": "zhīdào",
+      "hanViet": "TRI ĐẠO",
+      "vi": "biết",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "觉得",
+      "pinyin": "juéde",
+      "hanViet": "GIÁC ĐẮC",
+      "vi": "cảm thấy; cho rằng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "希望",
+      "pinyin": "xīwàng",
+      "hanViet": "HI VỌNG",
+      "vi": "hy vọng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "经常",
+      "pinyin": "jīngcháng",
+      "hanViet": "KINH THƯỜNG",
+      "vi": "thường xuyên",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "已经",
+      "pinyin": "yǐjīng",
+      "hanViet": "DĨ KINH",
+      "vi": "đã",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "现在",
+      "pinyin": "xiànzài",
+      "hanViet": "HIỆN TẠI",
+      "vi": "bây giờ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "今天",
+      "pinyin": "jīntiān",
+      "hanViet": "KIM THIÊN",
+      "vi": "hôm nay",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "昨天",
+      "pinyin": "zuótiān",
+      "hanViet": "TÁC THIÊN",
+      "vi": "hôm qua",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "明天",
+      "pinyin": "míngtiān",
+      "hanViet": "MINH THIÊN",
+      "vi": "ngày mai",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "上午",
+      "pinyin": "shàngwǔ",
+      "hanViet": "THƯỢNG NGỌ",
+      "vi": "buổi sáng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "下午",
+      "pinyin": "xiàwǔ",
+      "hanViet": "HẠ NGỌ",
+      "vi": "buổi chiều",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "晚上",
+      "pinyin": "wǎnshang",
+      "hanViet": "VÃN THƯỢNG",
+      "vi": "buổi tối",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "中午",
+      "pinyin": "zhōngwǔ",
+      "hanViet": "TRUNG NGỌ",
+      "vi": "buổi trưa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "早上",
+      "pinyin": "zǎoshang",
+      "hanViet": "TẢO THƯỢNG",
+      "vi": "buổi sáng sớm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "时候",
+      "pinyin": "shíhou",
+      "hanViet": "THỜI HẬU",
+      "vi": "lúc; khi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "时间",
+      "pinyin": "shíjiān",
+      "hanViet": "THỜI GIAN",
+      "vi": "thời gian",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一会儿",
+      "pinyin": "yíhuìr",
+      "hanViet": "NHẤT HỘI NHI",
+      "vi": "một lát; lát nữa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一次",
+      "pinyin": "yí cì",
+      "hanViet": "NHẤT THỨ",
+      "vi": "một lần",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "星期六",
+      "pinyin": "Xīngqīliù",
+      "hanViet": "TINH KỲ LỤC",
+      "vi": "thứ Bảy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "星期天",
+      "pinyin": "Xīngqītiān",
+      "hanViet": "TINH KỲ THIÊN",
+      "vi": "Chủ nhật",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "衣服",
+      "pinyin": "yīfu",
+      "hanViet": "Y PHỤC",
+      "vi": "quần áo",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "红色",
+      "pinyin": "hóngsè",
+      "hanViet": "HỒNG SẮC",
+      "vi": "màu đỏ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "黑色",
+      "pinyin": "hēisè",
+      "hanViet": "HẮC SẮC",
+      "vi": "màu đen",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "杯子",
+      "pinyin": "bēizi",
+      "hanViet": "BÔI TỬ",
+      "vi": "cái cốc; cái ly",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "鸡蛋",
+      "pinyin": "jīdàn",
+      "hanViet": "KÊ ĐÁN",
+      "vi": "trứng gà",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "贵",
+      "pinyin": "guì",
+      "hanViet": "QUÝ",
+      "vi": "đắt",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "便宜",
+      "pinyin": "piányi",
+      "hanViet": "TIỆN NGHI",
+      "vi": "rẻ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "快",
+      "pinyin": "kuài",
+      "hanViet": "KHOÁI",
+      "vi": "nhanh",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "慢",
+      "pinyin": "màn",
+      "hanViet": "MẠN",
+      "vi": "chậm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "早",
+      "pinyin": "zǎo",
+      "hanViet": "TẢO",
+      "vi": "sớm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "晚",
+      "pinyin": "wǎn",
+      "hanViet": "VÃN",
+      "vi": "muộn; tối",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "远",
+      "pinyin": "yuǎn",
+      "hanViet": "VIỄN",
+      "vi": "xa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "近",
+      "pinyin": "jìn",
+      "hanViet": "CẬN",
+      "vi": "gần",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "高",
+      "pinyin": "gāo",
+      "hanViet": "CAO",
+      "vi": "cao",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "大",
+      "pinyin": "dà",
+      "hanViet": "ĐẠI",
+      "vi": "to; lớn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "多",
+      "pinyin": "duō",
+      "hanViet": "ĐA",
+      "vi": "nhiều",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "少",
+      "pinyin": "shǎo",
+      "hanViet": "THIỂU",
+      "vi": "ít",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "累",
+      "pinyin": "lèi",
+      "hanViet": "LỤY",
+      "vi": "mệt",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "忙",
+      "pinyin": "máng",
+      "hanViet": "MANG",
+      "vi": "bận",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "新",
+      "pinyin": "xīn",
+      "hanViet": "TÂN",
+      "vi": "mới",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "好",
+      "pinyin": "hǎo",
+      "hanViet": "HẢO",
+      "vi": "tốt; rất",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "不错",
+      "pinyin": "búcuò",
+      "hanViet": "BẤT THỐ",
+      "vi": "không tệ; khá tốt",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "有意思",
+      "pinyin": "yǒu yìsi",
+      "hanViet": "HỮU Ý TƯ",
+      "vi": "thú vị",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "没意思",
+      "pinyin": "méi yìsi",
+      "hanViet": "MỘT Ý TƯ",
+      "vi": "chán; không thú vị",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "没什么事",
+      "pinyin": "méi shénme shì",
+      "hanViet": "MỘT THẬP MA SỰ",
+      "vi": "không có việc gì quan trọng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "有事",
+      "pinyin": "yǒu shì",
+      "hanViet": "HỮU SỰ",
+      "vi": "có việc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "东西",
+      "pinyin": "dōngxi",
+      "hanViet": "ĐÔNG TÂY",
+      "vi": "đồ vật; đồ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "送",
+      "pinyin": "sòng",
+      "hanViet": "TỐNG",
+      "vi": "đưa; gửi; tặng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "买",
+      "pinyin": "mǎi",
+      "hanViet": "MÃI",
+      "vi": "mua",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "卖",
+      "pinyin": "mài",
+      "hanViet": "MẠI",
+      "vi": "bán",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "花",
+      "pinyin": "huā",
+      "hanViet": "HOA",
+      "vi": "tiêu (tiền); hoa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "钱",
+      "pinyin": "qián",
+      "hanViet": "TIỀN",
+      "vi": "tiền",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "铁",
+      "pinyin": "tiě",
+      "hanViet": "THIẾT",
+      "vi": "sắt",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "院",
+      "pinyin": "yuàn",
+      "hanViet": "VIỆN",
+      "vi": "viện",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "姓名",
+      "pinyin": "xìngmíng",
+      "hanViet": "TÍNH DANH",
+      "vi": "họ tên",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "问题",
+      "pinyin": "wèntí",
+      "hanViet": "VẤN ĐỀ",
+      "vi": "vấn đề; câu hỏi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "题",
+      "pinyin": "tí",
+      "hanViet": "ĐỀ",
+      "vi": "đề bài; câu hỏi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "看书",
+      "pinyin": "kàn shū",
+      "hanViet": "KHÁN THƯ",
+      "vi": "đọc sách",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "看电视",
+      "pinyin": "kàn diànshì",
+      "hanViet": "KHÁN ĐIỆN THỊ",
+      "vi": "xem tivi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "看电影",
+      "pinyin": "kàn diànyǐng",
+      "hanViet": "KHÁN ĐIỆN ẢNH",
+      "vi": "xem phim",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "旅游",
+      "pinyin": "lǚyóu",
+      "hanViet": "LỮ DU",
+      "vi": "du lịch",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "玩",
+      "pinyin": "wán",
+      "hanViet": "NGOẠN",
+      "vi": "chơi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "上班",
+      "pinyin": "shàngbān",
+      "hanViet": "THƯỢNG BAN",
+      "vi": "đi làm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "下班",
+      "pinyin": "xiàbān",
+      "hanViet": "HẠ BAN",
+      "vi": "tan làm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "上下班",
+      "pinyin": "shàng-xiàbān",
+      "hanViet": "THƯỢNG HẠ BAN",
+      "vi": "đi làm và tan làm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "外国人",
+      "pinyin": "wàiguórén",
+      "hanViet": "NGOẠI QUỐC NHÂN",
+      "vi": "người nước ngoài",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "中国",
+      "pinyin": "Zhōngguó",
+      "hanViet": "TRUNG QUỐC",
+      "vi": "Trung Quốc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "什么的",
+      "pinyin": "shénmede",
+      "hanViet": "THẬP MA ĐÍCH",
+      "vi": "… gì đó; vân vân",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "虽然",
+      "pinyin": "suīrán",
+      "hanViet": "TUY NHIÊN",
+      "vi": "tuy; mặc dù",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "但是",
+      "pinyin": "dànshì",
+      "hanViet": "ĐÃN THỊ",
+      "vi": "nhưng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "所以",
+      "pinyin": "suǒyǐ",
+      "hanViet": "SỞ DĨ",
+      "vi": "cho nên; vì vậy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "因为",
+      "pinyin": "yīnwèi",
+      "hanViet": "NHÂN VI",
+      "vi": "bởi vì",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "还是",
+      "pinyin": "háishi",
+      "hanViet": "HOÀN THỊ",
+      "vi": "hay là; vẫn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "或者",
+      "pinyin": "huòzhě",
+      "hanViet": "HOẶC GIẢ",
+      "vi": "hoặc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一起",
+      "pinyin": "yìqǐ",
+      "hanViet": "NHẤT KHỞI",
+      "vi": "cùng nhau",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "跟",
+      "pinyin": "gēn",
+      "hanViet": "CĂN",
+      "vi": "cùng; với; theo",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "比",
+      "pinyin": "bǐ",
+      "hanViet": "BỈ",
+      "vi": "so với; hơn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "更",
+      "pinyin": "gèng",
+      "hanViet": "CÁNH",
+      "vi": "càng; hơn nữa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "最",
+      "pinyin": "zuì",
+      "hanViet": "TỐI",
+      "vi": "nhất",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "真",
+      "pinyin": "zhēn",
+      "hanViet": "CHÂN",
+      "vi": "thật; thật là",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "太",
+      "pinyin": "tài",
+      "hanViet": "THÁI",
+      "vi": "quá; lắm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "很",
+      "pinyin": "hěn",
+      "hanViet": "NGẬN",
+      "vi": "rất",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "hanViet": "HỮU ĐIỂM NHI",
+      "vi": "hơi; một chút",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "点儿",
+      "pinyin": "diǎnr",
+      "hanViet": "ĐIỂM NHI",
+      "vi": "một chút",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一下",
+      "pinyin": "yíxià",
+      "hanViet": "NHẤT HẠ",
+      "vi": "một chút; một cái",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "慢慢",
+      "pinyin": "mànman",
+      "hanViet": "MẠN MẠN",
+      "vi": "chậm rãi; từ từ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "等",
+      "pinyin": "děng",
+      "hanViet": "ĐẲNG",
+      "vi": "chờ; đợi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "找",
+      "pinyin": "zhǎo",
+      "hanViet": "TRẢO",
+      "vi": "tìm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "见",
+      "pinyin": "jiàn",
+      "hanViet": "KIẾN",
+      "vi": "gặp; thấy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "听",
+      "pinyin": "tīng",
+      "hanViet": "THÍNH",
+      "vi": "nghe",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "说",
+      "pinyin": "shuō",
+      "hanViet": "THUYẾT",
+      "vi": "nói",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "说话",
+      "pinyin": "shuōhuà",
+      "hanViet": "THUYẾT THOẠI",
+      "vi": "nói chuyện",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "写",
+      "pinyin": "xiě",
+      "hanViet": "TẢ",
+      "vi": "viết",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "读",
+      "pinyin": "dú",
+      "hanViet": "ĐỘC",
+      "vi": "đọc",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "吃",
+      "pinyin": "chī",
+      "hanViet": "SÍ",
+      "vi": "ăn",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "喝",
+      "pinyin": "hē",
+      "hanViet": "HÁT",
+      "vi": "uống",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "穿",
+      "pinyin": "chuān",
+      "hanViet": "XUYÊN",
+      "vi": "mặc; đi (giày)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "坐",
+      "pinyin": "zuò",
+      "hanViet": "TỌA",
+      "vi": "ngồi; đi (phương tiện)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "站",
+      "pinyin": "zhàn",
+      "hanViet": "TRẠM",
+      "vi": "đứng; ga/trạm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "走",
+      "pinyin": "zǒu",
+      "hanViet": "TẨU",
+      "vi": "đi; đi bộ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "跑",
+      "pinyin": "pǎo",
+      "hanViet": "BÀO",
+      "vi": "chạy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "来",
+      "pinyin": "lái",
+      "hanViet": "LAI",
+      "vi": "đến",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "去",
+      "pinyin": "qù",
+      "hanViet": "KHỨ",
+      "vi": "đi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "到",
+      "pinyin": "dào",
+      "hanViet": "ĐÁO",
+      "vi": "đến; tới",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "离",
+      "pinyin": "lí",
+      "hanViet": "LY",
+      "vi": "cách; rời",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "在",
+      "pinyin": "zài",
+      "hanViet": "TẠI",
+      "vi": "ở; tại; đang",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "有",
+      "pinyin": "yǒu",
+      "hanViet": "HỮU",
+      "vi": "có",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "没有",
+      "pinyin": "méiyǒu",
+      "hanViet": "MỘT HỮU",
+      "vi": "không có; chưa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "没",
+      "pinyin": "méi",
+      "hanViet": "MỘT",
+      "vi": "không; chưa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "不",
+      "pinyin": "bù",
+      "hanViet": "BẤT",
+      "vi": "không",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "吗",
+      "pinyin": "ma",
+      "hanViet": "MA",
+      "vi": "(trợ từ hỏi) không?",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "呢",
+      "pinyin": "ne",
+      "hanViet": "NI",
+      "vi": "(trợ từ) đấy; nhé",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "吧",
+      "pinyin": "ba",
+      "hanViet": "BA",
+      "vi": "(trợ từ đề nghị) đi; nhé",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "啊",
+      "pinyin": "a",
+      "hanViet": "A",
+      "vi": "(thán từ) à; đấy",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "了",
+      "pinyin": "le",
+      "hanViet": "LIỄU",
+      "vi": "rồi; (trợ từ thay đổi)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "的",
+      "pinyin": "de",
+      "hanViet": "ĐÍCH",
+      "vi": "của; (trợ từ định ngữ)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "得",
+      "pinyin": "de",
+      "hanViet": "ĐẮC",
+      "vi": "(trợ từ bổ ngữ trạng thái)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "着",
+      "pinyin": "zhe",
+      "hanViet": "TRƯỚC",
+      "vi": "(trợ từ tiếp diễn) đang",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "过",
+      "pinyin": "guo",
+      "hanViet": "QUÁ",
+      "vi": "(trợ từ kinh nghiệm) đã từng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "什么",
+      "pinyin": "shénme",
+      "hanViet": "THẬP MA",
+      "vi": "gì; cái gì",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "怎么",
+      "pinyin": "zěnme",
+      "hanViet": "CHẨM MA",
+      "vi": "thế nào; sao",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "hanViet": "CHẨM MA DẠNG",
+      "vi": "thế nào",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "为什么",
+      "pinyin": "wèi shénme",
+      "hanViet": "VI THẬP MA",
+      "vi": "tại sao",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "谁",
+      "pinyin": "shéi",
+      "hanViet": "THÙY",
+      "vi": "ai",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "哪儿",
+      "pinyin": "nǎr",
+      "hanViet": "NA NHI",
+      "vi": "ở đâu",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "哪个",
+      "pinyin": "nǎge",
+      "hanViet": "NA CÁ",
+      "vi": "cái nào",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "几",
+      "pinyin": "jǐ",
+      "hanViet": "KỶ",
+      "vi": "mấy; vài",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "多少",
+      "pinyin": "duōshao",
+      "hanViet": "ĐA THIỂU",
+      "vi": "bao nhiêu",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "两",
+      "pinyin": "liǎng",
+      "hanViet": "LƯỠNG",
+      "vi": "hai (trước lượng từ)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "个",
+      "pinyin": "gè",
+      "hanViet": "CÁ",
+      "vi": "(lượng từ chung) cái",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "块",
+      "pinyin": "kuài",
+      "hanViet": "KHỐI",
+      "vi": "(lượng từ) chiếc; đồng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "次",
+      "pinyin": "cì",
+      "hanViet": "THỨ",
+      "vi": "lần",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "些",
+      "pinyin": "xiē",
+      "hanViet": "TA",
+      "vi": "một số; một ít",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一些",
+      "pinyin": "yìxiē",
+      "hanViet": "NHẤT TA",
+      "vi": "một ít; một chút",
+      "status": "verified-editorial"
+     }
+    ],
+    "phrases": []
+   },
+   "wbListening": {
+    "titleZh": "一、听力",
+    "titleEn": "Listening",
+    "titleVi": "Nghe theo Workbook",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 12 — 模拟测练 · 一、听力， trang in 113–115.",
+    "trackId": "trk-wb2-l12-1",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án được đối chiếu từ audio của sách: ghi lại lời đọc, rà soát với hình và lựa chọn in trong Workbook. Đây không phải đáp án chính thức của nhà xuất bản.",
+    "segmentNoteVi": "Mốc đoạn theo nhận dạng giọng nói máy (ASR), chưa nghe kiểm chứng bởi người; mỗi câu phát lượt đọc đầu tiên.",
+    "introVi": "Toàn bộ phần nghe của Bài 12 trong sách bài tập, tái dựng đúng bố cục in: Phần I chọn hình, Phần II nối hình chung, Phần III chọn đáp án.",
+    "parts": [
+     {
+      "id": "wb2-l12-p1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第1—3题：听一句话，选择正确图片。每题听两次。",
+      "instructionVi": "Câu 1–3: nghe một câu, chọn hình đúng. Mỗi câu nghe hai lần.",
+      "kind": "picture",
+      "example": {
+       "id": "wb2-l12-p1-ex",
+       "audio": {
+        "trackId": "trk-wb2-l12-1",
+        "start": 57.0,
+        "end": 61.9,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "我每天坐公交车去上班。",
+         "pinyin": "Wǒ měi tiān zuò gōngjiāochē qù shàngbān."
+        }
+       ],
+       "options": [
+        {
+         "id": "A",
+         "image": "assets/hsk2-lesson-01/wb-ex-bus.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn A"
+        },
+        {
+         "id": "B",
+         "image": "assets/hsk2-lesson-01/wb-ex-plane.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn B"
+        },
+        {
+         "id": "C",
+         "image": "assets/hsk2-lesson-01/wb-ex-bike.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn C"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-p1-q1",
+        "no": 1,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 80.0,
+         "end": 86.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "弟弟从小就比哥哥跑得快。",
+          "pinyin": "Dìdi cóngxiǎo jiù bǐ gēge pǎo de kuài."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-12/wb-q1-cycling.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-12/wb-q1-swimming.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-12/wb-q1-running.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Câu nghe nói em trai từ nhỏ đã chạy nhanh hơn anh trai (“弟弟从小就比哥哥跑得快”), khớp hình C (trẻ chạy trên cầu gỗ)."
+       },
+       {
+        "id": "wb2-l12-p1-q2",
+        "no": 2,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 99.1,
+         "end": 107.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "大楼外面有一家咖啡店，我请你喝杯咖啡吧。",
+          "pinyin": "Dàlóu wàimian yǒu yì jiā kāfēidiàn, wǒ qǐng nǐ hē bēi kāfēi ba."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-12/wb-q2-coffee.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-12/wb-q2-milktea.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-12/wb-q2-tea.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Câu nghe nhắc quán cà phê ngoài tòa nhà và mời uống cà phê (“我请你喝杯咖啡吧”), khớp hình A (hai tách cà phê)."
+       },
+       {
+        "id": "wb2-l12-p1-q3",
+        "no": 3,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 122.4,
+         "end": 129.4,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "公司的事情不多，你可以休息一会儿。",
+          "pinyin": "Gōngsī de shìqing bù duō, nǐ kěyǐ xiūxi yíhuìr."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-12/wb-q3-meeting.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-12/wb-q3-stretch.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-12/wb-q3-office.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Câu nghe nói việc công ty không nhiều, bạn có thể nghỉ một lát (“你可以休息一会儿”), khớp hình B (vươn vai nghỉ bên cửa sổ)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l12-p2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第4—6题：听对话，选择最匹配的图片。每题听两次。",
+      "instructionVi": "Câu 4–6: nghe hội thoại, chọn hình khớp nhất trong bộ 4 hình chung. Mỗi hội thoại nghe hai lần.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-12/wb-p2-bedroom.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-12/wb-p2-cloudycity.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-12/wb-p2-subway.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-12/wb-p2-juggling.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "id": "wb2-l12-p2-ex",
+       "audio": {
+        "trackId": "trk-wb2-l12-1",
+        "start": 154.1,
+        "end": 161.1,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "你喜欢什么运动？",
+         "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "我最喜欢踢足球。",
+         "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "answer": "D"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-p2-q4",
+        "no": 4,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 185.5,
+         "end": 195.2,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "还是家里好啊？",
+          "pinyin": "Háishi jiā li hǎo a?"
+         },
+         {
+          "zh": "是啊，家里的床比酒店的床舒服多了。",
+          "pinyin": "Shì a, jiā li de chuáng bǐ jiǔdiàn de chuáng shūfu duō le."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Hội thoại nói giường ở nhà thoải mái hơn giường khách sạn nhiều (“家里的床比酒店的床舒服多了”), khớp hình A (phòng ngủ)."
+       },
+       {
+        "id": "wb2-l12-p2-q5",
+        "no": 5,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 215.7,
+         "end": 230.6,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你等我一下，我开车送你去上班。",
+          "pinyin": "Nǐ děng wǒ yíxià, wǒ kāichē sòng nǐ qù shàngbān."
+         },
+         {
+          "zh": "这个时候路上车太多了，我还是坐地铁吧，坐三站就到了。",
+          "pinyin": "Zhège shíhou lùshang chē tài duō le, wǒ háishi zuò dìtiě ba, zuò sān zhàn jiù dào le."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Người đáp chọn đi tàu điện ngầm vì đường nhiều xe (“我还是坐地铁吧，坐三站就到了”), khớp hình C (ga tàu điện ngầm)."
+       },
+       {
+        "id": "wb2-l12-p2-q6",
+        "no": 6,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 257.2,
+         "end": 267.9,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "阴天了，就要下雨了。",
+          "pinyin": "Yīntiān le, jiù yào xià yǔ le."
+         },
+         {
+          "zh": "那我们别出去了，在家喝喝茶看看书吧。",
+          "pinyin": "Nà wǒmen bié chūqù le, zài jiā hēhe chá kànkan shū ba."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Hội thoại nói trời âm u rồi, sắp mưa (“阴天了，就要下雨了”), khớp hình B (thành phố bên sông trời âm u)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l12-p3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第7—10题：听对话，选择正确答案。每题听两次。",
+      "instructionVi": "Câu 7–10: nghe hội thoại, chọn đáp án đúng. Mỗi hội thoại nghe hai lần.",
+      "kind": "choice",
+      "example": {
+       "id": "wb2-l12-p3-ex",
+       "audio": {
+        "trackId": "trk-wb2-l12-1",
+        "start": 301.9,
+        "end": 313.2,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "给您笔，请在这儿写一下您的姓名。",
+         "pinyin": "Gěi nín bǐ, qǐng zài zhèr xiě yíxià nín de xìngmíng.",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "好的，是这儿吗？",
+         "pinyin": "Hǎo de, shì zhèr ma?",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "questionZh": "女的要写什么？",
+       "questionPinyin": "Nǚ de yào xiě shénme?",
+       "options": [
+        {
+         "id": "1",
+         "zh": "姓名",
+         "pinyin": "xìngmíng",
+         "vi": "họ tên"
+        },
+        {
+         "id": "2",
+         "zh": "时间",
+         "pinyin": "shíjiān",
+         "vi": "thời gian"
+        },
+        {
+         "id": "3",
+         "zh": "问题",
+         "pinyin": "wèntí",
+         "vi": "vấn đề"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-p3-q7",
+        "no": 7,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 346.1,
+         "end": 362.2,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "大明，您也过来看电视吧？",
+          "pinyin": "Dàmíng, nín yě guòlai kàn diànshì ba?"
+         },
+         {
+          "zh": "你们看吧，我觉得看书比看电视有意思得多。",
+          "pinyin": "Nǐmen kàn ba, wǒ juéde kàn shū bǐ kàn diànshì yǒu yìsi de duō."
+         }
+        ],
+        "questionZh": "大明喜欢做什么？",
+        "questionPinyin": "Dàmíng xǐhuan zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "看书",
+          "pinyin": "kàn shū",
+          "vi": "đọc sách"
+         },
+         {
+          "id": "2",
+          "zh": "看电视",
+          "pinyin": "kàn diànshì",
+          "vi": "xem tivi"
+         },
+         {
+          "id": "3",
+          "zh": "看电影",
+          "pinyin": "kàn diànyǐng",
+          "vi": "xem phim"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Đại Minh nói đọc sách thú vị hơn xem tivi nhiều (“看书比看电视有意思得多”), nên đáp án là A 看书."
+       },
+       {
+        "id": "wb2-l12-p3-q8",
+        "no": 8,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 394.8,
+         "end": 412.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你们商店的鸡蛋太贵了吧？",
+          "pinyin": "Nǐmen shāngdiàn de jīdàn tài guì le ba?"
+         },
+         {
+          "zh": "这还贵呀，您去超市看看，那里的鸡蛋比我这儿贵多了。",
+          "pinyin": "Zhè hái guì ya, nín qù chāoshì kànkan, nàli de jīdàn bǐ wǒ zhèr guì duō le."
+         }
+        ],
+        "questionZh": "女的觉得哪儿的鸡蛋贵？",
+        "questionPinyin": "Nǚ de juéde nǎr de jīdàn guì?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "超市",
+          "pinyin": "chāoshì",
+          "vi": "siêu thị"
+         },
+         {
+          "id": "2",
+          "zh": "饭店",
+          "pinyin": "fàndiàn",
+          "vi": "nhà hàng"
+         },
+         {
+          "id": "3",
+          "zh": "商店",
+          "pinyin": "shāngdiàn",
+          "vi": "cửa hàng"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Người nữ mở đầu chê trứng ở cửa hàng này đắt (“你们商店的鸡蛋太贵了吧”), nên đáp án là C 商店."
+       },
+       {
+        "id": "wb2-l12-p3-q9",
+        "no": 9,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 445.2,
+         "end": 469.4,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "今天是个大晴天，你要去打球吗？",
+          "pinyin": "Jīntiān shì gè dà qíngtiān, nǐ yào qù dǎ qiú ma?"
+         },
+         {
+          "zh": "是啊，你也一起来吧。",
+          "pinyin": "Shì a, nǐ yě yìqǐ lái ba."
+         },
+         {
+          "zh": "你们打球都比我打得好，我就不去了。",
+          "pinyin": "Nǐmen dǎ qiú dōu bǐ wǒ dǎ de hǎo, wǒ jiù bú qù le."
+         },
+         {
+          "zh": "没关系，走吧。",
+          "pinyin": "Méi guānxi, zǒu ba."
+         }
+        ],
+        "questionZh": "他们要去做什么？",
+        "questionPinyin": "Tāmen yào qù zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "跑步",
+          "pinyin": "pǎobù",
+          "vi": "chạy bộ"
+         },
+         {
+          "id": "2",
+          "zh": "踢球",
+          "pinyin": "tī qiú",
+          "vi": "đá bóng"
+         },
+         {
+          "id": "3",
+          "zh": "打球",
+          "pinyin": "dǎ qiú",
+          "vi": "chơi bóng"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Hội thoại rủ nhau đi chơi bóng trong ngày nắng đẹp (“你要去打球吗”), nên đáp án là C 打球."
+       },
+       {
+        "id": "wb2-l12-p3-q10",
+        "no": 10,
+        "audio": {
+         "trackId": "trk-wb2-l12-1",
+         "start": 508.4,
+         "end": 535.9,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "地铁站外面新开了一家奶茶店，今天下班我请你去那儿喝奶茶。",
+          "pinyin": "Dìtiězhàn wàimian xīn kāile yì jiā nǎichádiàn, jīntiān xiàbān wǒ qǐng nǐ qù nàr hē nǎichá."
+         },
+         {
+          "zh": "明天再去吧，我今天事情太多了。",
+          "pinyin": "Míngtiān zài qù ba, wǒ jīntiān shìqing tài duō le."
+         },
+         {
+          "zh": "有什么我可以帮你做的吗？",
+          "pinyin": "Yǒu shénme wǒ kěyǐ bāng nǐ zuò de ma?"
+         },
+         {
+          "zh": "你帮我给李先生送个东西吧。",
+          "pinyin": "Nǐ bāng wǒ gěi Lǐ xiānsheng sòng gè dōngxi ba."
+         }
+        ],
+        "questionZh": "女的让男的去做什么？",
+        "questionPinyin": "Nǚ de ràng nán de qù zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "坐地铁",
+          "pinyin": "zuò dìtiě",
+          "vi": "đi tàu điện ngầm"
+         },
+         {
+          "id": "2",
+          "zh": "喝奶茶",
+          "pinyin": "hē nǎichá",
+          "vi": "uống trà sữa"
+         },
+         {
+          "id": "3",
+          "zh": "送东西",
+          "pinyin": "sòng dōngxi",
+          "vi": "gửi/đưa đồ"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Người nữ nhờ người nam gửi đồ cho ông Lý (“你帮我给李先生送个东西吧”), nên đáp án là C 送东西."
+       }
+      ]
+     }
+    ]
+   },
+   "wbReading": {
+    "titleZh": "阅读",
+    "titleEn": "Reading",
+    "titleVi": "Đọc",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 12 — 模拟测练 · 二、阅读， trang in 116–119.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần đọc giữ nguyên bố cục sách in: câu, đoạn và lựa chọn đề in kèm pinyin như bản gốc.",
+    "parts": [
+     {
+      "id": "wb2-l12-r1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第11—13题：选择与句子最匹配的图片。",
+      "instructionVi": "Câu 11–13: Chọn hình phù hợp nhất với câu.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-12/wb-r1-lake.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-12/wb-r1-dog.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-12/wb-r1-driving.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-12/wb-r1-basketball.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "sentenceZh": "每个星期六，我都去打篮球。",
+       "sentencePinyin": "Měi gè Xīngqīliù, wǒ dōu qù dǎ lánqiú.",
+       "sentenceEn": "I go to play basketball every Saturday.",
+       "answer": "D",
+       "id": "wb2-l12-r1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-r1-q11",
+        "no": 11,
+        "sentenceZh": "你看，小狗跑得比他还快。",
+        "sentencePinyin": "Nǐ kàn, xiǎogǒu pǎo de bǐ tā hái kuài.",
+        "answer": "B",
+        "explainVi": "Câu nói chú chó chạy còn nhanh hơn anh ấy (“小狗跑得比他还快”), khớp hình B (chó chạy cùng người)."
+       },
+       {
+        "id": "wb2-l12-r1-q12",
+        "no": 12,
+        "sentenceZh": "他正开着车呢，你一会儿再打来吧。",
+        "sentencePinyin": "Tā zhèng kāizhe chē ne, nǐ yíhuìr zài dǎ lái ba.",
+        "answer": "C",
+        "explainVi": "Câu nói anh ấy đang lái xe (“他正开着车呢”), khớp hình C (lái xe)."
+       },
+       {
+        "id": "wb2-l12-r1-q13",
+        "no": 13,
+        "sentenceZh": "上午还是个大晴天，现在天就阴了。",
+        "sentencePinyin": "Shàngwǔ háishi gè dà qíngtiān, xiànzài tiān jiù yīn le.",
+        "answer": "A",
+        "explainVi": "Câu nói buổi sáng trời nắng đẹp, bây giờ trời âm u rồi (“现在天就阴了”), khớp hình A (hồ nước trời âm u)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l12-r2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第14—17题：选词填空。",
+      "instructionVi": "Câu 14–17: Chọn từ trong khung điền vào chỗ trống; mỗi từ chỉ dùng một lần.",
+      "kind": "word-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "晴",
+        "pinyin": "qíng"
+       },
+       {
+        "id": "B",
+        "zh": "地铁",
+        "pinyin": "dìtiě"
+       },
+       {
+        "id": "C",
+        "zh": "楼",
+        "pinyin": "lóu"
+       },
+       {
+        "id": "D",
+        "zh": "从小",
+        "pinyin": "cóngxiǎo"
+       },
+       {
+        "id": "E",
+        "zh": "完",
+        "pinyin": "wán"
+       }
+      ],
+      "example": {
+       "id": "wb2-l12-r2-ex",
+       "lines": [
+        {
+         "zh": "题太多了，所以我没做（　）。",
+         "pinyin": "Tí tài duō le, suǒyǐ wǒ méi zuò ( )."
+        }
+       ],
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-r2-q14",
+        "no": 14,
+        "lines": [
+         {
+          "zh": "我家就在电影院后面那个（　）里。",
+          "pinyin": "Wǒ jiā jiù zài diànyǐngyuàn hòumian nàge ( ) li."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "“电影院后面那个楼里” — trong tòa nhà phía sau rạp chiếu phim; đáp án C 楼."
+       },
+       {
+        "id": "wb2-l12-r2-q15",
+        "no": 15,
+        "lines": [
+         {
+          "zh": "他（　）就爱吃肉，不爱吃菜。",
+          "pinyin": "Tā ( ) jiù ài chī ròu, bú ài chī cài."
+         }
+        ],
+        "answer": "D",
+        "explainVi": "“他从小就爱吃肉” — anh ấy từ nhỏ đã thích ăn thịt; đáp án D 从小."
+       },
+       {
+        "id": "wb2-l12-r2-q16",
+        "no": 16,
+        "lines": [
+         {
+          "zh": "女：你每天怎么上下班？",
+          "pinyin": "Nǚ: Nǐ měi tiān zěnme shàng-xiàbān?"
+         },
+         {
+          "zh": "男：我每天都坐（　）上下班。",
+          "pinyin": "Nán: Wǒ měi tiān dōu zuò ( ) shàng-xiàbān."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "“坐地铁上下班” — đi tàu điện ngầm đi làm và về; đáp án B 地铁."
+       },
+       {
+        "id": "wb2-l12-r2-q17",
+        "no": 17,
+        "lines": [
+         {
+          "zh": "男：下午我们做什么？",
+          "pinyin": "Nán: Xiàwǔ wǒmen zuò shénme?"
+         },
+         {
+          "zh": "女：外面天气好，是个（　）天，我们去踢球吧。",
+          "pinyin": "Nǚ: Wàimian tiānqì hǎo, shì gè ( ) tiān, wǒmen qù tī qiú ba."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "“是个晴天” — trời nắng, chúng mình đi đá bóng; đáp án A 晴."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l12-r3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第18—21题：匹配句子。",
+      "instructionVi": "Câu 18–21: Chọn câu trả lời trong khung phù hợp với mỗi câu hỏi/câu nói.",
+      "kind": "match-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "我觉得比昨天好多了。",
+        "pinyin": "Wǒ juéde bǐ zuótiān hǎo duō le."
+       },
+       {
+        "id": "B",
+        "zh": "不太远，坐三站地铁就到了。",
+        "pinyin": "Bú tài yuǎn, zuò sān zhàn dìtiě jiù dào le."
+       },
+       {
+        "id": "C",
+        "zh": "我喜欢游泳，每个星期天都跟爸爸去游泳。",
+        "pinyin": "Wǒ xǐhuan yóuyǒng, měi gè Xīngqītiān dōu gēn bàba qù yóuyǒng."
+       },
+       {
+        "id": "D",
+        "zh": "我觉得红色的比黑色的好看多了。",
+        "pinyin": "Wǒ juéde hóngsè de bǐ hēisè de hǎokàn duō le."
+       },
+       {
+        "id": "E",
+        "zh": "他出去了，一会儿就回来。",
+        "pinyin": "Tā chūqù le, yíhuìr jiù huílái."
+       }
+      ],
+      "example": {
+       "id": "wb2-l12-r3-ex",
+       "zh": "请问李老师在吗？",
+       "pinyin": "Qǐngwèn Lǐ lǎoshī zài ma?",
+       "en": "Excuse me, is Mr. Li here?",
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-r3-q18",
+        "no": 18,
+        "zh": "你家离学校远不远？",
+        "pinyin": "Nǐ jiā lí xuéxiào yuǎn bu yuǎn?",
+        "answer": "B",
+        "explainVi": "Hỏi nhà cách trường xa không, trả lời không xa lắm, đi tàu điện ngầm ba ga là tới (“坐三站地铁就到了”); đáp án B."
+       },
+       {
+        "id": "wb2-l12-r3-q19",
+        "no": 19,
+        "zh": "你小时候有什么爱好？",
+        "pinyin": "Nǐ xiǎoshíhou yǒu shénme àihào?",
+        "answer": "C",
+        "explainVi": "Hỏi hồi nhỏ có sở thích gì, trả lời thích bơi, mỗi Chủ nhật đều đi bơi cùng bố; đáp án C."
+       },
+       {
+        "id": "wb2-l12-r3-q20",
+        "no": 20,
+        "zh": "你今天身体好一些了吗？",
+        "pinyin": "Nǐ jīntiān shēntǐ hǎo yìxiē le ma?",
+        "answer": "A",
+        "explainVi": "Hỏi hôm nay sức khỏe đỡ hơn chưa, trả lời thấy tốt hơn hôm qua nhiều (“比昨天好多了”); đáp án A."
+       },
+       {
+        "id": "wb2-l12-r3-q21",
+        "no": 21,
+        "zh": "这两个杯子哪个好看？",
+        "pinyin": "Zhè liǎng gè bēizi nǎge hǎokàn?",
+        "answer": "D",
+        "explainVi": "Hỏi hai cái cốc cái nào đẹp, trả lời cái màu đỏ đẹp hơn cái màu đen nhiều (“红色的比黑色的好看多了”); đáp án D."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l12-r4",
+      "no": 4,
+      "titleZh": "第四部分",
+      "titleEn": "Part IV",
+      "instructionZh": "第22—24题：选择正确答案。",
+      "instructionVi": "Câu 22–24: Đọc đoạn ngắn rồi chọn đáp án đúng.",
+      "kind": "passage-choice",
+      "example": {
+       "passageZh": "我爱跳舞，但跳得不太好。",
+       "passagePinyin": "Wǒ ài tiàowǔ, dàn tiào de bú tài hǎo.",
+       "passageEn": "I love dancing, but I’m not good at it.",
+       "questionZh": "他：",
+       "questionPinyin": "Tā:",
+       "questionEn": "He:",
+       "options": [
+        {
+         "id": "A",
+         "zh": "下课了",
+         "pinyin": "xiàkè le",
+         "en": "finished class",
+         "vi": "đã tan học"
+        },
+        {
+         "id": "B",
+         "zh": "喜欢跳舞",
+         "pinyin": "xǐhuan tiàowǔ",
+         "en": "likes dancing",
+         "vi": "thích nhảy múa"
+        },
+        {
+         "id": "C",
+         "zh": "是小学生",
+         "pinyin": "shì xiǎoxuéshēng",
+         "en": "is a primary school student",
+         "vi": "là học sinh tiểu học"
+        }
+       ],
+       "answer": "B",
+       "id": "wb2-l12-r4-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-r4-q22",
+        "no": 22,
+        "passageZh": "我觉得一个人旅游比跟朋友一起旅游好得多。一个人旅游，玩累了，我就在酒店休息，读读书，看看电视，休息好再出去。",
+        "passagePinyin": "Wǒ juéde yí gè rén lǚyóu bǐ gēn péngyou yìqǐ lǚyóu hǎo de duō. Yí gè rén lǚyóu, wánlèi le, wǒ jiù zài jiǔdiàn xiūxi, dúdu shū, kànkan diànshì, xiūxi hǎo zài chūqù.",
+        "questionZh": "他为什么喜欢一个人旅游？",
+        "questionPinyin": "Tā wèi shénme xǐhuan yí gè rén lǚyóu?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "不会累",
+          "pinyin": "bú huì lèi",
+          "vi": "sẽ không mệt"
+         },
+         {
+          "id": "2",
+          "zh": "有更多时间",
+          "pinyin": "yǒu gèng duō shíjiān",
+          "vi": "có nhiều thời gian hơn"
+         },
+         {
+          "id": "3",
+          "zh": "能做想做的事",
+          "pinyin": "néng zuò xiǎng zuò de shì",
+          "vi": "làm được việc mình muốn làm"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nhấn sự tự do lịch trình khi du lịch một mình: mệt thì nghỉ ở khách sạn, đọc sách, xem tivi, nghỉ xong lại đi tiếp — làm được việc mình muốn, nên đáp án C 能做想做的事. A 不会累 bị chính đoạn văn phủ định (có lúc chơi mệt), B 有更多时间 không được đoạn văn nêu."
+       },
+       {
+        "id": "wb2-l12-r4-q23",
+        "no": 23,
+        "passageZh": "我经常走路去上学。但是今天是阴天，电视上说会下雨，所以我就坐地铁去学校了。坐地铁比走路快多了，我今天是第一个到教室的。",
+        "passagePinyin": "Wǒ jīngcháng zǒulù qù shàngxué. Dànshì jīntiān shì yīntiān, diànshì shang shuō huì xià yǔ, suǒyǐ wǒ jiù zuò dìtiě qù xuéxiào le. Zuò dìtiě bǐ zǒulù kuàiduō le, wǒ jīntiān shì dì-yī gè dào jiàoshì de.",
+        "questionZh": "他今天为什么很早就到学校了？",
+        "questionPinyin": "Tā jīntiān wèi shénme hěn zǎo jiù dào xuéxiào le?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "地铁很快",
+          "pinyin": "dìtiě hěn kuài",
+          "vi": "tàu điện ngầm rất nhanh"
+         },
+         {
+          "id": "2",
+          "zh": "今天没下雨",
+          "pinyin": "jīntiān méi xià yǔ",
+          "vi": "hôm nay không mưa"
+         },
+         {
+          "id": "3",
+          "zh": "他走路很快",
+          "pinyin": "tā zǒulù hěn kuài",
+          "vi": "anh ấy đi bộ rất nhanh"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Đoạn văn nói đi tàu điện ngầm nhanh hơn đi bộ nhiều (“坐地铁比走路快多了”) nên đến lớp đầu tiên; đáp án A 地铁很快."
+       },
+       {
+        "id": "wb2-l12-r4-q24",
+        "no": 24,
+        "passageZh": "我从小个子就高。上小学时，我就坐在教室最后面。到了中学，我还是比同学们高得多，所以老师就让我学习打篮球。",
+        "passagePinyin": "Wǒ cóngxiǎo gèzi jiù gāo. Shàng xiǎoxué shí, wǒ jiù zuò zài jiàoshì zuì hòumian. Dàole zhōngxué, wǒ háishi bǐ tóngxuémen gāo de duō, suǒyǐ lǎoshī jiù ràng wǒ xuéxí dǎ lánqiú.",
+        "questionZh": "老师为什么让他学习打篮球？",
+        "questionPinyin": "Lǎoshī wèi shénme ràng tā xuéxí dǎ lánqiú?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "他爱打球",
+          "pinyin": "tā ài dǎ qiú",
+          "vi": "anh ấy thích chơi bóng"
+         },
+         {
+          "id": "2",
+          "zh": "他学习好",
+          "pinyin": "tā xuéxí hǎo",
+          "vi": "anh ấy học giỏi"
+         },
+         {
+          "id": "3",
+          "zh": "他个子很高",
+          "pinyin": "tā gèzi hěn gāo",
+          "vi": "anh ấy rất cao"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nói anh ấy từ nhỏ đã cao, lên trung học vẫn cao hơn các bạn nhiều nên thầy cho học bóng rổ; đáp án C 他个子很高."
+       }
+      ]
+     }
+    ]
+   },
+   "wbWriting": {
+    "titleZh": "书写",
+    "titleEn": "Writing",
+    "titleVi": "Viết",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 12 — 模拟测练 · 三、书写， trang in 120.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần viết giữ nguyên bố cục sách in: Phần I chọn bộ phận còn thiếu để ghép chữ, Phần II gõ chữ Hán theo pinyin.",
+    "parts": [
+     {
+      "id": "wb2-l12-w1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第25—27题：根据部件组字。",
+      "instructionVi": "Câu 25–27: Chọn bộ phận còn thiếu để ghép thành chữ đúng trong ô chữ.",
+      "kind": "component-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "阝"
+       },
+       {
+        "id": "B",
+        "zh": "日"
+       },
+       {
+        "id": "C",
+        "zh": "木"
+       },
+       {
+        "id": "D",
+        "zh": "十"
+       }
+      ],
+      "example": {
+       "chars": [
+        {
+         "pinyin": "shén",
+         "full": "什",
+         "shown": "亻",
+         "gap": true
+        },
+        {
+         "pinyin": "me",
+         "full": "么",
+         "shown": "么"
+        }
+       ],
+       "answer": "D",
+       "id": "wb2-l12-w1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-w1-q25",
+        "no": 25,
+        "chars": [
+         {
+          "pinyin": "yīn",
+          "full": "阴",
+          "shown": "月",
+          "gap": true
+         },
+         {
+          "pinyin": "tiān",
+          "full": "天",
+          "shown": "天"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "阴 ghép từ bộ Tả nhĩ bàng 阝 (bên trái) và 月 (bên phải); ô chữ 阴 đang hiện 月 nên bộ phận thiếu là 阝 — chọn A."
+       },
+       {
+        "id": "wb2-l12-w1-q26",
+        "no": 26,
+        "chars": [
+         {
+          "pinyin": "dà",
+          "full": "大",
+          "shown": "大"
+         },
+         {
+          "pinyin": "lóu",
+          "full": "楼",
+          "shown": "娄",
+          "gap": true
+         }
+        ],
+        "answer": "C",
+        "explainVi": "楼 ghép từ bộ Mộc 木 (bên trái) và 娄 (bên phải); ô chữ 楼 đang hiện 娄 nên bộ phận thiếu là 木 — chọn C."
+       },
+       {
+        "id": "wb2-l12-w1-q27",
+        "no": 27,
+        "chars": [
+         {
+          "pinyin": "xiǎo",
+          "full": "小",
+          "shown": "小"
+         },
+         {
+          "pinyin": "shí",
+          "full": "时",
+          "shown": "寸",
+          "gap": true
+         },
+         {
+          "pinyin": "hou",
+          "full": "候",
+          "shown": "候"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "时 ghép từ bộ Nhật 日 (bên trái) và 寸 (bên phải); ô chữ 时 đang hiện 寸 nên bộ phận thiếu là 日 — chọn B."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l12-w2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第28—30题：根据拼音写汉字。",
+      "instructionVi": "Câu 28–30: Gõ chữ Hán theo pinyin in trên chỗ trống.",
+      "kind": "pinyin-write",
+      "example": {
+       "stemZh": "你想喝茶还（　）喝咖啡？",
+       "stemPinyin": "Nǐ xiǎng hē chá hái (shì) hē kāfēi?",
+       "stemEn": "Would you like tea or coffee?",
+       "blankPinyin": "shì",
+       "answerZh": "是",
+       "id": "wb2-l12-w2-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l12-w2-q28",
+        "no": 28,
+        "stemZh": "我（　）小就经常来这里玩。",
+        "stemPinyin": "Wǒ (cóng) xiǎo jiù jīngcháng lái zhèli wán.",
+        "blankPinyin": "cóng",
+        "answerZh": "从",
+        "explainVi": "Chỗ trống có pinyin “cóng”, đứng trước 小 tạo thành 从小 (từ nhỏ); đáp án 从."
+       },
+       {
+        "id": "wb2-l12-w2-q29",
+        "no": 29,
+        "stemZh": "坐（　）铁比坐公交车快多了。",
+        "stemPinyin": "Zuò (dì)tiě bǐ zuò gōngjiāochē kuàiduō le.",
+        "blankPinyin": "dì",
+        "answerZh": "地",
+        "explainVi": "Chỗ trống có pinyin “dì”, đứng trước 铁 tạo thành 地铁 (tàu điện ngầm); đáp án 地."
+       },
+       {
+        "id": "wb2-l12-w2-q30",
+        "no": 30,
+        "stemZh": "小李个子（　）高啊！",
+        "stemPinyin": "Xiǎo Lǐ gèzi (hǎo) gāo a!",
+        "blankPinyin": "hǎo",
+        "answerZh": "好",
+        "explainVi": "Chỗ trống có pinyin “hǎo”, là phó từ mức độ “rất” trong “个子好高啊”; đáp án 好."
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "writingSets": [
@@ -99203,6 +104811,138 @@
        "pdfPage": 11,
        "printedPage": 11,
        "section": "疼"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing-hsk2-l12",
+   "lessonId": "hsk2-l12",
+   "titleVi": "Luyện viết Bài 12 · 铁 / 钱 / 阴 / 院",
+   "introVi": "Bốn chữ của Bài 12 theo đúng thứ tự sách luyện viết chữ Hán HSK 2 (trang 12): mỗi chữ đi từ nhận diện nét, xem thứ tự nét, viết theo hướng dẫn, tự viết, đối chiếu, rồi ghi vào vở giấy. Hai bộ của bài — Kim tự bàng 钅 và Tả nhĩ bàng 阝 — cũng là điểm Hán tự nền tảng trong Workbook tr.111.",
+   "sourceRefs": [
+    {
+     "sourceId": "src-hsk2-writing-pdf",
+     "pdfPage": 12,
+     "printedPage": 12,
+     "section": "Sách viết tr.12 (trang ảnh thứ 12)"
+    }
+   ],
+   "chars": [
+    {
+     "id": "w-h2l12-tie",
+     "char": "铁",
+     "pinyin": "tiě",
+     "hanViet": "THIẾT",
+     "meaningVi": "sắt",
+     "strokeCount": 10,
+     "radical": "钅",
+     "radicalNameVi": "Kim tự bàng",
+     "word": {
+      "zh": "地铁",
+      "pinyin": "dìtiě",
+      "vi": "tàu điện ngầm"
+     },
+     "sentence": {
+      "zh": "坐地铁比坐公交车快多了。",
+      "pinyin": "Zuò dìtiě bǐ zuò gōngjiāochē kuàiduō le.",
+      "vi": "Đi tàu điện ngầm nhanh hơn đi xe buýt nhiều."
+     },
+     "tipVi": "铁 = 钅（5 nét bên trái) + 失 (5 nét bên phải). Bộ Kim 钅 liên quan đến kim loại — tàu điện ngầm chạy trên đường sắt.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 12,
+       "printedPage": 12,
+       "section": "铁"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l12-qian",
+     "char": "钱",
+     "pinyin": "qián",
+     "hanViet": "TIỀN",
+     "meaningVi": "tiền",
+     "strokeCount": 10,
+     "radical": "钅",
+     "radicalNameVi": "Kim tự bàng",
+     "word": {
+      "zh": "我的钱",
+      "pinyin": "wǒ de qián",
+      "vi": "tiền của tôi"
+     },
+     "sentence": {
+      "zh": "我的钱都花完了。",
+      "pinyin": "Wǒ de qián dōu huāwán le.",
+      "vi": "Tiền của tôi tiêu hết rồi."
+     },
+     "tipVi": "钱 = 钅（5 nét bên trái) + 戋 (5 nét bên phải). Cùng bộ Kim tự bàng với 铁 — tiền xưa đúc bằng kim loại.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 12,
+       "printedPage": 12,
+       "section": "钱"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l12-yin",
+     "char": "阴",
+     "pinyin": "yīn",
+     "hanViet": "ÂM",
+     "meaningVi": "âm u; nhiều mây",
+     "strokeCount": 6,
+     "radical": "阝",
+     "radicalNameVi": "Tả nhĩ bàng",
+     "word": {
+      "zh": "阴天",
+      "pinyin": "yīntiān",
+      "vi": "trời âm u"
+     },
+     "sentence": {
+      "zh": "今天是阴天，天气比昨天舒服得多。",
+      "pinyin": "Jīntiān shì yīntiān, tiānqì bǐ zuótiān shūfu de duō.",
+      "vi": "Hôm nay trời âm u, thời tiết dễ chịu hơn hôm qua nhiều."
+     },
+     "tipVi": "阴 = 阝（2 nét bên trái) + 月 (4 nét bên phải). Bộ Tả nhĩ bàng 阝 viết trước: ngang gập móc rồi nét sổ.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 12,
+       "printedPage": 12,
+       "section": "阴"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l12-yuan",
+     "char": "院",
+     "pinyin": "yuàn",
+     "hanViet": "VIỆN",
+     "meaningVi": "viện; sân",
+     "strokeCount": 9,
+     "radical": "阝",
+     "radicalNameVi": "Tả nhĩ bàng",
+     "word": {
+      "zh": "医院",
+      "pinyin": "yīyuàn",
+      "vi": "bệnh viện"
+     },
+     "sentence": {
+      "zh": "那家医院最近。",
+      "pinyin": "Nà jiā yīyuàn zuì jìn.",
+      "vi": "Bệnh viện kia gần nhất."
+     },
+     "tipVi": "院 = 阝（2 nét bên trái) + 完 (7 nét bên phải). Cùng bộ Tả nhĩ bàng với 阴.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 12,
+       "printedPage": 12,
+       "section": "院"
       }
      ]
     }

@@ -2,7 +2,7 @@
 // Device TTS only; never presented as publisher recordings or verified audio.
 // A lesson is enabled only after its own content QA (user-approved sample:
 // HSK 2 Lesson 1, PR #112–#115; rollout one lesson per round, D31).
-export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10', 'hsk2-l11',
+export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10', 'hsk2-l11', 'hsk2-l12',
  'hsk1-l01', 'hsk1-l02', 'hsk1-l03', 'hsk1-l04', 'hsk1-l05', 'hsk1-l06', 'hsk1-l07', 'hsk1-l08',
  'hsk1-l09', 'hsk1-l10', 'hsk1-l11', 'hsk1-l12', 'hsk1-l13', 'hsk1-l14', 'hsk1-l15'];
 export const REVIEW_LESSON = REVIEW_LESSONS[0];
@@ -198,6 +198,17 @@ export const REVIEW_WORD_SEGMENTS = {
  'h2l11-w11': {start: 7.93, end: 10.14},
  'h2l11-w12': {start: 10.16, end: 11.95},
  'h2l11-w13': {start: 0.38, end: 2.86},
+ 'h2l12-w01': {start: 0.38, end: 2.89},
+ 'h2l12-w02': {start: 3.29, end: 5.44},
+ 'h2l12-w03': {start: 5.73, end: 7.62},
+ 'h2l12-w04': {start: 0.32, end: 3.08},
+ 'h2l12-w05': {start: 3.39, end: 5.23},
+ 'h2l12-w06': {start: 0.36, end: 3.49},
+ 'h2l12-w07': {start: 3.54, end: 6.52},
+ 'h2l12-w08': {start: 6.72, end: 8.79},
+ 'h2l12-w09': {start: 0.29, end: 2.18},
+ 'h2l12-w10': {start: 2.37, end: 5.15},
+ 'h2l12-w11': {start: 5.39, end: 7.4},
  // D35 (Hoa, 2026-11-08): HSK 1 rollout — same double-reading span
  // method as D34, derived per track from RMS speech regions plus
  // per-region crop-ASR verification; entries carry their trackId so
@@ -620,6 +631,10 @@ export const REVIEW_PATTERN_SPEECH = {
  'kp-hsk2-l11-zui': 'Mẫu câu: đặt phó từ chỉ mức độ nhất ngay trước tính từ hoặc động từ chỉ tâm lý, chẳng hạn thích, yêu, nhớ. Phó từ này cho biết tính chất vượt mọi người hoặc vật cùng loại, và luôn đứng trước tính từ chứ không đứng sau.',
  'kp-hsk2-l11-tip-meishenmeshi': 'Mẹo ngữ cảnh: cụm có nghĩa là không có việc gì quan trọng dùng để trả lời xã giao khi người kia đang bận, cho biết việc mình tìm không gấp.',
  'kp-hsk2-l11-tip-kai': 'Mẹo ngữ cảnh: chữ khai trong câu bác sĩ kê thuốc mang nghĩa kê hoặc viết đơn thuốc, không mang nghĩa mở như khi nói mở cửa.',
+ 'kp-hsk2-l12-bi4': 'Mẫu câu: nêu sự vật thứ nhất, tiếp theo là chữ có nghĩa là so với, rồi sự vật thứ hai, tính từ, và cuối cùng là cụm có nghĩa là hơn nhiều. Mẫu này cho biết chênh lệch giữa hai sự vật rất lớn, và không thêm từ chỉ mức độ rất ngay trước tính từ.',
+ 'kp-hsk2-l12-bi5': 'Mẫu câu: khi động từ đi kèm bổ ngữ trạng thái, chữ có nghĩa là so với đặt trước động từ hay sau động từ và trợ từ bổ ngữ đều đúng. Mẫu này so sánh cách thức hoặc mức độ của hành động, như ai chạy nhanh hơn, ai ngủ muộn hơn.',
+ 'kp-hsk2-l12-bi6': 'Mẫu câu: nếu động từ vừa có tân ngữ vừa có bổ ngữ trạng thái, hãy đưa tân ngữ lên đầu câu hoặc lặp lại động từ. Với từ ly hợp như chạy bộ, bắt buộc lặp yếu tố động từ rồi mới đến trợ từ bổ ngữ và phần so sánh.',
+ 'kp-hsk2-l12-tip-daqingtian': 'Mẹo ngữ cảnh: cụm chỉ ngày nắng đẹp có nghĩa là thời tiết rất quang đãng; chữ đầu tiên trong cụm không mang nghĩa to lớn mà nhấn mạnh trời nắng rõ, không mây.',
  // D35: HSK 1 grammar points, paraphrased from each point's verified
  // pattern, position and explanation in the lesson data.
  'kp-hsk1-l01-men': 'Mẫu câu: để nói về một nhóm người, thêm trợ từ chỉ số nhiều ngay sau đại từ hoặc danh từ chỉ người; trợ từ này không đứng một mình.',

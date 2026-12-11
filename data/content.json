@@ -3581,7 +3581,8 @@
     }
    ],
    "phrases": []
-  }
+  },
+  "summaryAudio": "audio/summary/hsk1-l01.mp3"
  },
  "editorialAudit": {
   "date": "2026-10-31",
@@ -6043,7 +6044,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l02.mp3"
   },
   {
    "lessonId": "hsk1-l03",
@@ -8878,7 +8880,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l03.mp3"
   },
   {
    "lessonId": "hsk1-l04",
@@ -12430,7 +12433,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l04.mp3"
   },
   {
    "lessonId": "hsk1-l05",
@@ -15869,7 +15873,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l05.mp3"
   },
   {
    "lessonId": "hsk1-l06",
@@ -19293,7 +19298,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l06.mp3"
   },
   {
    "lessonId": "hsk1-l07",
@@ -22515,7 +22521,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l07.mp3"
   },
   {
    "lessonId": "hsk1-l08",
@@ -26928,7 +26935,8 @@
       "noteVi": "Câu của Hội thoại 2 và ví dụ của điểm kiến thức 在."
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l08.mp3"
   },
   {
    "lessonId": "hsk1-l09",
@@ -29934,7 +29942,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l09.mp3"
   },
   {
    "lessonId": "hsk1-l10",
@@ -33040,7 +33049,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l10.mp3"
   },
   {
    "lessonId": "hsk1-l11",

@@ -45,7 +45,7 @@ test("guardrail builds lexicon from real content.json without mutating it", () =
   const l2 = buildLexicon(content);
   assert.equal(JSON.stringify(content), before);
   assert.ok(l2.words.length > 900, `words=${l2.words.length}`);
-  assert.equal(l2.grammar.length, 142); // +5 HSK2 Lesson 14 knowledge points
+  assert.equal(l2.grammar.length, 146); // +4 HSK2 Lesson 15 knowledge points
   assert.deepEqual(l2.levelsPresent, ["HSK 1", "HSK 2"]);
 });
 
@@ -338,9 +338,9 @@ test("worker sends the right thinkingConfig per model and surfaces Google status
 // ---------- Pedagogical Tutor Upgrade (2026-11-27) ----------
 test("lesson selector and multi-layer context extract current, 2 prev, and 1 next summary only", () => {
   const allLessons = listLessons(lex);
-  assert.equal(allLessons.length, 29); // +HSK2 Lesson 14
+  assert.equal(allLessons.length, 30); // +HSK2 Lesson 15
   assert.equal(listLessons(lex, "HSK 1").length, 15);
-  assert.equal(listLessons(lex, "HSK 2").length, 14);
+  assert.equal(listLessons(lex, "HSK 2").length, 15);
 
   const ctx = getLessonContext("hsk2-l03", lex);
   assert.ok(ctx);

@@ -8,7 +8,7 @@ const lessons = [content.pilot, ...content.additionalLessons];
 // ---- Data: Han-Viet coverage + context-correct readings --------------------
 test('han-viet: all prep words carry a verified, context-checked reading', () => {
   const words = lessons.flatMap((c) => c.prepWords);
-  assert.equal(words.length, 532); // 520 through HSK2 Lesson 13 + 12 HSK2 Lesson 14 entries (2 + 4 + 3 + 3)
+  assert.equal(words.length, 544); // 532 through HSK2 Lesson 14 + 12 HSK2 Lesson 15 entries (1 + 5 + 1 proper noun + 3 + 2)
   for (const w of words) {
     assert.equal(w.hanVietStatus, 'verified-editorial', w.id);
     assert.ok(w.hanViet && w.hanViet === w.hanViet.toUpperCase(), w.id);
@@ -29,7 +29,7 @@ test('han-viet: all prep words carry a verified, context-checked reading', () =>
 
 test('exercise support data: every Chinese option has pinyin and Vietnamese meaning', () => {
   const options = lessons.flatMap((c) => c.exerciseSet.items.flatMap((i) => i.options.filter((o) => o.zh)));
-  assert.equal(options.length, 1824); // 1774 through HSK2 Lesson 13 + 50 HSK2 Lesson 14 (warm 4x4=16, fill 5x5=25, ext 3x3=9)
+  assert.equal(options.length, 1874); // 1824 through HSK2 Lesson 14 + 50 HSK2 Lesson 15 (warm 4x4=16, fill 5x5=25, ext 3x3=9)
   for (const o of options) { assert.ok(o.pinyin, o.zh); assert.ok(o.vi, o.zh); }
 });
 

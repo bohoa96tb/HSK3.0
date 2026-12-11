@@ -42,7 +42,7 @@ test('hsk2 catalogue: 15 lessons from the printed TOC, only lesson 1 open', () =
   assert.equal(stubs[11].publicationStatus, 'pilot-ready'); // lesson 12 opened in preview/hsk2-lesson-12
   assert.equal(stubs[12].publicationStatus, 'pilot-ready'); // lesson 13 opened in preview/hsk2-lesson-13
   assert.equal(stubs[13].publicationStatus, 'pilot-ready'); // lesson 14 opened in preview/hsk2-lesson-14
-  assert.ok(stubs.slice(14).every((l) => l.publicationStatus !== 'pilot-ready'));
+  assert.equal(stubs[14].publicationStatus, 'pilot-ready'); // lesson 15 opened in preview/hsk2-lesson-15 — HSK 2 complete
   assert.equal(content.lessons.filter((l) => l.level === 'HSK 1').length, 15);
 });
 
@@ -130,7 +130,7 @@ test('hsk2 lesson 1 intro shows the writing entry; writing pages render', async 
   assert.ok(entry.querySelector('a[href="#/writing/hsk2-l01"]'));
   await route('writing');
   assert.ok(document.body.textContent.includes('Luyện viết chữ Hán'));
-  assert.ok(document.body.textContent.includes('Phần viết đang biên soạn')); // lessons 2-15 honest state
+  assert.ok(!document.body.textContent.includes('Phần viết đang biên soạn')); // all 15 HSK2 writing sets done
   await route('writing/hsk2-l01');
   assert.equal($$('.char-card').length, 4);
   await route('writing/hsk2-l01/w-h2l1-jie');

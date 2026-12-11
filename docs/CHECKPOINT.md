@@ -529,3 +529,8 @@
 
 - TB in 121–129, WB in 131–140, viết 眼/睡/站 (11/13/10 nét), nghe ôn nhanh 38 / chi tiết 175, 30 hình WebP, contentVersion `20261211-hsk2-l14-wb`, test 447/447, validate OK. QA vòng 1 chưa đạt (đáp án Nghe Q1), sửa trong nhánh, vòng 2 đạt. Chưa summaryAudio (chờ Hoa duyệt kịch bản); mốc asr-draft.
 - nextTask: HSK 2 Bài 15 《我想再去一次中国》 trọn gói (TB in 130–138, WB in 141–150, viết 姐/姓/期/脑） theo D44 — bài cuối HSK 2.
+
+## 2026-12-11 — HSK 2 Bài 15 《我想再去一次中国》 trọn gói ĐÃ PHÁT HÀNH (D52) — HSK 2 HOÀN THÀNH 15/15
+
+- TB in 130–138, WB in 141–150, viết 姐/姓/期/脑 (8/8/12/10 nét), nghe ôn nhanh 22 / chi tiết 139, 26 hình WebP, contentVersion `20261211-hsk2-l15-wb`, test 458/458, validate OK. QA vòng 1 chưa đạt (đáp án Nghe Q7 + số áo), sửa trong nhánh, vòng 2 đạt. Chưa summaryAudio (chờ Hoa duyệt kịch bản); mốc asr-draft.
+- nextTask: chờ Hoa chỉ đạo — đề thi thử cuối sách HSK 2, Audio Summary Bài 11–15, hoặc HSK 3.

@@ -36180,7 +36180,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l11.mp3"
   },
   {
    "lessonId": "hsk1-l12",
@@ -39557,7 +39558,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l12.mp3"
   },
   {
    "lessonId": "hsk1-l13",
@@ -42785,7 +42787,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l13.mp3"
   },
   {
    "lessonId": "hsk1-l14",
@@ -46280,7 +46283,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l14.mp3"
   },
   {
    "lessonId": "hsk1-l15",
@@ -49588,7 +49592,8 @@
      }
     ],
     "phrases": []
-   }
+   },
+   "summaryAudio": "audio/summary/hsk1-l15.mp3"
   },
   {
    "lessonId": "hsk2-l01",
@@ -97693,7 +97698,8 @@
       ]
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk2-l11.mp3"
   },
   {
    "lessonId": "hsk2-l12",
@@ -103295,7 +103301,8 @@
       ]
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk2-l12.mp3"
   },
   {
    "lessonId": "hsk2-l13",
@@ -107556,7 +107563,8 @@
       ]
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk2-l13.mp3"
   },
   {
    "lessonId": "hsk2-l14",
@@ -111773,7 +111781,8 @@
       ]
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk2-l14.mp3"
   },
   {
    "lessonId": "hsk2-l15",
@@ -116014,7 +116023,8 @@
       ]
      }
     ]
-   }
+   },
+   "summaryAudio": "audio/summary/hsk2-l15.mp3"
   }
  ],
  "writingSets": [

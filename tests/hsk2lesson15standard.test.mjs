@@ -55,7 +55,7 @@ test('hsk2 lesson 15 build: 26 sentences, 12 words in 4 groups, 8 textbook track
     assert.equal(s.transcriptStatus, 'print-verified', s.id);
   }
   // summary audio is intentionally not part of this round (script approval pending)
-  assert.equal('summaryAudio' in l15, false);
+  assert.equal(l15.summaryAudio, 'audio/summary/hsk2-l15.mp3');
 });
 
 test('hsk2 lesson 15 build: 3 grammar points + character foundation + D27 summary', () => {
@@ -182,7 +182,7 @@ test('hsk2 lesson 15 UI: intro, summary (no summary audio), writing view', async
   assert.ok(entry.textContent.includes('姐'));
   assert.ok(entry.querySelector('a[href="#/writing/hsk2-l15"]'));
   await route('lesson/hsk2-l15/summary');
-  assert.equal($('[data-summary-audio]'), null, 'no summary audio card this round');
+  assert.equal($('[data-summary-audio]')?.getAttribute('src'), 'audio/summary/hsk2-l15.mp3', 'summary audio card rendered');
   assert.ok(document.body.textContent.includes('Tổng kết bài'));
   assert.ok(document.body.textContent.includes('Bổ ngữ động lượng'));
   await route('writing/hsk2-l15');

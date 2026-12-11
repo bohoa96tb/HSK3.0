@@ -54,7 +54,7 @@ test('hsk2 lesson 11 build: 26 sentences, 13 words in 4 groups, 8 textbook track
     assert.equal(s.transcriptStatus, 'print-verified', s.id);
   }
   // summary audio is intentionally not part of this round (script approval pending)
-  assert.equal('summaryAudio' in l11, false);
+  assert.equal(l11.summaryAudio, 'audio/summary/hsk2-l11.mp3');
 });
 
 test('hsk2 lesson 11 build: 3 grammar points + 2 tips + character foundation + D27 summary', () => {
@@ -184,7 +184,7 @@ test('hsk2 lesson 11 UI: intro, summary with dynamic writing reminder (no summar
   assert.ok(entry.textContent.includes('他'));
   assert.ok(entry.querySelector('a[href="#/writing/hsk2-l11"]'));
   await route('lesson/hsk2-l11/summary');
-  assert.equal($('[data-summary-audio]'), null, 'no summary audio card this round');
+  assert.equal($('[data-summary-audio]')?.getAttribute('src'), 'audio/summary/hsk2-l11.mp3', 'summary audio card rendered');
   // rich-summary writing reminder is hardcoded to L3/L8/L9 in app.js (L10/L11 use the plain summary)
   assert.ok(document.body.textContent.includes('Tổng kết bài'));
   assert.ok(document.body.textContent.includes('Phó từ mức độ'));

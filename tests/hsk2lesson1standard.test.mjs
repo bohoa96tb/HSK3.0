@@ -40,7 +40,8 @@ test('hsk2 catalogue: 15 lessons from the printed TOC, only lesson 1 open', () =
   assert.equal(stubs[9].publicationStatus, 'pilot-ready'); // lesson 10 opened in preview/hsk2-bai-10
   assert.equal(stubs[10].publicationStatus, 'pilot-ready'); // lesson 11 opened in preview/hsk2-lesson-11
   assert.equal(stubs[11].publicationStatus, 'pilot-ready'); // lesson 12 opened in preview/hsk2-lesson-12
-  assert.ok(stubs.slice(12).every((l) => l.publicationStatus !== 'pilot-ready'));
+  assert.equal(stubs[12].publicationStatus, 'pilot-ready'); // lesson 13 opened in preview/hsk2-lesson-13
+  assert.ok(stubs.slice(13).every((l) => l.publicationStatus !== 'pilot-ready'));
   assert.equal(content.lessons.filter((l) => l.level === 'HSK 1').length, 15);
 });
 

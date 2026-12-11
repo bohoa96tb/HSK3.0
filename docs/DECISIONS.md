@@ -459,3 +459,8 @@ Hoa kiểm trên điện thoại và KHÔNG nghiệm thu: (1) ô chép hiện s�
 
 - Bài 12 trọn gói theo D44: TB in 102–111 + WB in 111–120 + viết 铁/钱/阴/院 + nghe ôn 33/174. 24 câu, 11 từ (3/2/3/3), KP 比较句（4)(5)(6) + mẹo 大晴天 + foundation 金字旁/左耳旁. contentVersion `20261211-hsk2-l12-wb`. Chưa summaryAudio.
 - QA phán quyết: thời tiết Đoạn 2 = B 阴 (hiện tại tuyết đã ngừng); Workbook Q22 = C 能做想做的事. Hai hình đáp án trời âm u vẽ lại mây xám dày sau QA M2. Mốc asr-draft; chưa nghe bằng tai/thiết bị thật.
+
+## D50 — 2026-12-11 · HSK 2 Bài 13 《我们爱上中文课》 trọn gói
+
+- Bài 13 trọn gói theo D44: TB in 112–120 + WB in 121–130 + viết 都/那/教 + nghe ôn 39/199. 24 câu, 13 từ (4/4/3/2), KP 双宾语句（2)/比较句（7)(8) + mẹo 咖啡杯 + foundation 右耳旁/反文旁. contentVersion `20261211-hsk2-l13-wb`. Chưa summaryAudio.
+- QA phán quyết: Nghe Q5 = B (hình in là biển nhà vệ sinh trong tòa nhà — hình vẽ lại bổ sung biển pictogram); Viết I 25C/26B/27A đúng bộ thủ in; word2/sentence2 của 教 giữ dữ liệu phụ không hiển thị (backlog UI). Hình wb-q2-brothers vẽ lại em cao hơn anh. Mốc asr-draft; chưa nghe bằng tai/thiết bị thật.

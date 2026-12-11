@@ -469,3 +469,9 @@ Hoa kiểm trên điện thoại và KHÔNG nghiệm thu: (1) ô chép hiện s�
 
 - Bài 14 trọn gói theo D44: TB in 121–129 + WB in 131–140 + viết 眼/睡/站 + nghe ôn 38/175. 23 câu, 12 từ (2/4/3/3), KP 存现句（2)/程度副词“多”/复合趋向补语 + mẹo 喜欢上 + foundation 目字旁/立字旁. contentVersion `20261211-hsk2-l14-wb`. Chưa summaryAudio.
 - QA vòng 1 CHƯA ĐẠT: Workbook Nghe Q1 đáp án đúng bản in là B (ba học sinh chạy trong hành lang — đã ra khỏi lớp), không phải C (bước vào lớp); hình đáp án vẽ lại trẻ đang chạy; Hán–Việt 眼睛 = NHÃN TINH. Sửa trong nhánh, vòng 2 ĐẠT. Mốc asr-draft; chưa nghe bằng tai/thiết bị thật.
+
+## D52 — 2026-12-11 · HSK 2 Bài 15 《我想再去一次中国》 trọn gói — HOÀN THÀNH HSK 2 (15/15)
+
+- Bài 15 trọn gói theo D44: TB in 130–138 + WB in 141–150 + viết 姐/姓/期/脑 + nghe ôn 22/139. 26 câu, 11 từ + danh từ riêng 颐和园 (1/5/3/2), KP 动量补语（1)(2)/“有”字句（2) + foundation 女字旁/月字旁. contentVersion `20261211-hsk2-l15-wb`. Chưa summaryAudio.
+- QA vòng 1 CHƯA ĐẠT: Workbook Nghe Q7 đáp án đúng C 买门票 (pitch xác nhận người nữ bảo người nam mua vé); hình tâng bóng có số áo — vẽ lại áo trơn. Sửa trong nhánh, vòng 2 ĐẠT. Mốc asr-draft; chưa nghe bằng tai/thiết bị thật.
+- HSK 2 đủ 15/15 bài trọn gói (bài học + Workbook 30 + bộ viết + nghe ôn). Còn lại: đề thi thử cuối sách, Audio Summary Bài 11–15 chờ duyệt kịch bản.

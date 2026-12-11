@@ -32,6 +32,6 @@ test('listening comprehension items all carry a playable audio segment', () => {
       }
     }
   }
-  assert.equal(checked, 158); // 152 through HSK2 Lesson 13 + HSK2 Lesson 14's six (2 per text incl. 2 判断 of Text 4; 2 reading checks carry segments too but are not counted here)
-  assert.equal(totalChecks, 204); // 194 through HSK2 Lesson 13 + HSK2 Lesson 14's ten (8 listening + 2 reading of Text 4)
+  assert.equal(checked, 164); // 158 through HSK2 Lesson 14 + HSK2 Lesson 15's six (2 per text incl. 2 判断 of Text 4; 2 reading checks carry segments too but are not counted here)
+  assert.equal(totalChecks, 214); // 204 through HSK2 Lesson 14 + HSK2 Lesson 15's ten (8 listening + 2 reading of Text 4)
 });

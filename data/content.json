@@ -1,5 +1,5 @@
 {
- "contentVersion": "20261211-hsk2-l14-wb",
+ "contentVersion": "20261211-hsk2-l15-wb",
  "generatedNote": "Dữ liệu đã duyệt thủ công từ nguồn Baulchino ngày 2026-10-31. Không có nội dung tự sinh.",
  "sources": [
   {
@@ -1403,11 +1403,16 @@
      "section": "Bài 15 · 我想再去一次中国"
     }
    ],
-   "textbookAudioTrackCount": null,
-   "workbookAudioTrackCount": null,
-   "publicationStatus": "catalogued",
-   "publicationNote": "Đã có trong mục lục đã đối chiếu bản in (Textbook HSK 2). Nội dung chưa biên soạn.",
-   "grammarIds": [],
+   "textbookAudioTrackCount": 8,
+   "workbookAudioTrackCount": 1,
+   "publicationStatus": "pilot-ready",
+   "publicationNote": "Bài 15 trọn gói theo chuẩn Bài 8: bổ ngữ động lượng (1)(2), câu “有” (2); 10 câu hỏi in kèm nằm tại hội thoại theo D28; Workbook 模拟测练 đủ 30 câu (nghe 10, đọc 14, viết 6), bộ viết 姐/姓/期/脑 và nghe ôn nhanh/chi tiết. Mốc audio asr-draft, chưa nghe kiểm chứng bởi người.",
+   "grammarIds": [
+    "kp-hsk2-l15-dongliang1",
+    "kp-hsk2-l15-dongliang2",
+    "kp-hsk2-l15-you2",
+    "kp-hsk2-l15-characters"
+   ],
    "sectionIds": [
     "intro",
     "prep",
@@ -111769,6 +111774,4247 @@
      }
     ]
    }
+  },
+  {
+   "lessonId": "hsk2-l15",
+   "intro": {
+    "goalVi": "Nghe hiểu và nói về kế hoạch du lịch; dùng bổ ngữ động lượng nói số lần hành động xảy ra; nắm câu “有” (2) nói đạt đến một số lượng nhất định (mục tiêu in tại Textbook tr.130).",
+    "estimatedMinutes": 75,
+    "sections": [
+     {
+      "id": "intro",
+      "titleVi": "Bắt đầu"
+     },
+     {
+      "id": "prep",
+      "titleVi": "Từ cần biết"
+     },
+     {
+      "id": "knowledge",
+      "titleVi": "Hiểu cách dùng"
+     },
+     {
+      "id": "reader",
+      "titleVi": "Nghe & đọc"
+     },
+     {
+      "id": "exercises",
+      "titleVi": "Luyện tập"
+     },
+     {
+      "id": "apply",
+      "titleVi": "Tự nói"
+     },
+     {
+      "id": "summary",
+      "titleVi": "Tổng kết"
+     }
+    ],
+    "leadVi": "Thi xong, Bạch Gia Nguyệt muốn ra nước ngoài du lịch — lại đi Bắc Kinh một lần nữa: ăn vịt quay, uống trà sữa, xem phim ở Đại học Bắc Kinh, và đã mua sẵn vé vào Di Hòa Viên trên mạng. Lý Văn cũng sắp bay về Bắc Kinh đón Tết; hai người cùng chuyến bay thứ Sáu, như đôi chim nhỏ bay đi rồi bay về.",
+    "outcomesVi": [
+     "Dùng bổ ngữ động lượng “số từ + 次” nói số lần: đi Trung Quốc một lần, gặp hai lần, ăn vịt quay một lần.",
+     "Đặt tân ngữ đúng vị trí quanh bổ ngữ động lượng: tên người/địa danh trước hay sau đều được, sự vật đứng sau, đại từ đứng trước.",
+     "Dùng “有 + cụm số lượng” nói đạt đến một mức: một năm chưa về nước, vé máy bay có 8000 tệ không.",
+     "Dùng 11 từ mới của bài （姓名/出国/门票/高中/出门/路/机场/机票/飞/好像/鸟） và danh từ riêng 颐和园 trong chuyện du lịch.",
+     "Nhận diện bộ Nữ tự bàng 女 và bộ Nguyệt tự bàng 月， viết được 姐/姓/期/脑."
+    ],
+    "contextImage": {
+     "src": "assets/hsk2-lesson-15/context-exam.webp",
+     "alt": "Tranh minh họa: học sinh làm bài thi trong lớp học, giáo viên đứng quan sát",
+     "caption": "Tranh vẽ minh họa theo bối cảnh bài học (Textbook tr.131): trong lớp học, các bạn học sinh đang làm bài thi.",
+     "width": 1280,
+     "height": 853
+    },
+    "studyTipVi": "Ba điểm dễ nhầm của bài: (1) bổ ngữ động lượng đứng sau động từ — “去过一次北京”, không nói “一次去过北京”; (2) tân ngữ đại từ đứng trước bổ ngữ — “找他一次”, còn tân ngữ sự vật đứng sau — “吃一次烤鸭”; (3) “有” trong “有一年没回国了” nói khoảng thời gian đã đạt tới một năm, không phải “có” sở hữu.",
+    "foundationSummaryVi": "Phần Hán tự (Workbook tr.141–142 + sách viết Bài 15): hai bộ 女字旁 （女） và 月字旁 （月） với bốn chữ luyện viết 姐/姓/期/脑.",
+    "courseTagsVi": "HSK 2 · Bài 15 · 我想再去一次中国",
+    "priorLessonNoteVi": "Nối tiếp Bài 14 (câu tồn tại, “多” cảm thán, bổ ngữ xu hướng phức hợp): bài cuối HSK 2 này học bổ ngữ động lượng (1)(2) và câu “有” (2).",
+    "priorLessonId": "hsk2-l14"
+   },
+   "prepWords": [
+    {
+     "id": "h2l15-w01",
+     "zh": "姓名",
+     "pinyin": "xìngmíng",
+     "vi": "họ tên",
+     "hanViet": "TÍNH DANH",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 147,
+       "printedPage": 131,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-2",
+      "start": 0.32,
+      "end": 1.97,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 1
+    },
+    {
+     "id": "h2l15-w02",
+     "zh": "出国",
+     "pinyin": "chūguó",
+     "vi": "ra nước ngoài",
+     "hanViet": "XUẤT QUỐC",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 149,
+       "printedPage": 133,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-4",
+      "start": 0.47,
+      "end": 1.82,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l15-w03",
+     "zh": "门票",
+     "pinyin": "ménpiào",
+     "vi": "vé vào cửa",
+     "hanViet": "MÔN PHIẾU",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 149,
+       "printedPage": 133,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-4",
+      "start": 3.43,
+      "end": 4.84,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l15-w04",
+     "zh": "高中",
+     "pinyin": "gāozhōng",
+     "vi": "trường trung học phổ thông",
+     "hanViet": "CAO TRUNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 149,
+       "printedPage": 133,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-4",
+      "start": 6.37,
+      "end": 7.78,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l15-w05",
+     "zh": "出门",
+     "pinyin": "chūmén",
+     "vi": "ra khỏi nhà; đi ra ngoài",
+     "hanViet": "XUẤT MÔN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 149,
+       "printedPage": 133,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-4",
+      "start": 9.01,
+      "end": 10.47,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l15-w06",
+     "zh": "路",
+     "pinyin": "lù",
+     "vi": "đường; con đường",
+     "hanViet": "LỘ",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 149,
+       "printedPage": 133,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-4",
+      "start": 11.96,
+      "end": 12.92,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l15-w07",
+     "zh": "颐和园",
+     "pinyin": "Yíhé Yuán",
+     "vi": "Di Hòa Viên (danh từ riêng)",
+     "hanViet": "DI HÒA VIÊN",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 149,
+       "printedPage": 133,
+       "section": "专有名词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-4",
+      "start": 14.35,
+      "end": 15.91,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 2
+    },
+    {
+     "id": "h2l15-w08",
+     "zh": "机场",
+     "pinyin": "jīchǎng",
+     "vi": "sân bay",
+     "hanViet": "CƠ TRƯỜNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 151,
+       "printedPage": 135,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-6",
+      "start": 0.33,
+      "end": 1.88,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l15-w09",
+     "zh": "机票",
+     "pinyin": "jīpiào",
+     "vi": "vé máy bay",
+     "hanViet": "CƠ PHIẾU",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 151,
+       "printedPage": 135,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-6",
+      "start": 3.53,
+      "end": 4.88,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l15-w10",
+     "zh": "飞",
+     "pinyin": "fēi",
+     "vi": "bay",
+     "hanViet": "PHI",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 151,
+       "printedPage": 135,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-6",
+      "start": 6.44,
+      "end": 7.43,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 3
+    },
+    {
+     "id": "h2l15-w11",
+     "zh": "好像",
+     "pinyin": "hǎoxiàng",
+     "vi": "giống như; dường như",
+     "hanViet": "HẢO TƯỢNG",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 153,
+       "printedPage": 137,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-8",
+      "start": 0.46,
+      "end": 1.81,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    },
+    {
+     "id": "h2l15-w12",
+     "zh": "鸟",
+     "pinyin": "niǎo",
+     "vi": "chim",
+     "hanViet": "ĐIỂU",
+     "hanVietStatus": "verified-editorial",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 153,
+       "printedPage": 137,
+       "section": "生词"
+      }
+     ],
+     "audio": {
+      "trackId": "trk-tb2-l15-8",
+      "start": 3.4,
+      "end": 4.72,
+      "status": "asr-draft"
+     },
+     "dialogueGroup": 4
+    }
+   ],
+   "prepGroups": [
+    {
+     "id": "h2l15-g1",
+     "dialogueId": "h2l15-text-1",
+     "titleVi": "Từ mới Đoạn 1 · Thi xong muốn đi Trung Quốc",
+     "trackId": "trk-tb2-l15-2",
+     "trackLabelVi": "Track 15-2 · Từ mới Đoạn 1"
+    },
+    {
+     "id": "h2l15-g2",
+     "dialogueId": "h2l15-text-2",
+     "titleVi": "Từ mới Đoạn 2 · Lại đi Bắc Kinh một lần nữa",
+     "trackId": "trk-tb2-l15-4",
+     "trackLabelVi": "Track 15-4 · Từ mới Đoạn 2"
+    },
+    {
+     "id": "h2l15-g3",
+     "dialogueId": "h2l15-text-3",
+     "titleVi": "Từ mới Đoạn 3 · Vé máy bay lần này hơi đắt",
+     "trackId": "trk-tb2-l15-6",
+     "trackLabelVi": "Track 15-6 · Từ mới Đoạn 3"
+    },
+    {
+     "id": "h2l15-g4",
+     "dialogueId": "h2l15-text-4",
+     "titleVi": "Từ mới Đoạn 4 · Như đôi chim nhỏ",
+     "trackId": "trk-tb2-l15-8",
+     "trackLabelVi": "Track 15-8 · Từ mới Đoạn 4"
+    }
+   ],
+   "knowledgePoints": [
+    {
+     "id": "kp-hsk2-l15-dongliang1",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Bổ ngữ động lượng (1): “số từ + 次” sau động từ",
+     "explanationVi": "“Số từ + 次” dùng sau động từ, tạo thành bổ ngữ động lượng, biểu thị số lần hành động xảy ra. Khi động từ đồng thời mang tân ngữ, nếu tân ngữ là tên người hoặc tên địa danh thì đặt trước hay sau bổ ngữ động lượng đều được (Textbook tr.132).",
+     "pattern": "Động từ + số từ + 次 (+ tên người / địa danh)",
+     "useWhenVi": "Dùng khi nói một hành động đã xảy ra mấy lần: đi Trung Quốc một lần, đến Bắc Kinh một lần, gặp Dương Đồng Lạc hai lần.",
+     "positionVi": "Bổ ngữ động lượng đứng ngay sau động từ (có thể có 过/了 ở giữa); tân ngữ tên người/địa danh đứng trước hoặc sau bổ ngữ đều được.",
+     "examples": [
+      {
+       "zh": "我想去中国，虽然去过一次，但是很想再去一次。",
+       "pinyin": "Wǒ xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+       "noteVi": "Tôi muốn đi Trung Quốc, tuy đã đi một lần rồi, nhưng rất muốn đi thêm một lần nữa. (ví dụ trong sách, tr.132 — cũng là câu Đoạn 1)"
+      },
+      {
+       "zh": "安妮去过一次北京。",
+       "pinyin": "Ānnī qùguo yí cì Běijīng.",
+       "noteVi": "An Ni đã đi Bắc Kinh một lần. (ví dụ trong sách, tr.132)"
+      },
+      {
+       "zh": "李文见了杨同乐两次。",
+       "pinyin": "Lǐ Wén jiànle Yáng Tónglè liǎng cì.",
+       "noteVi": "Lý Văn đã gặp Dương Đồng Lạc hai lần. (ví dụ trong sách, tr.132 — tân ngữ tên người trước bổ ngữ)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “đã đi Bắc Kinh một lần”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "安妮一次去过北京。",
+        "vi": "bổ ngữ động lượng trước động từ — sai"
+       },
+       {
+        "zh": "安妮去过一次北京。",
+        "vi": "động từ + 一次 + địa danh — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.132): “số từ + 次” đặt sau động từ làm bổ ngữ động lượng."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 148,
+       "printedPage": 132,
+       "section": "小语讲堂 · 动量补语（1）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l15-s5"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l15-dongliang2",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Bổ ngữ động lượng (2): vị trí tân ngữ sự vật và đại từ",
+     "explanationVi": "Khi động từ vừa mang bổ ngữ động lượng vừa mang tân ngữ: nếu tân ngữ là danh từ sự vật thì thường đặt sau bổ ngữ động lượng; nếu tân ngữ là đại từ thì đặt trước bổ ngữ động lượng (Textbook tr.134).",
+     "pattern": "Động từ + số từ + 次 + tân ngữ sự vật · Động từ + đại từ + số từ + 次",
+     "useWhenVi": "Dùng khi nói ăn/uống/làm một việc mấy lần (sự vật đứng sau), hoặc tìm/gặp ai đó mấy lần (đại từ đứng trước).",
+     "positionVi": "Tân ngữ sự vật đứng sau bổ ngữ động lượng （吃一次烤鸭）; tân ngữ đại từ đứng trước bổ ngữ （找他一次）.",
+     "examples": [
+      {
+       "zh": "因为我想再吃一次烤鸭，再喝一次奶茶。",
+       "pinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá.",
+       "noteVi": "Vì tôi muốn ăn vịt quay thêm một lần, uống trà sữa thêm một lần nữa. (ví dụ trong sách, tr.134 — cũng là câu Đoạn 2)"
+      },
+      {
+       "zh": "我想找他一次。",
+       "pinyin": "Wǒ xiǎng zhǎo tā yí cì.",
+       "noteVi": "Tôi muốn tìm anh ấy một lần. (ví dụ trong sách, tr.134 — đại từ trước bổ ngữ)"
+      },
+      {
+       "zh": "安妮来过这儿两次。",
+       "pinyin": "Ānnī láiguo zhèr liǎng cì.",
+       "noteVi": "An Ni đã đến đây hai lần. (ví dụ trong sách, tr.134)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để nói “tìm anh ấy một lần”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "我想找一次他。",
+        "vi": "đại từ sau bổ ngữ — sai"
+       },
+       {
+        "zh": "我想找他一次。",
+        "vi": "đại từ trước bổ ngữ — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.134): tân ngữ là đại từ thì đặt trước bổ ngữ động lượng."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 150,
+       "printedPage": 134,
+       "section": "小语讲堂 · 动量补语（2）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l15-s11"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l15-you2",
+     "kind": "grammar",
+     "kindLabel": "Ngữ pháp",
+     "title": "Câu “有” (2): “有 + cụm số lượng” đạt đến một mức",
+     "explanationVi": "“有 + cụm số lượng” biểu thị đạt đến một số lượng nhất định (Textbook tr.136).",
+     "pattern": "Chủ ngữ + 有 + cụm số lượng (+ 没 + động từ + 了 / 吗？)",
+     "useWhenVi": "Dùng khi nói một khoảng thời gian, tuổi hay giá tiền đã đạt tới một mức: một năm chưa về nước, con gái có 10 tuổi chưa, vé máy bay có 8000 tệ không.",
+     "positionVi": "“有” đứng trước cụm số lượng; phủ định là “没有”, hỏi dùng “有…吗？”.",
+     "examples": [
+      {
+       "zh": "你有一年没回国了吧？",
+       "pinyin": "Nǐ yǒu yì nián méi huí guó le ba?",
+       "noteVi": "Cậu một năm rồi chưa về nước phải không? (ví dụ trong sách, tr.136 — cũng là câu Đoạn 3)"
+      },
+      {
+       "zh": "你女儿今年有10岁了吗？",
+       "pinyin": "Nǐ nǚ'ér jīnnián yǒu shí suì le ma?",
+       "noteVi": "Con gái bạn năm nay có 10 tuổi chưa? (ví dụ trong sách, tr.136)"
+      },
+      {
+       "zh": "我有一个月没给家里打电话了。",
+       "pinyin": "Wǒ yǒu yí gè yuè méi gěi jiā li dǎ diànhuà le.",
+       "noteVi": "Tôi một tháng rồi chưa gọi điện về nhà. (ví dụ trong sách, tr.136)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chọn câu ĐÚNG để hỏi “vé máy bay có 8000 tệ không?”:",
+      "stemZh": "选正确的句子：",
+      "options": [
+       {
+        "zh": "飞北京的机票8000块钱有吗？",
+        "vi": "有 sau số lượng — sai"
+       },
+       {
+        "zh": "飞北京的机票有8000块钱吗？",
+        "vi": "有 + cụm số lượng + 吗 — đúng"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "Sách (tr.136): “有 + cụm số lượng” nói đạt đến một mức, như “有8000块钱吗”."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 152,
+       "printedPage": 136,
+       "section": "小语讲堂 · “有”字句（2）"
+      }
+     ],
+     "sentenceIds": [
+      "h2l15-s16"
+     ],
+     "exerciseIds": []
+    },
+    {
+     "id": "kp-hsk2-l15-characters",
+     "kind": "foundation-characters",
+     "kindLabel": "Hán tự nền tảng",
+     "title": "Hán tự nền tảng: bộ Nữ tự bàng 女字旁 （女） và bộ Nguyệt tự bàng 月字旁 （月）",
+     "explanationVi": "Workbook (tr.141) giới thiệu hai bộ thủ: 女字旁 (nǚzìpáng) với chữ ví dụ 姐、姓； và 月字旁 (yuèzìpáng) với chữ ví dụ 期、脑.",
+     "pattern": "女 + 且 = 姐 · 女 + 生 = 姓 · 其 + 月 = 期 · 月 + 𠂉 = 脑",
+     "useWhenVi": "Gặp bộ 女 bên trái trong 姐 (chị gái) và 姓 (họ); gặp bộ 月 trong 期 (kỳ, như 星期） và 脑 (não, như 电脑）.",
+     "positionVi": "Bộ 女 nằm ở nửa bên trái của 姐/姓； bộ 月 nằm ở nửa bên phải của 期 và nửa bên trái của 脑.",
+     "examples": [
+      {
+       "zh": "姐姐",
+       "pinyin": "jiějie",
+       "noteVi": "chị gái — chữ mẫu 姐 có bộ 女 (Workbook tr.141)"
+      },
+      {
+       "zh": "姓名",
+       "pinyin": "xìngmíng",
+       "noteVi": "họ tên — chữ mẫu 姓 có bộ 女 (Workbook tr.141)"
+      },
+      {
+       "zh": "星期",
+       "pinyin": "xīngqī",
+       "noteVi": "tuần; thứ — chữ mẫu 期 có bộ 月 (Workbook tr.141)"
+      },
+      {
+       "zh": "电脑",
+       "pinyin": "diànnǎo",
+       "noteVi": "máy tính — chữ mẫu 脑 có bộ 月 (Workbook tr.142)"
+      }
+     ],
+     "quickCheck": {
+      "questionVi": "Chữ nào sau đây mang bộ 女字旁 （女）?",
+      "stemZh": "选有“女字旁”的字：",
+      "options": [
+       {
+        "zh": "期",
+        "vi": "其 + 月 — mang bộ 月字旁"
+       },
+       {
+        "zh": "姓",
+        "vi": "女 + 生 — đúng, mang bộ 女字旁"
+       }
+      ],
+      "answer": "2",
+      "explanationVi": "姓 = 女 + 生 （女字旁）; còn 期 mang bộ 月字旁 (Workbook tr.141)."
+     },
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-workbook-pdf",
+       "pdfPage": 148,
+       "printedPage": 141,
+       "section": "汉字 · 女字旁 / 月字旁"
+      }
+     ],
+     "sentenceIds": [],
+     "exerciseIds": []
+    }
+   ],
+   "reader": {
+    "passageId": "reader-hsk2-l15",
+    "titleVi": "Nghe và đọc bốn đoạn của bài",
+    "headingVi": "Bốn đoạn: thi xong muốn đi Trung Quốc — lại đi Bắc Kinh một lần nữa — vé máy bay lần này hơi đắt — nhật ký như đôi chim nhỏ.",
+    "noteVi": "Mỗi đoạn có track riêng của sách; từ mới của đoạn đọc ở track chẵn ngay sau đó. Câu hỏi in trong sách nằm ngay dưới đoạn theo chuẩn D28.",
+    "sentences": [
+     {
+      "id": "h2l15-s1",
+      "speaker": "Vương Nhất Phi",
+      "zh": "考试就要开始了，请大家写上姓名，写好后就可以做题了。",
+      "pinyin": "Kǎoshì jiù yào kāishǐ le, qǐng dàjiā xiě shàng xìngmíng, xiěhǎo hòu jiù kěyǐ zuò tí le.",
+      "vi": "Bài thi sắp bắt đầu rồi, mời mọi người viết họ tên, viết xong là có thể làm bài.",
+      "passageId": "h2l15-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 147,
+        "printedPage": 131,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-1",
+       "start": 0.0,
+       "end": 6.93,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s2",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "老师，我做完了。",
+      "pinyin": "Lǎoshī, wǒ zuòwán le.",
+      "vi": "Thưa cô, em làm xong rồi.",
+      "passageId": "h2l15-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 147,
+        "printedPage": 131,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-1",
+       "start": 7.14,
+       "end": 9.57,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s3",
+      "speaker": "Trần Thiên Trung",
+      "zh": "老师，我也做完了。",
+      "pinyin": "Lǎoshī, wǒ yě zuòwán le.",
+      "vi": "Thưa cô, em cũng làm xong rồi.",
+      "passageId": "h2l15-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 147,
+        "printedPage": 131,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-1",
+       "start": 10.02,
+       "end": 12.87,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s4",
+      "speaker": "Vương Nhất Phi",
+      "zh": "……对了，你们考完试想做什么？",
+      "pinyin": "……Duìle, nǐmen kǎowán shì xiǎng zuò shénme?",
+      "vi": "…À đúng rồi, các em thi xong muốn làm gì?",
+      "passageId": "h2l15-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 147,
+        "printedPage": 131,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-1",
+       "start": 13.66,
+       "end": 16.79,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s5",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "我很想去中国，虽然去过一次，但是很想再去一次。",
+      "pinyin": "Wǒ hěn xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+      "vi": "Em rất muốn đi Trung Quốc, tuy đã đi một lần rồi, nhưng rất muốn đi thêm một lần nữa.",
+      "passageId": "h2l15-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 147,
+        "printedPage": 131,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-1",
+       "start": 17.22,
+       "end": 23.95,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s6",
+      "speaker": "Vương Nhất Phi",
+      "zh": "不错，到中国后你就可以经常说中文了。",
+      "pinyin": "Búcuò, dào Zhōngguó hòu nǐ jiù kěyǐ jīngcháng shuō Zhōngwén le.",
+      "vi": "Không tệ, đến Trung Quốc rồi em có thể thường xuyên nói tiếng Trung.",
+      "passageId": "h2l15-text-1",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 147,
+        "printedPage": 131,
+        "section": "课文 1"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-1",
+       "start": 24.98,
+       "end": 29.35,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s7",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "考完试了，我现在可以出国旅游了。",
+      "pinyin": "Kǎowán shì le, wǒ xiànzài kěyǐ chūguó lǚyóu le.",
+      "vi": "Thi xong rồi, bây giờ tôi có thể ra nước ngoài du lịch.",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 0.6,
+       "end": 5.37,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s8",
+      "speaker": "Lý Văn",
+      "zh": "你要去哪儿？",
+      "pinyin": "Nǐ yào qù nǎr?",
+      "vi": "Bạn muốn đi đâu?",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 5.72,
+       "end": 7.67,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s9",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "我要再去一次北京。",
+      "pinyin": "Wǒ yào zài qù yí cì Běijīng.",
+      "vi": "Tôi muốn lại đi Bắc Kinh một lần nữa.",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 8.16,
+       "end": 10.65,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s10",
+      "speaker": "Lý Văn",
+      "zh": "为什么还去北京？",
+      "pinyin": "Wèi shénme hái qù Běijīng?",
+      "vi": "Vì sao vẫn đi Bắc Kinh?",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 11.36,
+       "end": 13.47,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s11",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "因为我想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影……",
+      "pinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá, zài qù Běijīng Dàxué kàn yí cì diànyǐng……",
+      "vi": "Vì tôi muốn ăn vịt quay thêm một lần, uống trà sữa thêm một lần, lại đến Đại học Bắc Kinh xem phim một lần nữa…",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 13.94,
+       "end": 22.23,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s12",
+      "speaker": "Lý Văn",
+      "zh": "你想做的事情很多啊！",
+      "pinyin": "Nǐ xiǎng zuò de shìqing hěn duō a!",
+      "vi": "Việc bạn muốn làm nhiều thật đấy!",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 23.52,
+       "end": 26.19,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s13",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "是啊，你看，我还在网上买好颐和园的门票了呢。",
+      "pinyin": "Shì a, nǐ kàn, wǒ hái zài wǎngshang mǎihǎo Yíhé Yuán de ménpiào le ne.",
+      "vi": "Đúng vậy, bạn xem, tôi còn mua sẵn vé vào Di Hòa Viên trên mạng rồi đấy.",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 26.94,
+       "end": 32.47,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s14",
+      "speaker": "Lý Văn",
+      "zh": "我的高中同学就在颐和园上班，可以让他给你好好介绍介绍。",
+      "pinyin": "Wǒ de gāozhōng tóngxué jiù zài Yíhé Yuán shàngbān, kěyǐ ràng tā gěi nǐ hǎohǎo jièshào jièshào.",
+      "vi": "Bạn học cấp ba của tôi làm việc ngay ở Di Hòa Viên, có thể bảo cậu ấy giới thiệu kỹ cho bạn.",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 33.64,
+       "end": 40.25,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s15",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "太好了！出门旅游，多个朋友多条路。",
+      "pinyin": "Tài hǎo le! Chūmén lǚyóu, duō gè péngyou duō tiáo lù.",
+      "vi": "Tốt quá! Ra ngoài du lịch, thêm một người bạn là thêm một con đường.",
+      "passageId": "h2l15-text-2",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-3",
+       "start": 41.52,
+       "end": 46.09,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s16",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "李文，你有一年没回国了吧？",
+      "pinyin": "Lǐ Wén, nǐ yǒu yì nián méi huí guó le ba?",
+      "vi": "Lý Văn, cậu một năm rồi chưa về nước phải không?",
+      "passageId": "h2l15-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-5",
+       "start": 0.0,
+       "end": 3.79,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s17",
+      "speaker": "Lý Văn",
+      "zh": "不到一年。我六月的时候回去了一次。",
+      "pinyin": "Bú dào yì nián. Wǒ Liùyuè de shíhou huíqùle yí cì.",
+      "vi": "Chưa đến một năm. Tháng Sáu tôi đã về một lần.",
+      "passageId": "h2l15-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-5",
+       "start": 4.72,
+       "end": 8.67,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s18",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "我怎么忘了？还是我送你去的机场呢。",
+      "pinyin": "Wǒ zěnme wàng le? Hái shì wǒ sòng nǐ qù de jīchǎng ne.",
+      "vi": "Sao tôi lại quên nhỉ? Chính tôi tiễn cậu ra sân bay mà.",
+      "passageId": "h2l15-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-5",
+       "start": 9.28,
+       "end": 13.73,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s19",
+      "speaker": "Lý Văn",
+      "zh": "是啊。",
+      "pinyin": "Shì a.",
+      "vi": "Đúng vậy.",
+      "passageId": "h2l15-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-5",
+       "start": 14.86,
+       "end": 15.63,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s20",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "我记得你那次的机票很便宜。",
+      "pinyin": "Wǒ jìde nǐ nà cì de jīpiào hěn piányi.",
+      "vi": "Tôi nhớ vé máy bay lần đó của cậu rất rẻ.",
+      "passageId": "h2l15-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-5",
+       "start": 16.46,
+       "end": 19.97,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s21",
+      "speaker": "Lý Văn",
+      "zh": "没错，可能因为那个时候去北京的人不多吧。",
+      "pinyin": "Méi cuò, kěnéng yīnwèi nàge shíhou qù Běijīng de rén bù duō ba.",
+      "vi": "Không sai, có lẽ vì lúc đó người đi Bắc Kinh không nhiều.",
+      "passageId": "h2l15-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-5",
+       "start": 20.88,
+       "end": 25.59,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s22",
+      "speaker": "Bạch Gia Nguyệt",
+      "zh": "这次的机票虽然有点儿贵，但想到就要飞北京了，我还是很高兴的。",
+      "pinyin": "Zhè cì de jīpiào suīrán yǒudiǎnr guì, dàn xiǎngdào jiù yào fēi Běijīng le, wǒ hái shì hěn gāoxìng de.",
+      "vi": "Vé máy bay lần này tuy hơi đắt, nhưng nghĩ đến sắp bay đi Bắc Kinh rồi, tôi vẫn rất vui.",
+      "passageId": "h2l15-text-3",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-5",
+       "start": 26.04,
+       "end": 33.43,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s23",
+      "speaker": "Lý Văn (nhật ký)",
+      "zh": "我六月的时候回过一次北京，现在有半年多没回去了，我有点儿想家。",
+      "pinyin": "Wǒ Liùyuè de shíhou huíguo yí cì Běijīng, xiànzài yǒu bàn nián duō méi huíqù le, wǒ yǒudiǎnr xiǎng jiā.",
+      "vi": "Tháng Sáu tôi đã về Bắc Kinh một lần, bây giờ hơn nửa năm rồi chưa về, tôi hơi nhớ nhà.",
+      "passageId": "h2l15-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 152,
+        "printedPage": 136,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-7",
+       "start": 0.54,
+       "end": 8.6,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s24",
+      "speaker": "Lý Văn (nhật ký)",
+      "zh": "就要过年了，我要回家过年。",
+      "pinyin": "Jiù yào guònián le, wǒ yào huí jiā guònián.",
+      "vi": "Sắp đón Tết rồi, tôi sẽ về nhà đón Tết.",
+      "passageId": "h2l15-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 152,
+        "printedPage": 136,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-7",
+       "start": 8.6,
+       "end": 12.27,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s25",
+      "speaker": "Lý Văn (nhật ký)",
+      "zh": "家月这次也要去北京，我们都是星期五的飞机。",
+      "pinyin": "Jiāyuè zhè cì yě yào qù Běijīng, wǒmen dōu shì Xīngqīwǔ de fēijī.",
+      "vi": "Gia Nguyệt lần này cũng đi Bắc Kinh, chúng tôi đều bay chuyến thứ Sáu.",
+      "passageId": "h2l15-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 152,
+        "printedPage": 136,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-7",
+       "start": 13.26,
+       "end": 18.41,
+       "status": "asr-draft"
+      }
+     },
+     {
+      "id": "h2l15-s26",
+      "speaker": "Lý Văn (nhật ký)",
+      "zh": "家月说我们好像小鸟，一起飞到北京，再一起飞回这里。",
+      "pinyin": "Jiāyuè shuō wǒmen hǎoxiàng xiǎoniǎo, yìqǐ fēidào Běijīng, zài yìqǐ fēihuí zhèlǐ.",
+      "vi": "Gia Nguyệt nói chúng tôi giống như chim nhỏ, cùng bay đến Bắc Kinh, rồi lại cùng bay về đây.",
+      "passageId": "h2l15-text-4",
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 152,
+        "printedPage": 136,
+        "section": "课文 4"
+       }
+      ],
+      "transcriptStatus": "print-verified",
+      "audio": {
+       "trackId": "trk-tb2-l15-7",
+       "start": 19.04,
+       "end": 25.39,
+       "status": "asr-draft"
+      }
+     }
+    ],
+    "vocab": [],
+    "audioTracks": [
+     {
+      "id": "trk-tb2-l15-1",
+      "label": "Track 15-1 · Đoạn 1 (thi xong muốn đi Trung Quốc)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-1.mp3",
+      "durationSec": 29.91,
+      "bookRef": "Textbook HSK 2 track 15-1",
+      "segments": [
+       {
+        "sentenceId": "h2l15-s1",
+        "start": 0.0,
+        "end": 6.93,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s2",
+        "start": 7.14,
+        "end": 9.57,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s3",
+        "start": 10.02,
+        "end": 12.87,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s4",
+        "start": 13.66,
+        "end": 16.79,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s5",
+        "start": 17.22,
+        "end": 23.95,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s6",
+        "start": 24.98,
+        "end": 29.35,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l15-2",
+      "label": "Track 15-2 · Từ mới Đoạn 1",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-2.mp3",
+      "durationSec": 3.77,
+      "bookRef": "Textbook HSK 2 track 15-2",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l15-3",
+      "label": "Track 15-3 · Đoạn 2 (lại đi Bắc Kinh một lần nữa)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-3.mp3",
+      "durationSec": 46.95,
+      "bookRef": "Textbook HSK 2 track 15-3",
+      "segments": [
+       {
+        "sentenceId": "h2l15-s7",
+        "start": 0.6,
+        "end": 5.37,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s8",
+        "start": 5.72,
+        "end": 7.67,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s9",
+        "start": 8.16,
+        "end": 10.65,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s10",
+        "start": 11.36,
+        "end": 13.47,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s11",
+        "start": 13.94,
+        "end": 22.23,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s12",
+        "start": 23.52,
+        "end": 26.19,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s13",
+        "start": 26.94,
+        "end": 32.47,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s14",
+        "start": 33.64,
+        "end": 40.25,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s15",
+        "start": 41.52,
+        "end": 46.09,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l15-4",
+      "label": "Track 15-4 · Từ mới Đoạn 2",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-4.mp3",
+      "durationSec": 18.15,
+      "bookRef": "Textbook HSK 2 track 15-4",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l15-5",
+      "label": "Track 15-5 · Đoạn 3 (vé máy bay lần này hơi đắt)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-5.mp3",
+      "durationSec": 34.59,
+      "bookRef": "Textbook HSK 2 track 15-5",
+      "segments": [
+       {
+        "sentenceId": "h2l15-s16",
+        "start": 0.0,
+        "end": 3.79,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s17",
+        "start": 4.72,
+        "end": 8.67,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s18",
+        "start": 9.28,
+        "end": 13.73,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s19",
+        "start": 14.86,
+        "end": 15.63,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s20",
+        "start": 16.46,
+        "end": 19.97,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s21",
+        "start": 20.88,
+        "end": 25.59,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s22",
+        "start": 26.04,
+        "end": 33.43,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l15-6",
+      "label": "Track 15-6 · Từ mới Đoạn 3",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-6.mp3",
+      "durationSec": 8.91,
+      "bookRef": "Textbook HSK 2 track 15-6",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-tb2-l15-7",
+      "label": "Track 15-7 · Đoạn 4 (nhật ký của Lý Văn)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-7.mp3",
+      "durationSec": 26.69,
+      "bookRef": "Textbook HSK 2 track 15-7",
+      "segments": [
+       {
+        "sentenceId": "h2l15-s23",
+        "start": 0.54,
+        "end": 8.6,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s24",
+        "start": 8.6,
+        "end": 12.27,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s25",
+        "start": 13.26,
+        "end": 18.41,
+        "status": "asr-draft"
+       },
+       {
+        "sentenceId": "h2l15-s26",
+        "start": 19.04,
+        "end": 25.39,
+        "status": "asr-draft"
+       }
+      ]
+     },
+     {
+      "id": "trk-tb2-l15-8",
+      "label": "Track 15-8 · Từ mới Đoạn 4",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-textbook/lesson-15/15-8.mp3",
+      "durationSec": 6.41,
+      "bookRef": "Textbook HSK 2 track 15-8",
+      "segmentsStatus": "unverified"
+     },
+     {
+      "id": "trk-wb2-l15-1",
+      "label": "Track Workbook 15-1 · 模拟测练 phần Nghe (câu 1–10)",
+      "url": "https://cdn.baulchino.com/new-hsk-books-audios/hsk-2-workbook/lesson-15/15-1.mp3",
+      "durationSec": 562.78,
+      "bookRef": "Workbook HSK 2 track 15-1",
+      "segmentsStatus": "unverified"
+     }
+    ],
+    "passages": [
+     {
+      "id": "h2l15-text-1",
+      "title": "课文 1 · Thi xong muốn đi Trung Quốc",
+      "context": "Trong lớp học, các bạn học sinh đang làm bài thi (Textbook tr.131).",
+      "audioTrackId": "trk-tb2-l15-1",
+      "sentenceIds": [
+       "h2l15-s1",
+       "h2l15-s2",
+       "h2l15-s3",
+       "h2l15-s4",
+       "h2l15-s5",
+       "h2l15-s6"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 147,
+        "printedPage": 131,
+        "section": "课文 1"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l15-text1-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (in trong sách, Textbook tr.131, track 15-1): Các bạn học sinh sắp bắt đầu làm gì?",
+        "promptZh": "同学们要开始做什么？",
+        "promptPinyin": "Tóngxuémen yào kāishǐ zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "学习",
+          "pinyin": "xuéxí",
+          "vi": "học"
+         },
+         {
+          "id": "2",
+          "zh": "考试",
+          "pinyin": "kǎoshì",
+          "vi": "thi"
+         },
+         {
+          "id": "3",
+          "zh": "跑步",
+          "pinyin": "pǎobù",
+          "vi": "chạy bộ"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Câu hỏi và 3 lựa chọn in nguyên văn tại Textbook tr.131. Đáp án B 考试： cô Vương nói “考试就要开始了” (Đoạn 1, câu 1).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 147,
+          "printedPage": 131,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-1",
+         "start": 0.0,
+         "end": 6.93,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l15-text1-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 1 (Textbook tr.131): Bạch Gia Nguyệt đã đi Trung Quốc mấy lần?",
+        "promptZh": "白家月去过几次中国？",
+        "promptPinyin": "Bái Jiāyuè qùguo jǐ cì Zhōngguó?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "一次",
+          "pinyin": "yí cì",
+          "vi": "một lần"
+         },
+         {
+          "id": "2",
+          "zh": "两次",
+          "pinyin": "liǎng cì",
+          "vi": "hai lần"
+         },
+         {
+          "id": "3",
+          "zh": "七次",
+          "pinyin": "qī cì",
+          "vi": "bảy lần"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 一次： Gia Nguyệt nói “虽然去过一次，但是很想再去一次” (Đoạn 1, câu 5).",
+        "grammarIds": [
+         "kp-hsk2-l15-dongliang1"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 147,
+          "printedPage": 131,
+          "section": "课文 1 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-1",
+         "start": 17.22,
+         "end": 23.95,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l15-text-2",
+      "title": "课文 2 · Lại đi Bắc Kinh một lần nữa",
+      "context": "Trong quán cà phê, Lý Văn và Bạch Gia Nguyệt đang trò chuyện (Textbook tr.132–133).",
+      "audioTrackId": "trk-tb2-l15-3",
+      "sentenceIds": [
+       "h2l15-s7",
+       "h2l15-s8",
+       "h2l15-s9",
+       "h2l15-s10",
+       "h2l15-s11",
+       "h2l15-s12",
+       "h2l15-s13",
+       "h2l15-s14",
+       "h2l15-s15"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 133,
+        "section": "课文 2"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l15-text2-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.132, track 15-3): Bạch Gia Nguyệt muốn đi đâu?",
+        "promptZh": "白家月要去哪儿？",
+        "promptPinyin": "Bái Jiāyuè yào qù nǎr?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "北京",
+          "pinyin": "Běijīng",
+          "vi": "Bắc Kinh"
+         },
+         {
+          "id": "2",
+          "zh": "学校",
+          "pinyin": "xuéxiào",
+          "vi": "trường học"
+         },
+         {
+          "id": "3",
+          "zh": "同学家",
+          "pinyin": "tóngxué jiā",
+          "vi": "nhà bạn học"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 北京： Gia Nguyệt nói “我要再去一次北京” (Đoạn 2, câu 9).",
+        "grammarIds": [
+         "kp-hsk2-l15-dongliang1"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 148,
+          "printedPage": 132,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-3",
+         "start": 8.16,
+         "end": 10.65,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l15-text2-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 2 (Textbook tr.132): Bạn học cấp ba của Lý Văn làm việc ở đâu?",
+        "promptZh": "李文的高中同学在哪儿工作？",
+        "promptPinyin": "Lǐ Wén de gāozhōng tóngxué zài nǎr gōngzuò?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "饭店",
+          "pinyin": "fàndiàn",
+          "vi": "nhà hàng"
+         },
+         {
+          "id": "2",
+          "zh": "电影院",
+          "pinyin": "diànyǐngyuàn",
+          "vi": "rạp chiếu phim"
+         },
+         {
+          "id": "3",
+          "zh": "颐和园",
+          "pinyin": "Yíhé Yuán",
+          "vi": "Di Hòa Viên"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 颐和园： Lý Văn nói “我的高中同学就在颐和园上班” (Đoạn 2, câu 14).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 148,
+          "printedPage": 132,
+          "section": "课文 2 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-3",
+         "start": 33.64,
+         "end": 40.25,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l15-text-3",
+      "title": "课文 3 · Vé máy bay lần này hơi đắt",
+      "context": "Trong quán cà phê, Lý Văn và Bạch Gia Nguyệt đang trò chuyện (Textbook tr.134–135).",
+      "audioTrackId": "trk-tb2-l15-5",
+      "sentenceIds": [
+       "h2l15-s16",
+       "h2l15-s17",
+       "h2l15-s18",
+       "h2l15-s19",
+       "h2l15-s20",
+       "h2l15-s21",
+       "h2l15-s22"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 151,
+        "printedPage": 135,
+        "section": "课文 3"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l15-text3-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.134, track 15-5): Lý Văn bao lâu rồi chưa về nước?",
+        "promptZh": "李文多长时间没回国了？",
+        "promptPinyin": "Lǐ Wén duō cháng shíjiān méi huí guó le?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "一年",
+          "pinyin": "yì nián",
+          "vi": "một năm"
+         },
+         {
+          "id": "2",
+          "zh": "六个月",
+          "pinyin": "liù gè yuè",
+          "vi": "sáu tháng"
+         },
+         {
+          "id": "3",
+          "zh": "不到一年",
+          "pinyin": "bú dào yì nián",
+          "vi": "chưa đến một năm"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 不到一年： Lý Văn trả lời “不到一年。我六月的时候回去了一次” (Đoạn 3, câu 17).",
+        "grammarIds": [
+         "kp-hsk2-l15-you2"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 150,
+          "printedPage": 134,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-5",
+         "start": 4.72,
+         "end": 8.67,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l15-text3-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi nghe hiểu Đoạn 3 (Textbook tr.134): Vé máy bay lần này Bạch Gia Nguyệt mua thế nào?",
+        "promptZh": "白家月这次买的机票怎么样？",
+        "promptPinyin": "Bái Jiāyuè zhè cì mǎi de jīpiào zěnmeyàng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "很贵",
+          "pinyin": "hěn guì",
+          "vi": "rất đắt"
+         },
+         {
+          "id": "2",
+          "zh": "很便宜",
+          "pinyin": "hěn piányi",
+          "vi": "rất rẻ"
+         },
+         {
+          "id": "3",
+          "zh": "有点儿贵",
+          "pinyin": "yǒudiǎnr guì",
+          "vi": "hơi đắt"
+         }
+        ],
+        "answer": "3",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án C 有点儿贵： Gia Nguyệt nói “这次的机票虽然有点儿贵” (Đoạn 3, câu 22).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 150,
+          "printedPage": 134,
+          "section": "课文 3 · 听两遍对话，选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-5",
+         "start": 26.04,
+         "end": 33.43,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     },
+     {
+      "id": "h2l15-text-4",
+      "title": "课文 4 · Như đôi chim nhỏ",
+      "context": "Trong phòng, Lý Văn đang viết nhật ký (Textbook tr.136–137).",
+      "audioTrackId": "trk-tb2-l15-7",
+      "sentenceIds": [
+       "h2l15-s23",
+       "h2l15-s24",
+       "h2l15-s25",
+       "h2l15-s26"
+      ],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 152,
+        "printedPage": 136,
+        "section": "课文 4"
+       }
+      ],
+      "checkItems": [
+       {
+        "id": "tb2l15-text4-1",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.136, track 15-7): Lý Văn thường xuyên về Bắc Kinh nên không nhớ nhà.",
+        "promptZh": "李文经常回北京，所以不想家。",
+        "promptPinyin": "Lǐ Wén jīngcháng huí Běijīng, suǒyǐ bù xiǎng jiā.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "SAI: nhật ký viết hơn nửa năm chưa về, hơi nhớ nhà — “现在有半年多没回去了，我有点儿想家” (Đoạn 4, câu 23).",
+        "grammarIds": [
+         "kp-hsk2-l15-you2"
+        ],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 152,
+          "printedPage": 136,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-7",
+         "start": 0.54,
+         "end": 8.6,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l15-text4-2",
+        "type": "multiple-choice",
+        "promptVi": "Câu phán đoán đúng/sai Đoạn 4 (Textbook tr.136): Lý Văn và Bạch Gia Nguyệt cùng chim về Bắc Kinh.",
+        "promptZh": "李文、白家月跟鸟一起回北京。",
+        "promptPinyin": "Lǐ Wén, Bái Jiāyuè gēn niǎo yìqǐ huí Běijīng.",
+        "options": [
+         {
+          "id": "1",
+          "zh": "对",
+          "pinyin": "duì",
+          "vi": "đúng"
+         },
+         {
+          "id": "2",
+          "zh": "错",
+          "pinyin": "cuò",
+          "vi": "sai"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "SAI: Gia Nguyệt chỉ ví hai người giống chim nhỏ — “我们好像小鸟” — không phải bay cùng chim thật (Đoạn 4, câu 26).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 152,
+          "printedPage": 136,
+          "section": "课文 4 · 听两遍课文，判断正误"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-7",
+         "start": 19.04,
+         "end": 25.39,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l15-text4-3",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.137): Lý Văn bay chuyến máy bay khi nào?",
+        "promptZh": "李文坐什么时候的飞机？",
+        "promptPinyin": "Lǐ Wén zuò shénme shíhou de fēijī?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "星期五",
+          "pinyin": "Xīngqīwǔ",
+          "vi": "thứ Sáu"
+         },
+         {
+          "id": "2",
+          "zh": "星期六",
+          "pinyin": "Xīngqīliù",
+          "vi": "thứ Bảy"
+         },
+         {
+          "id": "3",
+          "zh": "星期天",
+          "pinyin": "Xīngqītiān",
+          "vi": "Chủ nhật"
+         }
+        ],
+        "answer": "1",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án A 星期五： nhật ký viết “我们都是星期五的飞机” (Đoạn 4, câu 25).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 153,
+          "printedPage": 137,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-7",
+         "start": 13.26,
+         "end": 18.41,
+         "status": "asr-draft"
+        }
+       },
+       {
+        "id": "tb2l15-text4-4",
+        "type": "multiple-choice",
+        "promptVi": "Câu hỏi đọc hiểu Đoạn 4 (Textbook tr.137): Bạch Gia Nguyệt muốn làm gì?",
+        "promptZh": "白家月要做什么？",
+        "promptPinyin": "Bái Jiāyuè yào zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "回国",
+          "pinyin": "huí guó",
+          "vi": "về nước"
+         },
+         {
+          "id": "2",
+          "zh": "去北京",
+          "pinyin": "qù Běijīng",
+          "vi": "đi Bắc Kinh"
+         },
+         {
+          "id": "3",
+          "zh": "去朋友家",
+          "pinyin": "qù péngyou jiā",
+          "vi": "đến nhà bạn"
+         }
+        ],
+        "answer": "2",
+        "answerStatus": "verified-editorial",
+        "answerEvidence": "Đáp án B 去北京： nhật ký viết “家月这次也要去北京” (Đoạn 4, câu 25).",
+        "grammarIds": [],
+        "sourceRefs": [
+         {
+          "sourceId": "src-hsk2-textbook-pdf",
+          "pdfPage": 153,
+          "printedPage": 137,
+          "section": "课文 4 · 朗读课文，读后选择正确答案"
+         }
+        ],
+        "audioSegment": {
+         "trackId": "trk-tb2-l15-7",
+         "start": 13.26,
+         "end": 18.41,
+         "status": "asr-draft"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "exerciseSet": {
+    "id": "exercises-hsk2-l15-main",
+    "title": "Luyện tập chính · Bài 15",
+    "items": [
+     {
+      "id": "tb2l15-warm-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.130): chọn HÌNH đúng cho từ “路” (đường).",
+      "promptZh": "路",
+      "promptPinyin": "lù",
+      "options": [
+       {
+        "id": "1",
+        "zh": "路",
+        "pinyin": "lù",
+        "vi": "đường",
+        "image": "assets/hsk2-lesson-15/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim",
+        "image": "assets/hsk2-lesson-15/warm-birds.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "机场",
+        "pinyin": "jīchǎng",
+        "vi": "sân bay",
+        "image": "assets/hsk2-lesson-15/warm-airport.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "出门",
+        "pinyin": "chūmén",
+        "vi": "ra khỏi nhà",
+        "image": "assets/hsk2-lesson-15/warm-leavehome.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.130: 4 hình lần lượt là hai con chim / đường cao tốc / mẹ con ra cửa / sảnh sân bay; 4 từ in dưới hình là A 路 B 鸟 C 机场 D 出门. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 146,
+        "printedPage": 130,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-warm-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.130): chọn HÌNH đúng cho từ “鸟” (chim).",
+      "promptZh": "鸟",
+      "promptPinyin": "niǎo",
+      "options": [
+       {
+        "id": "1",
+        "zh": "路",
+        "pinyin": "lù",
+        "vi": "đường",
+        "image": "assets/hsk2-lesson-15/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim",
+        "image": "assets/hsk2-lesson-15/warm-birds.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "机场",
+        "pinyin": "jīchǎng",
+        "vi": "sân bay",
+        "image": "assets/hsk2-lesson-15/warm-airport.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "出门",
+        "pinyin": "chūmén",
+        "vi": "ra khỏi nhà",
+        "image": "assets/hsk2-lesson-15/warm-leavehome.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.130: 4 hình lần lượt là hai con chim / đường cao tốc / mẹ con ra cửa / sảnh sân bay; 4 từ in dưới hình là A 路 B 鸟 C 机场 D 出门. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 146,
+        "printedPage": 130,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-warm-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.130): chọn HÌNH đúng cho từ “机场” (sân bay).",
+      "promptZh": "机场",
+      "promptPinyin": "jīchǎng",
+      "options": [
+       {
+        "id": "1",
+        "zh": "路",
+        "pinyin": "lù",
+        "vi": "đường",
+        "image": "assets/hsk2-lesson-15/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim",
+        "image": "assets/hsk2-lesson-15/warm-birds.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "机场",
+        "pinyin": "jīchǎng",
+        "vi": "sân bay",
+        "image": "assets/hsk2-lesson-15/warm-airport.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "出门",
+        "pinyin": "chūmén",
+        "vi": "ra khỏi nhà",
+        "image": "assets/hsk2-lesson-15/warm-leavehome.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.130: 4 hình lần lượt là hai con chim / đường cao tốc / mẹ con ra cửa / sảnh sân bay; 4 từ in dưới hình là A 路 B 鸟 C 机场 D 出门. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 146,
+        "printedPage": 130,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-warm-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài nối hình Khởi động (Textbook tr.130): chọn HÌNH đúng cho từ “出门” (ra khỏi nhà).",
+      "promptZh": "出门",
+      "promptPinyin": "chūmén",
+      "options": [
+       {
+        "id": "1",
+        "zh": "路",
+        "pinyin": "lù",
+        "vi": "đường",
+        "image": "assets/hsk2-lesson-15/warm-road.webp",
+        "imageAlt": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "2",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim",
+        "image": "assets/hsk2-lesson-15/warm-birds.webp",
+        "imageAlt": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "3",
+        "zh": "机场",
+        "pinyin": "jīchǎng",
+        "vi": "sân bay",
+        "image": "assets/hsk2-lesson-15/warm-airport.webp",
+        "imageAlt": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "4",
+        "zh": "出门",
+        "pinyin": "chūmén",
+        "vi": "ra khỏi nhà",
+        "image": "assets/hsk2-lesson-15/warm-leavehome.webp",
+        "imageAlt": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Khởi động 1 ở Textbook tr.130: 4 hình lần lượt là hai con chim / đường cao tốc / mẹ con ra cửa / sảnh sân bay; 4 từ in dưới hình là A 路 B 鸟 C 机场 D 出门. Mỗi từ khớp hình của chính nó trong bộ 4 hình.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 146,
+        "printedPage": 130,
+        "section": "热身 1 · 给下面的词语选择对应的图片"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-fill-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.137): chọn từ trong khung A 出国 / B 姓名 / C 门票 / D 鸟 / E 机票 để điền vào chỗ trống.",
+      "promptZh": "你看，那只小（）多漂亮啊！",
+      "promptPinyin": "Nǐ kàn, nà zhī xiǎo ( ) duō piàoliang a!",
+      "options": [
+       {
+        "id": "1",
+        "zh": "出国",
+        "pinyin": "chūguó",
+        "vi": "ra nước ngoài"
+       },
+       {
+        "id": "2",
+        "zh": "姓名",
+        "pinyin": "xìngmíng",
+        "vi": "họ tên"
+       },
+       {
+        "id": "3",
+        "zh": "门票",
+        "pinyin": "ménpiào",
+        "vi": "vé vào cửa"
+       },
+       {
+        "id": "4",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim"
+       },
+       {
+        "id": "5",
+        "zh": "机票",
+        "pinyin": "jīpiào",
+        "vi": "vé máy bay"
+       }
+      ],
+      "answer": "4",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.137. Đáp án: “那只小鸟多漂亮啊” — con chim nhỏ kia đẹp biết bao; đáp án D 鸟.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 153,
+        "printedPage": 137,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-fill-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.137): chọn từ trong khung A 出国 / B 姓名 / C 门票 / D 鸟 / E 机票 để điền vào chỗ trống.",
+      "promptZh": "我记得这里的（）不到10块钱，现在怎么这么贵了？",
+      "promptPinyin": "Wǒ jìde zhèlǐ de ( ) bú dào shí kuài qián, xiànzài zěnme zhème guì le?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "出国",
+        "pinyin": "chūguó",
+        "vi": "ra nước ngoài"
+       },
+       {
+        "id": "2",
+        "zh": "姓名",
+        "pinyin": "xìngmíng",
+        "vi": "họ tên"
+       },
+       {
+        "id": "3",
+        "zh": "门票",
+        "pinyin": "ménpiào",
+        "vi": "vé vào cửa"
+       },
+       {
+        "id": "4",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim"
+       },
+       {
+        "id": "5",
+        "zh": "机票",
+        "pinyin": "jīpiào",
+        "vi": "vé máy bay"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.137. Đáp án: “这里的门票不到10块钱” — vé vào cửa ở đây chưa đến 10 tệ; đáp án C 门票.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 153,
+        "printedPage": 137,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-fill-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.137): chọn từ trong khung A 出国 / B 姓名 / C 门票 / D 鸟 / E 机票 để điền vào chỗ trống.",
+      "promptZh": "儿子就要（）上大学了，你给她准备了什么东西啊？",
+      "promptPinyin": "Érzi jiù yào ( ) shàng dàxué le, nǐ gěi tā zhǔnbèi le shénme dōngxi a?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "出国",
+        "pinyin": "chūguó",
+        "vi": "ra nước ngoài"
+       },
+       {
+        "id": "2",
+        "zh": "姓名",
+        "pinyin": "xìngmíng",
+        "vi": "họ tên"
+       },
+       {
+        "id": "3",
+        "zh": "门票",
+        "pinyin": "ménpiào",
+        "vi": "vé vào cửa"
+       },
+       {
+        "id": "4",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim"
+       },
+       {
+        "id": "5",
+        "zh": "机票",
+        "pinyin": "jīpiào",
+        "vi": "vé máy bay"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.137. Đáp án: “儿子就要出国上大学了” — con trai sắp ra nước ngoài học đại học; đáp án A 出国 (bản in dùng 她).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 153,
+        "printedPage": 137,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-fill-4",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.137): chọn từ trong khung A 出国 / B 姓名 / C 门票 / D 鸟 / E 机票 để điền vào chỗ trống.",
+      "promptZh": "你买的是什么时候的（）？——明天早上的，下午就到北京了。",
+      "promptPinyin": "Nǐ mǎi de shì shénme shíhou de ( )? —— Míngtiān zǎoshang de, xiàwǔ jiù dào Běijīng le.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "出国",
+        "pinyin": "chūguó",
+        "vi": "ra nước ngoài"
+       },
+       {
+        "id": "2",
+        "zh": "姓名",
+        "pinyin": "xìngmíng",
+        "vi": "họ tên"
+       },
+       {
+        "id": "3",
+        "zh": "门票",
+        "pinyin": "ménpiào",
+        "vi": "vé vào cửa"
+       },
+       {
+        "id": "4",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim"
+       },
+       {
+        "id": "5",
+        "zh": "机票",
+        "pinyin": "jīpiào",
+        "vi": "vé máy bay"
+       }
+      ],
+      "answer": "5",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.137. Đáp án: “你买的是什么时候的机票” — vé máy bay bạn mua là khi nào; đáp án E 机票.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 153,
+        "printedPage": 137,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "tb2l15-fill-5",
+      "type": "multiple-choice",
+      "promptVi": "Bài điền từ tổng hợp (Textbook tr.137): chọn từ trong khung A 出国 / B 姓名 / C 门票 / D 鸟 / E 机票 để điền vào chỗ trống.",
+      "promptZh": "请您说一下他的（），我看看有没有这个人。——王大明。——不好意思，他没住在我们酒店。",
+      "promptPinyin": "Qǐng nín shuō yíxià tā de ( ), wǒ kànkan yǒu méiyǒu zhège rén. —— Wáng Dàmíng. —— Bù hǎoyìsi, tā méi zhù zài wǒmen jiǔdiàn.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "出国",
+        "pinyin": "chūguó",
+        "vi": "ra nước ngoài"
+       },
+       {
+        "id": "2",
+        "zh": "姓名",
+        "pinyin": "xìngmíng",
+        "vi": "họ tên"
+       },
+       {
+        "id": "3",
+        "zh": "门票",
+        "pinyin": "ménpiào",
+        "vi": "vé vào cửa"
+       },
+       {
+        "id": "4",
+        "zh": "鸟",
+        "pinyin": "niǎo",
+        "vi": "chim"
+       },
+       {
+        "id": "5",
+        "zh": "机票",
+        "pinyin": "jīpiào",
+        "vi": "vé máy bay"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "Bài điền từ tổng hợp in tại Textbook tr.137. Đáp án: “请您说一下他的姓名” — xin nói họ tên của anh ấy; đáp án B 姓名.",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-textbook-pdf",
+        "pdfPage": 153,
+        "printedPage": 137,
+        "section": "综合练习 · 选词填空"
+       }
+      ]
+     },
+     {
+      "id": "wb2l15-ext-1",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.142, 字词拓展 · 做一做）: chọn từ ghép 书名 / 高中生 / 车票 để hoàn thành câu.",
+      "promptZh": "你记得那本书的（）吗？",
+      "promptPinyin": "Nǐ jìde nà běn shū de ( ) ma?",
+      "options": [
+       {
+        "id": "1",
+        "zh": "书名",
+        "pinyin": "shūmíng",
+        "vi": "tên sách"
+       },
+       {
+        "id": "2",
+        "zh": "高中生",
+        "pinyin": "gāozhōngshēng",
+        "vi": "học sinh cấp ba"
+       },
+       {
+        "id": "3",
+        "zh": "车票",
+        "pinyin": "chēpiào",
+        "vi": "vé xe"
+       }
+      ],
+      "answer": "1",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“你记得那本书的书名吗” — bạn có nhớ tên cuốn sách đó không; đáp án 书名 (Workbook tr.142, 做一做 1).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 142,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l15-ext-2",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.142, 字词拓展 · 做一做）: chọn từ ghép 书名 / 高中生 / 车票 để hoàn thành câu.",
+      "promptZh": "我哥比我大两岁，是一个（）。",
+      "promptPinyin": "Wǒ gē bǐ wǒ dà liǎng suì, shì yí gè ( ).",
+      "options": [
+       {
+        "id": "1",
+        "zh": "书名",
+        "pinyin": "shūmíng",
+        "vi": "tên sách"
+       },
+       {
+        "id": "2",
+        "zh": "高中生",
+        "pinyin": "gāozhōngshēng",
+        "vi": "học sinh cấp ba"
+       },
+       {
+        "id": "3",
+        "zh": "车票",
+        "pinyin": "chēpiào",
+        "vi": "vé xe"
+       }
+      ],
+      "answer": "2",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“我哥比我大两岁，是一个高中生” — anh tôi hơn tôi hai tuổi, là học sinh cấp ba; đáp án 高中生 (Workbook tr.142, 做一做 2).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 142,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     },
+     {
+      "id": "wb2l15-ext-3",
+      "type": "multiple-choice",
+      "promptVi": "Bài từ ghép mở rộng (Workbook tr.142, 字词拓展 · 做一做）: chọn từ ghép 书名 / 高中生 / 车票 để hoàn thành câu.",
+      "promptZh": "我买好（）了，我们坐车去吧。",
+      "promptPinyin": "Wǒ mǎihǎo ( ) le, wǒmen zuò chē qù ba.",
+      "options": [
+       {
+        "id": "1",
+        "zh": "书名",
+        "pinyin": "shūmíng",
+        "vi": "tên sách"
+       },
+       {
+        "id": "2",
+        "zh": "高中生",
+        "pinyin": "gāozhōngshēng",
+        "vi": "học sinh cấp ba"
+       },
+       {
+        "id": "3",
+        "zh": "车票",
+        "pinyin": "chēpiào",
+        "vi": "vé xe"
+       }
+      ],
+      "answer": "3",
+      "answerStatus": "verified-editorial",
+      "answerEvidence": "“我买好车票了，我们坐车去吧” — tôi mua vé xe rồi, chúng ta đi xe nhé; đáp án 车票 (Workbook tr.142, 做一做 3).",
+      "grammarIds": [],
+      "sourceRefs": [
+       {
+        "sourceId": "src-hsk2-workbook-pdf",
+        "pdfPage": 149,
+        "printedPage": 142,
+        "section": "字词拓展 · 做一做"
+       }
+      ]
+     }
+    ]
+   },
+   "selfCheckTasks": [
+    {
+     "id": "st-h2l15-01",
+     "kind": "speaking",
+     "titleVi": "Hoạt động lớp: bàn trải nghiệm du lịch theo cặp (Textbook tr.138)",
+     "instructionVi": "Làm việc theo cặp như hoạt động lớp ở Textbook tr.138: bàn về trải nghiệm du lịch — đã đi đâu, đi mấy lần, ăn thế nào, chơi thế nào và cảm nhận khi du lịch — cố gắng dùng từ mới và ngữ pháp của bài (mẫu của Tiểu Ngữ: “A：你去过北京吗？ B：去过。……”）. Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "A：你去过北京吗？",
+      "B：去过。",
+      "A：你去过几次？吃得怎么样，玩得怎么样？"
+     ],
+     "draftPromptVi": "Gợi ý: viết nháp 5–6 lượt thoại (đi đâu mấy lần bằng bổ ngữ động lượng, vé máy bay/vé vào cửa, cảm nhận).",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 154,
+       "printedPage": 138,
+       "section": "课堂活动 · 双人活动"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l15-02",
+     "kind": "speaking",
+     "titleVi": "Nhìn hình, hoàn thành câu (Textbook tr.138)",
+     "instructionVi": "Dùng từ mới và điểm ngôn ngữ của bài để hoàn thành 4 câu dưới mỗi hình như bài tập mô tả hình ở Textbook tr.138. Nói to câu hoàn chỉnh rồi tự đối chiếu gợi ý trong caption từng hình. Đây là bài tự luyện, app không chấm tự động.",
+     "prompts": [
+      "她一个星期______三次法国。",
+      "你的______同学有50个人吗？",
+      "我走过这条到______的______。",
+      "他们喜欢踢球，每个星期踢______次。"
+     ],
+     "promptImages": [
+      {
+       "src": "assets/hsk2-lesson-15/desc-flightattendant.webp",
+       "alt": "Tranh vẽ minh họa: tiếp viên hàng không phục vụ hành khách trên máy bay",
+       "captionVi": "Tranh vẽ lại (Textbook tr.138, hình 1): tiếp viên trên máy bay — gợi ý đáp án: 飞 （她一个星期飞三次法国).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 154,
+         "printedPage": 138,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-15/desc-highschool.webp",
+       "alt": "Tranh vẽ minh họa: học sinh cấp ba ngồi trong lớp học",
+       "captionVi": "Tranh vẽ lại (Textbook tr.138, hình 2): học sinh cấp ba — gợi ý đáp án: 高中 （你的高中同学有50个人吗？).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 154,
+         "printedPage": 138,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-15/desc-airportroad.webp",
+       "alt": "Tranh vẽ minh họa: con đường dẫn tới sân bay lúc hoàng hôn",
+       "captionVi": "Tranh vẽ lại (Textbook tr.138, hình 3): đường tới sân bay — gợi ý đáp án: 机场/路 （我走过这条到机场的路).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 154,
+         "printedPage": 138,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      },
+      {
+       "src": "assets/hsk2-lesson-15/desc-soccerkids.webp",
+       "alt": "Tranh vẽ minh họa: trẻ em đá bóng trên sân cỏ",
+       "captionVi": "Tranh vẽ lại (Textbook tr.138, hình 4): trẻ đá bóng — gợi ý: điền số lần theo thực tế của bạn （他们喜欢踢球，每个星期踢__次).",
+       "sourceRefs": [
+        {
+         "sourceId": "src-hsk2-textbook-pdf",
+         "pdfPage": 154,
+         "printedPage": 138,
+         "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+        }
+       ]
+      }
+     ],
+     "draftPromptVi": "Gợi ý đáp án tự đối chiếu: ①飞 ②高中 ③机场/路 ④ số lần tự chọn (tự luyện). Đọc lại câu hoàn chỉnh và tự ghi âm nếu muốn.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 154,
+       "printedPage": 138,
+       "section": "综合练习 · 用本课新学的词语和语言点描述图片"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l15-03",
+     "kind": "speaking",
+     "titleVi": "Khởi động 2: nói tần suất của bạn (Textbook tr.130)",
+     "instructionVi": "Bài khởi động 2 ở Textbook tr.130: theo tình hình thực tế của mình, nói tần suất của các hoạt động trong bảng — tập thể dục trong một tuần mấy lần, xem phim trong một tháng mấy lần, đi du lịch trong một năm mấy lần. Tự đối chiếu, không chấm tự động.",
+     "prompts": [
+      "运动：一个星期______次。",
+      "看电影：一个月______次。",
+      "去旅游：一年______次。"
+     ],
+     "draftPromptVi": "Gợi ý: điền số lần thật của bạn rồi nói thành câu hoàn chỉnh, ví dụ “我一个星期运动三次”.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 146,
+       "printedPage": 130,
+       "section": "热身 2 · 说说下列行为发生的频率"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l15-04",
+     "kind": "speaking",
+     "titleVi": "Tiểu Ngữ giảng đường: hoàn thành đối thoại (Textbook tr.132, 134, 136)",
+     "instructionVi": "Hoàn thành 9 đối thoại của ba điểm ngữ pháp: bổ ngữ động lượng (1) (tr.132), bổ ngữ động lượng (2) (tr.134), câu “有” (2) (tr.136). Nói/viết câu hoàn chỉnh rồi tự đối chiếu gợi ý. Không chấm tự động.",
+     "prompts": [
+      "（1）A：你去过______上海，觉得怎么样？ B：很不错，吃得好，玩得好。",
+      "（2）A：安妮来过______我们家，她知道怎么走。 B：好，我跟安妮一起过去。",
+      "（3）A：你吃过北京烤鸭吗？ B：我吃过______，很好吃。",
+      "（4）A：你们去北京的时候见到一雪姐姐了吗？ B：我们见了______两次，还去了一次她家。",
+      "（5）A：______？ B：我每个星期给家里打两次电话。",
+      "（6）A：______？ B：就下过一次雪。我觉得今年没有去年冷。",
+      "（7）A：飞北京的机票______8000块钱吗？ B：没有，现在机票便宜。",
+      "（8）A：你男朋友______？ B：没有，他今年29岁，比我还小一岁呢。",
+      "（9）A：我们两个______？ B：是啊，一年没见，你还是那样。"
+     ],
+     "draftPromptVi": "Gợi ý tự đối chiếu: (1) 一次 (2) 两次 (3) 一次 (4) 她 (5) 你每个星期给家里打几次电话 (6) 今年下过几次雪 (7) 有 (8) 有30岁了吗 (9) 有一年没见了吧. Đáp án mở, miễn đúng mẫu câu của bài.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 148,
+       "printedPage": 132,
+       "section": "小语讲堂 · 动量补语（1）· 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 150,
+       "printedPage": 134,
+       "section": "小语讲堂 · 动量补语（2）· 完成对话"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 152,
+       "printedPage": 136,
+       "section": "小语讲堂 · “有”字句（2）· 完成对话"
+      }
+     ]
+    },
+    {
+     "id": "st-h2l15-05",
+     "kind": "speaking",
+     "titleVi": "Đọc hội thoại và trả lời câu hỏi mở (Textbook tr.132, 134, 135)",
+     "instructionVi": "Đọc phân vai ba đoạn hội thoại rồi trả lời 6 câu hỏi mở in sau mỗi đoạn. Tự đối chiếu với nội dung đoạn, không chấm tự động.",
+     "prompts": [
+      "（1）考试开始前，王一飞让同学们做什么？",
+      "（2）王一飞说到中国后可以经常做什么？",
+      "（3）白家月为什么还要去北京？",
+      "（4）白家月在哪儿买的门票？",
+      "（5）上次回国，是谁送李文去机场的？",
+      "（6）白家月为什么很高兴？"
+     ],
+     "draftPromptVi": "Gợi ý tự đối chiếu: (1) 写上姓名 (2) 经常说中文 (3) 她想再吃一次烤鸭、再喝一次奶茶、再去北京大学看一次电影 (4) 在网上买的 (5) 白家月送他去的 (6) 她就要飞北京了.",
+     "answerStatus": "unverified",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 148,
+       "printedPage": 132,
+       "section": "课文 1 · 分角色朗读对话，读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 150,
+       "printedPage": 134,
+       "section": "课文 2 · 分角色朗读对话，读后回答问题"
+      },
+      {
+       "sourceId": "src-hsk2-textbook-pdf",
+       "pdfPage": 151,
+       "printedPage": 135,
+       "section": "课文 3 · 分角色朗读对话，读后回答问题"
+      }
+     ]
+    }
+   ],
+   "selfCheckIntroVi": "Năm bài tự luyện dưới đây bám đúng các hoạt động của sách (hoạt động lớp bàn trải nghiệm du lịch, nhìn hình hoàn thành câu, khởi động nói tần suất, hoàn thành đối thoại và trả lời câu hỏi sau đoạn). Chúng không được chấm tự động — hãy nói/viết ra rồi tự đối chiếu với gợi ý.",
+   "selfCheckListenVi": null,
+   "apply": {
+    "titleVi": "Dùng ngay: nói số lần và kế hoạch du lịch",
+    "instructionVi": "Hai nhiệm vụ nói dùng đúng tình huống trọng tâm của bài: nói đã đi đâu mấy lần bằng bổ ngữ động lượng và nói kế hoạch du lịch sắp tới.",
+    "audioTrackId": "trk-tb2-l15-1",
+    "noteVi": "Câu mẫu lấy từ chính Đoạn 1 và Đoạn 2 của sách (tr.131, 133).",
+    "sourceRefs": [
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 147,
+      "printedPage": 131,
+      "section": "课文 1"
+     },
+     {
+      "sourceId": "src-hsk2-textbook-pdf",
+      "pdfPage": 149,
+      "printedPage": 133,
+      "section": "课文 2"
+     }
+    ],
+    "samplePassageIds": [
+     "h2l15-text-1",
+     "h2l15-text-2"
+    ],
+    "tasks": [
+     {
+      "id": "speak-h2l15-frequency",
+      "kind": "speaking",
+      "titleVi": "Nói đã đi đâu mấy lần",
+      "promptVi": "Đọc to câu mẫu (Đoạn 1), rồi tự nói 2–3 câu về nơi bạn đã đi mấy lần bằng mẫu “động từ + số từ + 次”.",
+      "sampleZh": "我很想去中国，虽然去过一次，但是很想再去一次。",
+      "samplePinyin": "Wǒ hěn xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+      "sampleVi": "Em rất muốn đi Trung Quốc, tuy đã đi một lần rồi, nhưng rất muốn đi thêm một lần nữa. (Đoạn 1, tr.131)"
+     },
+     {
+      "id": "speak-h2l15-plan",
+      "kind": "speaking",
+      "titleVi": "Nói kế hoạch du lịch",
+      "promptVi": "Dựa vào Đoạn 2 (tr.133), nói kế hoạch du lịch của bạn: muốn đi đâu, ăn gì, xem gì thêm một lần nữa, đã mua vé chưa.",
+      "sampleZh": "因为我想再吃一次烤鸭，再喝一次奶茶，再去北京大学看一次电影……",
+      "samplePinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá, zài qù Běijīng Dàxué kàn yí cì diànyǐng……",
+      "sampleVi": "Vì tôi muốn ăn vịt quay thêm một lần, uống trà sữa thêm một lần, lại đến Đại học Bắc Kinh xem phim một lần nữa… (Đoạn 2, tr.133)"
+     }
+    ]
+   },
+   "foundationWords": [],
+   "prepSummaryVi": "11 từ mới và 1 danh từ riêng xếp theo 4 đoạn: thi xong muốn đi Trung Quốc （姓名）, lại đi Bắc Kinh một lần nữa （出国/门票/高中/出门/路 + 颐和园）, vé máy bay lần này hơi đắt （机场/机票/飞）, như đôi chim nhỏ （好像/鸟）.",
+   "learningPath": [
+    {
+     "step": 1,
+     "titleVi": "Xem bối cảnh phòng thi và mục tiêu bài",
+     "descVi": "Bắt đầu: 3 mục tiêu của sách — nói kế hoạch du lịch, bổ ngữ động lượng, câu “有” (2).",
+     "sectionId": "intro"
+    },
+    {
+     "step": 2,
+     "titleVi": "Học 11 từ mới và danh từ riêng theo 4 đoạn",
+     "descVi": "姓名， 出国/门票/高中/出门/路 + 颐和园， 机场/机票/飞， 好像/鸟 — nghe track từ mới của từng đoạn.",
+     "sectionId": "prep"
+    },
+    {
+     "step": 3,
+     "titleVi": "Hiểu bổ ngữ động lượng (1)(2) và câu “有” (2)",
+     "descVi": "Số từ + 次 sau động từ; vị trí tân ngữ sự vật/đại từ; 有 + cụm số lượng — kèm hai bộ chữ 女/月.",
+     "sectionId": "knowledge"
+    },
+    {
+     "step": 4,
+     "titleVi": "Nghe & đọc 4 đoạn, làm câu hỏi tại đoạn",
+     "descVi": "Thi xong, lại đi Bắc Kinh, vé máy bay hơi đắt và nhật ký chim nhỏ; 10 câu hỏi in trong sách đặt ngay dưới đoạn.",
+     "sectionId": "reader"
+    },
+    {
+     "step": 5,
+     "titleVi": "Luyện tập chính và Workbook 模拟测练 30 câu",
+     "descVi": "Nối hình khởi động 4 từ, điền từ tổng hợp, từ ghép mở rộng; rồi nghe 10 — đọc 14 — viết 6 theo Workbook.",
+     "sectionId": "exercises"
+    },
+    {
+     "step": 6,
+     "titleVi": "Tự nói: số lần và kế hoạch du lịch",
+     "descVi": "Dùng ngay mẫu câu của bài trong hai tình huống nói; nghe ôn nhanh/chi tiết ở Tổng kết.",
+     "sectionId": "apply"
+    }
+   ],
+   "summaryPoints": [
+    {
+     "titleVi": "1. Bổ ngữ động lượng (1): số từ + 次",
+     "bodyVi": "Công thức: động từ + số từ + 次; tân ngữ tên người/địa danh trước hay sau bổ ngữ đều được.",
+     "exampleZh": "我很想去中国，虽然去过一次，但是很想再去一次。",
+     "examplePinyin": "Wǒ hěn xiǎng qù Zhōngguó, suīrán qùguo yí cì, dànshì hěn xiǎng zài qù yí cì.",
+     "exampleVi": "Em rất muốn đi Trung Quốc, tuy đã đi một lần rồi, nhưng rất muốn đi thêm một lần nữa. (sách tr.132 — Đoạn 1)"
+    },
+    {
+     "titleVi": "2. Bổ ngữ động lượng (2): vị trí tân ngữ",
+     "bodyVi": "Tân ngữ sự vật đứng sau bổ ngữ （吃一次烤鸭）; tân ngữ đại từ đứng trước bổ ngữ （找他一次）. ⚠ Không nói “找一次他”.",
+     "exampleZh": "因为我想再吃一次烤鸭，再喝一次奶茶。",
+     "examplePinyin": "Yīnwèi wǒ xiǎng zài chī yí cì kǎoyā, zài hē yí cì nǎichá.",
+     "exampleVi": "Vì tôi muốn ăn vịt quay thêm một lần, uống trà sữa thêm một lần nữa. (sách tr.134 — Đoạn 2)"
+    },
+    {
+     "titleVi": "3. Câu “有” (2): đạt đến một số lượng",
+     "bodyVi": "Công thức: 有 + cụm số lượng — nói thời gian/tuổi/giá đã đạt tới một mức.",
+     "exampleZh": "李文，你有一年没回国了吧？",
+     "examplePinyin": "Lǐ Wén, nǐ yǒu yì nián méi huí guó le ba?",
+     "exampleVi": "Lý Văn, cậu một năm rồi chưa về nước phải không? (sách tr.136 — Đoạn 3)"
+    },
+    {
+     "titleVi": "4. Mở rộng từ ghép và hai bộ chữ 女 / 月",
+     "bodyVi": "车+票→车票， 书+名→书名， 高中+生→高中生； bộ 女 trong 姐/姓， bộ 月 trong 期/脑.",
+     "exampleZh": "我买好车票了，我们坐车去吧。",
+     "examplePinyin": "Wǒ mǎihǎo chēpiào le, wǒmen zuò chē qù ba.",
+     "exampleVi": "Tôi mua vé xe rồi, chúng ta đi xe nhé. (Workbook tr.142)"
+    }
+   ],
+   "lookup": {
+    "introVi": "Chạm vào một từ trong câu (ở Nghe & đọc và các ví dụ) để xem pinyin, âm Hán–Việt và nghĩa tiếng Việt. Từ mới của bài nằm ở mục Từ cần biết; dưới đây là từ bổ trợ xuất hiện trong bài.",
+    "extras": [
+     {
+      "zh": "就要",
+      "pinyin": "jiù yào",
+      "hanViet": "TỰU YẾU",
+      "vi": "sắp sửa",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "写上",
+      "pinyin": "xiě shàng",
+      "hanViet": "TẢ THƯỢNG",
+      "vi": "viết lên",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "做题",
+      "pinyin": "zuò tí",
+      "hanViet": "TỐ ĐỀ",
+      "vi": "làm bài",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "做完",
+      "pinyin": "zuòwán",
+      "hanViet": "TỐ HOÀN",
+      "vi": "làm xong",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "考完",
+      "pinyin": "kǎowán",
+      "hanViet": "KHẢO HOÀN",
+      "vi": "thi xong",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "去过",
+      "pinyin": "qùguo",
+      "hanViet": "KHỨ QUÁ",
+      "vi": "đã đi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一次",
+      "pinyin": "yí cì",
+      "hanViet": "NHẤT THỨ",
+      "vi": "một lần",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "再去",
+      "pinyin": "zài qù",
+      "hanViet": "TÁI KHỨ",
+      "vi": "đi nữa; đi lại",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "烤鸭",
+      "pinyin": "kǎoyā",
+      "hanViet": "KHẢO ÁP",
+      "vi": "vịt quay",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "很多",
+      "pinyin": "hěn duō",
+      "hanViet": "NGẬN ĐA",
+      "vi": "rất nhiều",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "买好",
+      "pinyin": "mǎihǎo",
+      "hanViet": "MÃI HẢO",
+      "vi": "mua sẵn; mua xong",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "太好了",
+      "pinyin": "tài hǎo le",
+      "hanViet": "THÁI HẢO LIỄU",
+      "vi": "tốt quá",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "李文",
+      "pinyin": "Lǐ Wén",
+      "hanViet": "LÝ VĂN",
+      "vi": "Lý Văn — học sinh (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "一年",
+      "pinyin": "yì nián",
+      "hanViet": "NHẤT NIÊN",
+      "vi": "một năm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "回国",
+      "pinyin": "huí guó",
+      "hanViet": "HỒI QUỐC",
+      "vi": "về nước",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "不到",
+      "pinyin": "bú dào",
+      "hanViet": "BẤT ĐÁO",
+      "vi": "chưa đến",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "六月",
+      "pinyin": "Liùyuè",
+      "hanViet": "LỤC NGUYỆT",
+      "vi": "tháng Sáu",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "忘了",
+      "pinyin": "wàng le",
+      "hanViet": "VONG LIỄU",
+      "vi": "quên rồi",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "那次",
+      "pinyin": "nà cì",
+      "hanViet": "NA THỨ",
+      "vi": "lần đó",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "没错",
+      "pinyin": "méi cuò",
+      "hanViet": "MỘT THỐ",
+      "vi": "không sai",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "不多",
+      "pinyin": "bù duō",
+      "hanViet": "BẤT ĐA",
+      "vi": "không nhiều",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "这次",
+      "pinyin": "zhè cì",
+      "hanViet": "GIÁ THỨ",
+      "vi": "lần này",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "想到",
+      "pinyin": "xiǎngdào",
+      "hanViet": "TƯỞNG ĐÁO",
+      "vi": "nghĩ đến",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "回过",
+      "pinyin": "huíguo",
+      "hanViet": "HỒI QUÁ",
+      "vi": "đã về",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "半年",
+      "pinyin": "bàn nián",
+      "hanViet": "BÁN NIÊN",
+      "vi": "nửa năm",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "想家",
+      "pinyin": "xiǎng jiā",
+      "hanViet": "TƯỞNG GIA",
+      "vi": "nhớ nhà",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "回家",
+      "pinyin": "huí jiā",
+      "hanViet": "HỒI GIA",
+      "vi": "về nhà",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "家月",
+      "pinyin": "Jiāyuè",
+      "hanViet": "GIA NGUYỆT",
+      "vi": "Gia Nguyệt (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "星期五",
+      "pinyin": "Xīngqīwǔ",
+      "hanViet": "TINH KỲ NGŨ",
+      "vi": "thứ Sáu",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "小鸟",
+      "pinyin": "xiǎoniǎo",
+      "hanViet": "TIỂU ĐIỂU",
+      "vi": "chim nhỏ",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "飞到",
+      "pinyin": "fēidào",
+      "hanViet": "PHI ĐÁO",
+      "vi": "bay đến",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "飞回",
+      "pinyin": "fēihuí",
+      "hanViet": "PHI HỒI",
+      "vi": "bay về",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "安妮",
+      "pinyin": "Ānnī",
+      "hanViet": "AN NI",
+      "vi": "An Ni (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "杨同乐",
+      "pinyin": "Yáng Tónglè",
+      "hanViet": "DƯƠNG ĐỒNG LẠC",
+      "vi": "Dương Đồng Lạc (tên riêng)",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "两",
+      "pinyin": "liǎng",
+      "hanViet": "LƯỠNG",
+      "vi": "hai — dùng trước lượng từ, thay cho 二"
+     },
+     {
+      "zh": "一个月",
+      "pinyin": "yí gè yuè",
+      "hanViet": "NHẤT CÁ NGUYỆT",
+      "vi": "một tháng",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "家里",
+      "pinyin": "jiā li",
+      "hanViet": "GIA LÝ",
+      "vi": "trong nhà",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "车票",
+      "pinyin": "chēpiào",
+      "hanViet": "XA PHIẾU",
+      "vi": "vé xe",
+      "status": "verified-editorial"
+     },
+     {
+      "zh": "坐车",
+      "pinyin": "zuòchē",
+      "hanViet": "TỌA XA",
+      "vi": "đi xe",
+      "status": "verified-editorial"
+     }
+    ],
+    "phrases": []
+   },
+   "wbListening": {
+    "titleZh": "一、听力",
+    "titleEn": "Listening",
+    "titleVi": "Nghe theo Workbook",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 15 — 模拟测练 · 一、听力， trang in 143–145.",
+    "trackId": "trk-wb2-l15-1",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án được đối chiếu từ audio của sách: ghi lại lời đọc, rà soát với hình và lựa chọn in trong Workbook. Đây không phải đáp án chính thức của nhà xuất bản.",
+    "segmentNoteVi": "Mốc đoạn theo nhận dạng giọng nói máy (ASR), chưa nghe kiểm chứng bởi người; mỗi câu phát lượt đọc đầu tiên.",
+    "introVi": "Toàn bộ phần nghe của Bài 15 trong sách bài tập, tái dựng đúng bố cục in: Phần I chọn hình, Phần II nối hình chung, Phần III chọn đáp án.",
+    "parts": [
+     {
+      "id": "wb2-l15-p1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第1—3题：听一句话，选择正确图片。每题听两次。",
+      "instructionVi": "Câu 1–3: nghe một câu, chọn hình đúng. Mỗi câu nghe hai lần.",
+      "kind": "picture",
+      "example": {
+       "id": "wb2-l15-p1-ex",
+       "audio": {
+        "trackId": "trk-wb2-l15-1",
+        "start": 57.3,
+        "end": 62.2,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "我每天坐公交车去上班。",
+         "pinyin": "Wǒ měi tiān zuò gōngjiāochē qù shàngbān."
+        }
+       ],
+       "options": [
+        {
+         "id": "A",
+         "image": "assets/hsk2-lesson-01/wb-ex-bus.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn A"
+        },
+        {
+         "id": "B",
+         "image": "assets/hsk2-lesson-01/wb-ex-plane.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn B"
+        },
+        {
+         "id": "C",
+         "image": "assets/hsk2-lesson-01/wb-ex-bike.webp",
+         "imageAltVi": "Tranh minh họa lựa chọn C"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-p1-q1",
+        "no": 1,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 80.3,
+         "end": 86.7,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你看，那里有一只小鸟。",
+          "pinyin": "Nǐ kàn, nàli yǒu yì zhī xiǎoniǎo."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-15/wb-q1-dog.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-15/wb-q1-cat.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-15/wb-q1-bird.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Câu nghe nói đằng kia có một con chim nhỏ (“那里有一只小鸟”), khớp hình C (chim)."
+       },
+       {
+        "id": "wb2-l15-p1-q2",
+        "no": 2,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 100.1,
+         "end": 105.8,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "请大家在本子上写好姓名。",
+          "pinyin": "Qǐng dàjiā zài běnzi shàng xiěhǎo xìngmíng."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-15/wb-q2-notebook.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-15/wb-q2-calligraphy.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-15/wb-q2-writing.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Câu nghe bảo mọi người viết họ tên vào vở (“在本子上写好姓名”), khớp hình A (cuốn vở ghi tên)."
+       },
+       {
+        "id": "wb2-l15-p1-q3",
+        "no": 3,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 115.6,
+         "end": 127.5,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "到了机场，他看时间还早，就在咖啡店里坐着。",
+          "pinyin": "Dàole jīchǎng, tā kàn shíjiān hái zǎo, jiù zài kāfēidiàn li zuòzhe."
+         }
+        ],
+        "options": [
+         {
+          "id": "A",
+          "image": "assets/hsk2-lesson-15/wb-q3-bookstore.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn A"
+         },
+         {
+          "id": "B",
+          "image": "assets/hsk2-lesson-15/wb-q3-bakery.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn B"
+         },
+         {
+          "id": "C",
+          "image": "assets/hsk2-lesson-15/wb-q3-cafe.webp",
+          "imageAltVi": "Tranh minh họa lựa chọn C"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Câu nghe nói đến sân bay, thấy còn sớm nên ngồi trong quán cà phê (“在咖啡店里坐着”), khớp hình C (nam ở quán cà phê)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l15-p2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第4—6题：听对话，选择最匹配的图片。每题听两次。",
+      "instructionVi": "Câu 4–6: nghe hội thoại, chọn hình khớp nhất trong bộ 4 hình chung. Mỗi hội thoại nghe hai lần.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-15/wb-p2-planewindow.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-15/wb-p2-temple.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-15/wb-p2-shoes.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-15/wb-p2-juggling.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "id": "wb2-l15-p2-ex",
+       "audio": {
+        "trackId": "trk-wb2-l15-1",
+        "start": 156.2,
+        "end": 162.1,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "你喜欢什么运动？",
+         "pinyin": "Nǐ xǐhuan shénme yùndòng?",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "我最喜欢踢足球。",
+         "pinyin": "Wǒ zuì xǐhuan tī zúqiú.",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "answer": "D"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-p2-q4",
+        "no": 4,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 186.7,
+         "end": 196.9,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你这么早出门，要去做什么？",
+          "pinyin": "Nǐ zhème zǎo chūmén, yào qù zuò shénme?"
+         },
+         {
+          "zh": "我跟朋友一起去打篮球。",
+          "pinyin": "Wǒ gēn péngyou yìqǐ qù dǎ lánqiú."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Hội thoại hỏi sớm vậy ra khỏi nhà làm gì, đáp cùng bạn đi chơi bóng rổ (“这么早出门…去打篮球”), khớp hình C (buộc giày chuẩn bị ra ngoài) — hình D đá bóng là hình ví dụ."
+       },
+       {
+        "id": "wb2-l15-p2-q5",
+        "no": 5,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 218.9,
+         "end": 229.9,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你飞中国的机票有五千块吗？",
+          "pinyin": "Nǐ fēi Zhōngguó de jīpiào yǒu wǔqiān kuài ma?"
+         },
+         {
+          "zh": "没有，我买得早，所以便宜一点儿。",
+          "pinyin": "Méiyǒu, wǒ mǎi de zǎo, suǒyǐ piányi yìdiǎnr."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "Hội thoại hỏi vé máy bay bay Trung Quốc có 5000 tệ không (“飞中国的机票有五千块吗”), khớp hình A (cửa sổ máy bay)."
+       },
+       {
+        "id": "wb2-l15-p2-q6",
+        "no": 6,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 252.6,
+         "end": 262.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你去过北京大学吗？",
+          "pinyin": "Nǐ qùguo Běijīng Dàxué ma?"
+         },
+         {
+          "zh": "去过一次，是跟朋友一起去的。",
+          "pinyin": "Qùguo yí cì, shì gēn péngyou yìqǐ qù de."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Hội thoại hỏi đã đi Đại học Bắc Kinh chưa, đáp đi một lần rồi (“去过一次”), khớp hình B (kiến trúc cổ)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l15-p3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第7—10题：听对话，选择正确答案。每题听两次。",
+      "instructionVi": "Câu 7–10: nghe hội thoại, chọn đáp án đúng. Mỗi hội thoại nghe hai lần.",
+      "kind": "choice",
+      "example": {
+       "id": "wb2-l15-p3-ex",
+       "audio": {
+        "trackId": "trk-wb2-l15-1",
+        "start": 294.6,
+        "end": 306.2,
+        "status": "asr-draft"
+       },
+       "lines": [
+        {
+         "zh": "给您笔，请在这儿写一下您的姓名。",
+         "pinyin": "Gěi nín bǐ, qǐng zài zhèr xiě yíxià nín de xìngmíng.",
+         "speakerVi": "Nam"
+        },
+        {
+         "zh": "好的，是这儿吗？",
+         "pinyin": "Hǎo de, shì zhèr ma?",
+         "speakerVi": "Nữ"
+        }
+       ],
+       "questionZh": "女的要写什么？",
+       "questionPinyin": "Nǚ de yào xiě shénme?",
+       "options": [
+        {
+         "id": "1",
+         "zh": "姓名",
+         "pinyin": "xìngmíng",
+         "vi": "họ tên"
+        },
+        {
+         "id": "2",
+         "zh": "时间",
+         "pinyin": "shíjiān",
+         "vi": "thời gian"
+        },
+        {
+         "id": "3",
+         "zh": "问题",
+         "pinyin": "wèntí",
+         "vi": "vấn đề"
+        }
+       ],
+       "answer": "A"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-p3-q7",
+        "no": 7,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 338.8,
+         "end": 355.0,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "你去买门票吧，我去门口等你。",
+          "pinyin": "Nǐ qù mǎi ménpiào ba, wǒ qù ménkǒu děng nǐ.",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "你别去了，我买门票开车一起进去吧。",
+          "pinyin": "Nǐ bié qù le, wǒ mǎi ménpiào kāichē yìqǐ jìnqù ba.",
+          "speakerVi": "Nam"
+         }
+        ],
+        "questionZh": "女的让男的做什么？",
+        "questionPinyin": "Nǚ de ràng nán de zuò shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "开车",
+          "pinyin": "kāichē",
+          "vi": "lái xe"
+         },
+         {
+          "id": "2",
+          "zh": "等她",
+          "pinyin": "děng tā",
+          "vi": "đợi cô ấy"
+         },
+         {
+          "id": "3",
+          "zh": "买门票",
+          "pinyin": "mǎi ménpiào",
+          "vi": "mua vé vào cửa"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Người nữ bảo người nam đi mua vé (“你去买门票吧”), còn cô ấy ra cửa đợi (“我去门口等你”) — đáp án C 买门票."
+       },
+       {
+        "id": "wb2-l15-p3-q8",
+        "no": 8,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 386.1,
+         "end": 405.6,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "儿子就要上高中了，开学前我们送给他一块手表吧。",
+          "pinyin": "Érzi jiù yào shàng gāozhōng le, kāixué qián wǒmen sòng gěi tā yí kuài shǒubiǎo ba."
+         },
+         {
+          "zh": "他想要一个五千多的手机，我还没想好要不要买这么贵的。",
+          "pinyin": "Tā xiǎng yào yí gè wǔqiān duō de shǒujī, wǒ hái méi xiǎnghǎo yào bu yào mǎi zhème guì de."
+         }
+        ],
+        "questionZh": "儿子想要什么？",
+        "questionPinyin": "Érzi xiǎng yào shénme?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "手表",
+          "pinyin": "shǒubiǎo",
+          "vi": "đồng hồ đeo tay"
+         },
+         {
+          "id": "2",
+          "zh": "手机",
+          "pinyin": "shǒujī",
+          "vi": "điện thoại"
+         },
+         {
+          "id": "3",
+          "zh": "电脑",
+          "pinyin": "diànnǎo",
+          "vi": "máy tính"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Hội thoại nói con trai muốn một chiếc điện thoại hơn năm nghìn (“他想要一个五千多的手机”), nên đáp án là B 手机. Đồng hồ là bố mẹ định tặng."
+       },
+       {
+        "id": "wb2-l15-p3-q9",
+        "no": 9,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 439.8,
+         "end": 458.8,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "考试后你去哪儿玩？",
+          "pinyin": "Kǎoshì hòu nǐ qù nǎr wán?",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "我要出国旅游。",
+          "pinyin": "Wǒ yào chūguó lǚyóu.",
+          "speakerVi": "Nam"
+         },
+         {
+          "zh": "跟爸妈去还是跟朋友去？",
+          "pinyin": "Gēn bà-mā qù háishi gēn péngyou qù?",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "我跟高中同学一起去。",
+          "pinyin": "Wǒ gēn gāozhōng tóngxué yìqǐ qù.",
+          "speakerVi": "Nam"
+         }
+        ],
+        "questionZh": "男的跟谁去旅游？",
+        "questionPinyin": "Nán de gēn shéi qù lǚyóu?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "爸妈",
+          "pinyin": "bà-mā",
+          "vi": "bố mẹ"
+         },
+         {
+          "id": "2",
+          "zh": "朋友",
+          "pinyin": "péngyou",
+          "vi": "bạn bè"
+         },
+         {
+          "id": "3",
+          "zh": "高中同学",
+          "pinyin": "gāozhōng tóngxué",
+          "vi": "bạn học cấp ba"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Người nam nói đi cùng bạn học cấp ba (“我跟高中同学一起去”), nên đáp án là C 高中同学."
+       },
+       {
+        "id": "wb2-l15-p3-q10",
+        "no": 10,
+        "audio": {
+         "trackId": "trk-wb2-l15-1",
+         "start": 492.7,
+         "end": 520.1,
+         "status": "asr-draft"
+        },
+        "lines": [
+         {
+          "zh": "公司让我明天去上海。",
+          "pinyin": "Gōngsī ràng wǒ míngtiān qù Shànghǎi.",
+          "speakerVi": "Nam"
+         },
+         {
+          "zh": "怎么还是你？你这个月都去五次了。小王的儿子要考大学，小李的女儿生病了，小刘的妻子……",
+          "pinyin": "Zěnme hái shì nǐ? Nǐ zhège yuè dōu qù wǔ cì le. Xiǎo Wáng de érzi yào kǎo dàxué, Xiǎo Lǐ de nǚ'ér shēngbìng le, Xiǎo Liú de qīzi……",
+          "speakerVi": "Nữ"
+         },
+         {
+          "zh": "别说了，你还是去吧。",
+          "pinyin": "Bié shuō le, nǐ hái shì qù ba.",
+          "speakerVi": "Nữ"
+         }
+        ],
+        "questionZh": "女的为什么不想让男的去上海？",
+        "questionPinyin": "Nǚ de wèi shénme bù xiǎng ràng nán de qù Shànghǎi?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "女儿病了",
+          "pinyin": "nǚ'ér bìng le",
+          "vi": "con gái bị ốm"
+         },
+         {
+          "id": "2",
+          "zh": "儿子要考大学",
+          "pinyin": "érzi yào kǎo dàxué",
+          "vi": "con trai sắp thi đại học"
+         },
+         {
+          "id": "3",
+          "zh": "他去过很多次了",
+          "pinyin": "tā qùguo hěn duō cì le",
+          "vi": "anh ấy đã đi rất nhiều lần rồi"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Người nữ nói tháng này anh đã đi năm lần rồi (“你这个月都去五次了”), nên đáp án là C 他去过很多次了. Con gái ốm và con trai thi đại học là chuyện nhà đồng nghiệp."
+       }
+      ]
+     }
+    ]
+   },
+   "wbReading": {
+    "titleZh": "阅读",
+    "titleEn": "Reading",
+    "titleVi": "Đọc",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 15 — 模拟测练 · 二、阅读， trang in 146–149.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần đọc giữ nguyên bố cục sách in: câu, đoạn và lựa chọn đề in kèm pinyin như bản gốc.",
+    "parts": [
+     {
+      "id": "wb2-l15-r1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第11—13题：选择与句子最匹配的图片。",
+      "instructionVi": "Câu 11–13: Chọn hình phù hợp nhất với câu.",
+      "kind": "picture-match",
+      "pictureSet": [
+       {
+        "id": "A",
+        "image": "assets/hsk2-lesson-15/wb-r1-crossing.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn A"
+       },
+       {
+        "id": "B",
+        "image": "assets/hsk2-lesson-15/wb-r1-planeticket.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn B"
+       },
+       {
+        "id": "C",
+        "image": "assets/hsk2-lesson-15/wb-r1-sparrows.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn C"
+       },
+       {
+        "id": "D",
+        "image": "assets/hsk2-lesson-15/wb-r1-basketball.webp",
+        "imageAltVi": "Tranh minh họa lựa chọn D"
+       }
+      ],
+      "example": {
+       "sentenceZh": "每个星期六，我都去打篮球。",
+       "sentencePinyin": "Měi gè Xīngqīliù, wǒ dōu qù dǎ lánqiú.",
+       "sentenceEn": "I go to play basketball every Saturday.",
+       "answer": "D",
+       "id": "wb2-l15-r1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-r1-q11",
+        "no": 11,
+        "sentenceZh": "我这个月已经出国两次了。",
+        "sentencePinyin": "Wǒ zhège yuè yǐjīng chūguó liǎng cì le.",
+        "answer": "B",
+        "explainVi": "Câu nói tháng này tôi đã ra nước ngoài hai lần rồi (“已经出国两次了”), khớp hình B (mô hình máy bay và vé)."
+       },
+       {
+        "id": "wb2-l15-r1-q12",
+        "no": 12,
+        "sentenceZh": "不到七点，他就出门上班了。",
+        "sentencePinyin": "Bú dào qī diǎn, tā jiù chūmén shàngbān le.",
+        "answer": "A",
+        "explainVi": "Câu nói chưa đến bảy giờ anh ấy đã ra khỏi nhà đi làm (“他就出门上班了”), khớp hình A (nam qua đường đi làm)."
+       },
+       {
+        "id": "wb2-l15-r1-q13",
+        "no": 13,
+        "sentenceZh": "这些鸟每天都来，因为奶奶会给它们准备吃的。",
+        "sentencePinyin": "Zhèxiē niǎo měi tiān dōu lái, yīnwèi nǎinai huì gěi tāmen zhǔnbèi chī de.",
+        "answer": "C",
+        "explainVi": "Câu nói những con chim này ngày nào cũng đến vì bà chuẩn bị đồ ăn cho chúng, khớp hình C (chim sẻ trên mặt đất)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l15-r2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第14—17题：选词填空。",
+      "instructionVi": "Câu 14–17: Chọn từ trong khung điền vào chỗ trống; mỗi từ chỉ dùng một lần.",
+      "kind": "word-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "路",
+        "pinyin": "lù"
+       },
+       {
+        "id": "B",
+        "zh": "出国",
+        "pinyin": "chūguó"
+       },
+       {
+        "id": "C",
+        "zh": "机票",
+        "pinyin": "jīpiào"
+       },
+       {
+        "id": "D",
+        "zh": "高中",
+        "pinyin": "gāozhōng"
+       },
+       {
+        "id": "E",
+        "zh": "完",
+        "pinyin": "wán"
+       }
+      ],
+      "example": {
+       "id": "wb2-l15-r2-ex",
+       "lines": [
+        {
+         "zh": "题太多了，所以我没做（　）。",
+         "pinyin": "Tí tài duō le, suǒyǐ wǒ méi zuò ( )."
+        }
+       ],
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-r2-q14",
+        "no": 14,
+        "lines": [
+         {
+          "zh": "这条（　）很长，我每天都来这里跑步。",
+          "pinyin": "Zhè tiáo ( ) hěn cháng, wǒ měi tiān dōu lái zhèlǐ pǎobù."
+         }
+        ],
+        "answer": "A",
+        "explainVi": "“这条路很长” — con đường này rất dài; đáp án A 路."
+       },
+       {
+        "id": "wb2-l15-r2-q15",
+        "no": 15,
+        "lines": [
+         {
+          "zh": "姐姐比我大三岁，我上（　）时，她都上大学了。",
+          "pinyin": "Jiějie bǐ wǒ dà sān suì, wǒ shàng ( ) shí, tā dōu shàng dàxué le."
+         }
+        ],
+        "answer": "D",
+        "explainVi": "“我上高中时，她都上大学了” — khi tôi học cấp ba, chị đã học đại học rồi; đáp án D 高中."
+       },
+       {
+        "id": "wb2-l15-r2-q16",
+        "no": 16,
+        "lines": [
+         {
+          "zh": "女：请问，有没有明天到上海的（　）？",
+          "pinyin": "Nǚ: Qǐngwèn, yǒu méiyǒu míngtiān dào Shànghǎi de ( )?"
+         },
+         {
+          "zh": "男：我看一下。",
+          "pinyin": "Nán: Wǒ kàn yíxià."
+         }
+        ],
+        "answer": "C",
+        "explainVi": "“有没有明天到上海的机票” — có vé máy bay ngày mai đến Thượng Hải không; đáp án C 机票."
+       },
+       {
+        "id": "wb2-l15-r2-q17",
+        "no": 17,
+        "lines": [
+         {
+          "zh": "男：你是第一次（　）吗？",
+          "pinyin": "Nán: Nǐ shì dì-yī cì ( ) ma?"
+         },
+         {
+          "zh": "女：不是，出过一次了。",
+          "pinyin": "Nǚ: Bú shì, chūguo yí cì le."
+         }
+        ],
+        "answer": "B",
+        "explainVi": "“你是第一次出国吗” — đây là lần đầu bạn ra nước ngoài à; đáp án B 出国."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l15-r3",
+      "no": 3,
+      "titleZh": "第三部分",
+      "titleEn": "Part III",
+      "instructionZh": "第18—21题：匹配句子。",
+      "instructionVi": "Câu 18–21: Chọn câu trả lời trong khung phù hợp với mỗi câu hỏi/câu nói.",
+      "kind": "match-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "没有，她就比我大四岁。",
+        "pinyin": "Méiyǒu, tā jiù bǐ wǒ dà sì suì."
+       },
+       {
+        "id": "B",
+        "zh": "是的，她说要去中国上大学。",
+        "pinyin": "Shì de, tā shuō yào qù Zhōngguó shàng dàxué."
+       },
+       {
+        "id": "C",
+        "zh": "这条路我开过很多次，没事。",
+        "pinyin": "Zhè tiáo lù wǒ kāiguo hěn duō cì, méishì."
+       },
+       {
+        "id": "D",
+        "zh": "我们一起去买吧。",
+        "pinyin": "Wǒmen yìqǐ qù mǎi ba."
+       },
+       {
+        "id": "E",
+        "zh": "他出去了，一会儿就回来。",
+        "pinyin": "Tā chūqù le, yíhuìr jiù huílái."
+       }
+      ],
+      "example": {
+       "id": "wb2-l15-r3-ex",
+       "zh": "请问李老师在吗？",
+       "pinyin": "Qǐngwèn Lǐ lǎoshī zài ma?",
+       "en": "Excuse me, is Mr. Li here?",
+       "answer": "E"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-r3-q18",
+        "no": 18,
+        "zh": "你在这儿等着，我去买门票。",
+        "pinyin": "Nǐ zài zhèr děngzhe, wǒ qù mǎi ménpiào.",
+        "answer": "D",
+        "explainVi": "Bảo bạn đợi ở đây, tôi đi mua vé vào cửa — đáp “chúng ta cùng đi mua nhé” (D)."
+       },
+       {
+        "id": "wb2-l15-r3-q19",
+        "no": 19,
+        "zh": "你们的中文老师有30岁吗？",
+        "pinyin": "Nǐmen de Zhōngwén lǎoshī yǒu sānshí suì ma?",
+        "answer": "A",
+        "explainVi": "Hỏi giáo viên tiếng Trung của các bạn có 30 tuổi không — đáp “không, cô ấy chỉ hơn tôi bốn tuổi” (A)."
+       },
+       {
+        "id": "wb2-l15-r3-q20",
+        "no": 20,
+        "zh": "安妮就要出国了，她告诉你了吗？",
+        "pinyin": "Ānnī jiù yào chūguó le, tā gàosu nǐ le ma?",
+        "answer": "B",
+        "explainVi": "An Ni sắp ra nước ngoài, cô ấy nói với bạn chưa — đáp “rồi, cô ấy nói muốn đi Trung Quốc học đại học” (B)."
+       },
+       {
+        "id": "wb2-l15-r3-q21",
+        "no": 21,
+        "zh": "可能要下雨了，你别开车了。",
+        "pinyin": "Kěnéng yào xià yǔ le, nǐ bié kāichē le.",
+        "answer": "C",
+        "explainVi": "Có lẽ sắp mưa, bạn đừng lái xe nữa — đáp “con đường này tôi lái qua nhiều lần rồi, không sao” (C)."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l15-r4",
+      "no": 4,
+      "titleZh": "第四部分",
+      "titleEn": "Part IV",
+      "instructionZh": "第22—24题：选择正确答案。",
+      "instructionVi": "Câu 22–24: Đọc đoạn ngắn rồi chọn đáp án đúng.",
+      "kind": "passage-choice",
+      "example": {
+       "passageZh": "我爱跳舞，但跳得不太好。",
+       "passagePinyin": "Wǒ ài tiàowǔ, dàn tiào de bú tài hǎo.",
+       "passageEn": "I love dancing, but I’m not good at it.",
+       "questionZh": "他：",
+       "questionPinyin": "Tā:",
+       "questionEn": "He:",
+       "options": [
+        {
+         "id": "A",
+         "zh": "下课了",
+         "pinyin": "xiàkè le",
+         "en": "finished class",
+         "vi": "đã tan học"
+        },
+        {
+         "id": "B",
+         "zh": "喜欢跳舞",
+         "pinyin": "xǐhuan tiàowǔ",
+         "en": "likes dancing",
+         "vi": "thích nhảy múa"
+        },
+        {
+         "id": "C",
+         "zh": "是小学生",
+         "pinyin": "shì xiǎoxuéshēng",
+         "en": "is a primary school student",
+         "vi": "là học sinh tiểu học"
+        }
+       ],
+       "answer": "B",
+       "id": "wb2-l15-r4-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-r4-q22",
+        "no": 22,
+        "passageZh": "大家都说坐飞机比坐火车贵，但是有时候机票比火车票还便宜。你早一点儿买，就可能买到便宜的机票。",
+        "passagePinyin": "Dàjiā dōu shuō zuò fēijī bǐ zuò huǒchē guì, dànshì yǒu shíhou jīpiào bǐ huǒchēpiào hái piányi. Nǐ zǎo yìdiǎnr mǎi, jiù kěnéng mǎidào piányi de jīpiào.",
+        "questionZh": "机票：",
+        "questionPinyin": "Jīpiào:",
+        "options": [
+         {
+          "id": "1",
+          "zh": "都很贵",
+          "pinyin": "dōu hěn guì",
+          "vi": "đều rất đắt"
+         },
+         {
+          "id": "2",
+          "zh": "都很便宜",
+          "pinyin": "dōu hěn piányi",
+          "vi": "đều rất rẻ"
+         },
+         {
+          "id": "3",
+          "zh": "有时很便宜",
+          "pinyin": "yǒushí hěn piányi",
+          "vi": "có lúc rất rẻ"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nói có lúc vé máy bay còn rẻ hơn vé tàu hỏa (“有时候机票比火车票还便宜”) — đáp án C 有时很便宜."
+       },
+       {
+        "id": "wb2-l15-r4-q23",
+        "no": 23,
+        "passageZh": "我去过一次北京的新机场。新机场很大，也很漂亮。网上说每天有十多万人在那里坐飞机。",
+        "passagePinyin": "Wǒ qùguo yí cì Běijīng de xīn jīchǎng. Xīn jīchǎng hěn dà, yě hěn piàoliang. Wǎngshang shuō měi tiān yǒu shí duō wàn rén zài nàli zuò fēijī.",
+        "questionZh": "北京的新机场怎么样？",
+        "questionPinyin": "Běijīng de xīn jīchǎng zěnmeyàng?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "人不多",
+          "pinyin": "rén bù duō",
+          "vi": "người không nhiều"
+         },
+         {
+          "id": "2",
+          "zh": "很漂亮",
+          "pinyin": "hěn piàoliang",
+          "vi": "rất đẹp"
+         },
+         {
+          "id": "3",
+          "zh": "不太大",
+          "pinyin": "bú tài dà",
+          "vi": "không lớn lắm"
+         }
+        ],
+        "answer": "B",
+        "explainVi": "Đoạn văn nói sân bay mới rất lớn, cũng rất đẹp (“新机场很大，也很漂亮”), mỗi ngày hơn mười vạn người — đáp án B 很漂亮."
+       },
+       {
+        "id": "wb2-l15-r4-q24",
+        "no": 24,
+        "passageZh": "我每个星期上七次中文课，每天上午都有课，有时候下午也上课。我们的老师是从中国来的。她教得很好，所以我很喜欢上她的中文课。",
+        "passagePinyin": "Wǒ měi gè xīngqī shàng qī cì Zhōngwén kè, měi tiān shàngwǔ dōu yǒu kè, yǒu shíhou xiàwǔ yě shàngkè. Wǒmen de lǎoshī shì cóng Zhōngguó lái de. Tā jiāo de hěn hǎo, suǒyǐ wǒ hěn xǐhuan shàng tā de Zhōngwén kè.",
+        "questionZh": "他为什么喜欢那位中文老师的课？",
+        "questionPinyin": "Tā wèi shénme xǐhuan nà wèi Zhōngwén lǎoshī de kè?",
+        "options": [
+         {
+          "id": "1",
+          "zh": "她的课多",
+          "pinyin": "tā de kè duō",
+          "vi": "tiết học của cô ấy nhiều"
+         },
+         {
+          "id": "2",
+          "zh": "她是中国人",
+          "pinyin": "tā shì Zhōngguó rén",
+          "vi": "cô ấy là người Trung Quốc"
+         },
+         {
+          "id": "3",
+          "zh": "她教得很好",
+          "pinyin": "tā jiāo de hěn hǎo",
+          "vi": "cô ấy dạy rất tốt"
+         }
+        ],
+        "answer": "C",
+        "explainVi": "Đoạn văn nói cô ấy dạy rất tốt, nên tôi rất thích học tiết tiếng Trung của cô ấy (“她教得很好，所以我很喜欢”) — đáp án C 她教得很好."
+       }
+      ]
+     }
+    ]
+   },
+   "wbWriting": {
+    "titleZh": "书写",
+    "titleEn": "Writing",
+    "titleVi": "Viết",
+    "bookPagesVi": "Workbook 《新HSK教程 2 学练手册》 Bài 15 — 模拟测练 · 三、书写， trang in 150.",
+    "answerStatus": "verified-editorial",
+    "answerNoteVi": "Đáp án biên tập đã kiểm chứng theo nội dung in trong sách; đây không phải đáp án chính thức của nhà xuất bản.",
+    "introVi": "Phần viết giữ nguyên bố cục sách in: Phần I chọn bộ phận còn thiếu để ghép chữ, Phần II gõ chữ Hán theo pinyin.",
+    "parts": [
+     {
+      "id": "wb2-l15-w1",
+      "no": 1,
+      "titleZh": "第一部分",
+      "titleEn": "Part I",
+      "instructionZh": "第25—27题：根据部件组字。",
+      "instructionVi": "Câu 25–27: Chọn bộ phận còn thiếu để ghép thành chữ đúng trong ô chữ.",
+      "kind": "component-bank",
+      "bank": [
+       {
+        "id": "A",
+        "zh": "木"
+       },
+       {
+        "id": "B",
+        "zh": "夕"
+       },
+       {
+        "id": "C",
+        "zh": "西"
+       },
+       {
+        "id": "D",
+        "zh": "十"
+       }
+      ],
+      "example": {
+       "chars": [
+        {
+         "pinyin": "shén",
+         "full": "什",
+         "shown": "亻",
+         "gap": true
+        },
+        {
+         "pinyin": "me",
+         "full": "么",
+         "shown": "么"
+        }
+       ],
+       "answer": "D",
+       "id": "wb2-l15-w1-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-w1-q25",
+        "no": 25,
+        "chars": [
+         {
+          "pinyin": "mén",
+          "full": "门",
+          "shown": "门"
+         },
+         {
+          "pinyin": "piào",
+          "full": "票",
+          "shown": "示",
+          "gap": true
+         }
+        ],
+        "answer": "C",
+        "explainVi": "票 ghép từ 西 (trên) và 示 (dưới); ô chữ 票 đang hiện 示 nên bộ phận thiếu là 西 — chọn C."
+       },
+       {
+        "id": "wb2-l15-w1-q26",
+        "no": 26,
+        "chars": [
+         {
+          "pinyin": "jī",
+          "full": "机",
+          "shown": "几",
+          "gap": true
+         },
+         {
+          "pinyin": "chǎng",
+          "full": "场",
+          "shown": "场"
+         }
+        ],
+        "answer": "A",
+        "explainVi": "机 ghép từ bộ Mộc 木 (bên trái) và 几 (bên phải); ô chữ 机 đang hiện 几 nên bộ phận thiếu là 木 — chọn A."
+       },
+       {
+        "id": "wb2-l15-w1-q27",
+        "no": 27,
+        "chars": [
+         {
+          "pinyin": "xìng",
+          "full": "姓",
+          "shown": "姓"
+         },
+         {
+          "pinyin": "míng",
+          "full": "名",
+          "shown": "口",
+          "gap": true
+         }
+        ],
+        "answer": "B",
+        "explainVi": "名 ghép từ 夕 (trên) và 口 (dưới); ô chữ 名 đang hiện 口 nên bộ phận thiếu là 夕 — chọn B."
+       }
+      ]
+     },
+     {
+      "id": "wb2-l15-w2",
+      "no": 2,
+      "titleZh": "第二部分",
+      "titleEn": "Part II",
+      "instructionZh": "第28—30题：根据拼音写汉字。",
+      "instructionVi": "Câu 28–30: Gõ chữ Hán theo pinyin in trên chỗ trống.",
+      "kind": "pinyin-write",
+      "example": {
+       "stemZh": "你想喝茶还（　）喝咖啡？",
+       "stemPinyin": "Nǐ xiǎng hē chá hái (shì) hē kāfēi?",
+       "stemEn": "Would you like tea or coffee?",
+       "blankPinyin": "shì",
+       "answerZh": "是",
+       "id": "wb2-l15-w2-ex"
+      },
+      "items": [
+       {
+        "id": "wb2-l15-w2-q28",
+        "no": 28,
+        "stemZh": "小月是我的高（　）同学。",
+        "stemPinyin": "Xiǎoyuè shì wǒ de gāo (zhōng) tóngxué.",
+        "blankPinyin": "zhōng",
+        "answerZh": "中",
+        "explainVi": "Chỗ trống có pinyin “zhōng”, đứng sau 高 tạo thành 高中 (cấp ba); đáp án 中."
+       },
+       {
+        "id": "wb2-l15-w2-q29",
+        "no": 29,
+        "stemZh": "这条到学校的（　），我每天都要走。",
+        "stemPinyin": "Zhè tiáo dào xuéxiào de (lù), wǒ měi tiān dōu yào zǒu.",
+        "blankPinyin": "lù",
+        "answerZh": "路",
+        "explainVi": "Chỗ trống có pinyin “lù”, đứng sau 这条到学校的 tạo thành con đường đến trường; đáp án 路."
+       },
+       {
+        "id": "wb2-l15-w2-q30",
+        "no": 30,
+        "stemZh": "还有半个月，我就要出（　）上学了。",
+        "stemPinyin": "Hái yǒu bàn gè yuè, wǒ jiù yào chū (guó) shàngxué le.",
+        "blankPinyin": "guó",
+        "answerZh": "国",
+        "explainVi": "Chỗ trống có pinyin “guó”, đứng sau 出 tạo thành 出国 (ra nước ngoài); đáp án 国."
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "writingSets": [
@@ -113659,6 +117905,138 @@
        "pdfPage": 14,
        "printedPage": 14,
        "section": "站"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing-hsk2-l15",
+   "lessonId": "hsk2-l15",
+   "titleVi": "Luyện viết Bài 15 · 姐 / 姓 / 期 / 脑",
+   "introVi": "Bốn chữ của Bài 15 theo đúng thứ tự sách luyện viết chữ Hán HSK 2 (trang 15): mỗi chữ đi từ nhận diện nét, xem thứ tự nét, viết theo hướng dẫn, tự viết, đối chiếu, rồi ghi vào vở giấy. Hai bộ của bài — Nữ tự bàng 女 và Nguyệt tự bàng 月 — cũng là điểm Hán tự nền tảng trong Workbook tr.141.",
+   "sourceRefs": [
+    {
+     "sourceId": "src-hsk2-writing-pdf",
+     "pdfPage": 15,
+     "printedPage": 15,
+     "section": "Sách viết tr.15 (trang ảnh thứ 15)"
+    }
+   ],
+   "chars": [
+    {
+     "id": "w-h2l15-jie",
+     "char": "姐",
+     "pinyin": "jiě",
+     "hanViet": "TỶ",
+     "meaningVi": "chị gái",
+     "strokeCount": 8,
+     "radical": "女",
+     "radicalNameVi": "Nữ tự bàng",
+     "word": {
+      "zh": "姐姐",
+      "pinyin": "jiějie",
+      "vi": "chị gái"
+     },
+     "sentence": {
+      "zh": "姐姐昨天去了两次超市。",
+      "pinyin": "Jiějie zuótiān qùle liǎng cì chāoshì.",
+      "vi": "Hôm qua chị gái đã đi siêu thị hai lần."
+     },
+     "tipVi": "姐 = 女 (3 nét bên trái) + 且 (5 nét bên phải). Câu mẫu dùng bổ ngữ động lượng “两次” của bài.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 15,
+       "printedPage": 15,
+       "section": "姐"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l15-xing",
+     "char": "姓",
+     "pinyin": "xìng",
+     "hanViet": "TÍNH",
+     "meaningVi": "họ (mang họ)",
+     "strokeCount": 8,
+     "radical": "女",
+     "radicalNameVi": "Nữ tự bàng",
+     "word": {
+      "zh": "姓名",
+      "pinyin": "xìngmíng",
+      "vi": "họ tên"
+     },
+     "sentence": {
+      "zh": "请再说一下您的姓名。",
+      "pinyin": "Qǐng zài shuō yíxià nín de xìngmíng.",
+      "vi": "Xin nói lại họ tên của ngài."
+     },
+     "tipVi": "姓 = 女 (3 nét bên trái) + 生 (5 nét bên phải). Từ 姓名 là từ mới Đoạn 1 của bài.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 15,
+       "printedPage": 15,
+       "section": "姓"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l15-qi",
+     "char": "期",
+     "pinyin": "qī",
+     "hanViet": "KỲ",
+     "meaningVi": "kỳ; thời kỳ",
+     "strokeCount": 12,
+     "radical": "月",
+     "radicalNameVi": "Nguyệt tự bàng",
+     "word": {
+      "zh": "星期",
+      "pinyin": "xīngqī",
+      "vi": "tuần; thứ"
+     },
+     "sentence": {
+      "zh": "我在北京玩了一个星期。",
+      "pinyin": "Wǒ zài Běijīng wánle yí gè xīngqī.",
+      "vi": "Tôi đã chơi ở Bắc Kinh một tuần."
+     },
+     "tipVi": "期 = 其 (8 nét bên trái) + 月 (4 nét bên phải) — bộ Nguyệt nằm bên phải chữ này.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 15,
+       "printedPage": 15,
+       "section": "期"
+      }
+     ]
+    },
+    {
+     "id": "w-h2l15-nao",
+     "char": "脑",
+     "pinyin": "nǎo",
+     "hanViet": "NÃO",
+     "meaningVi": "não",
+     "strokeCount": 10,
+     "radical": "月",
+     "radicalNameVi": "Nguyệt tự bàng",
+     "word": {
+      "zh": "电脑",
+      "pinyin": "diànnǎo",
+      "vi": "máy tính"
+     },
+     "sentence": {
+      "zh": "她左手拿着手机，右手拿着电脑。",
+      "pinyin": "Tā zuǒshǒu názhe shǒujī, yòushǒu názhe diànnǎo.",
+      "vi": "Cô ấy tay trái cầm điện thoại, tay phải cầm máy tính."
+     },
+     "tipVi": "脑 có bộ 月 (4 nét bên trái); câu mẫu dùng “拿着” của Bài 14.",
+     "sourceRefs": [
+      {
+       "sourceId": "src-hsk2-writing-pdf",
+       "pdfPage": 15,
+       "printedPage": 15,
+       "section": "脑"
       }
      ]
     }

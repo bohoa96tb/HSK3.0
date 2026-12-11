@@ -2,7 +2,7 @@
 // Device TTS only; never presented as publisher recordings or verified audio.
 // A lesson is enabled only after its own content QA (user-approved sample:
 // HSK 2 Lesson 1, PR #112–#115; rollout one lesson per round, D31).
-export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10', 'hsk2-l11', 'hsk2-l12', 'hsk2-l13', 'hsk2-l14',
+export const REVIEW_LESSONS = ['hsk2-l01', 'hsk2-l02', 'hsk2-l03', 'hsk2-l04', 'hsk2-l05', 'hsk2-l06', 'hsk2-l07', 'hsk2-l08', 'hsk2-l09', 'hsk2-l10', 'hsk2-l11', 'hsk2-l12', 'hsk2-l13', 'hsk2-l14', 'hsk2-l15',
  'hsk1-l01', 'hsk1-l02', 'hsk1-l03', 'hsk1-l04', 'hsk1-l05', 'hsk1-l06', 'hsk1-l07', 'hsk1-l08',
  'hsk1-l09', 'hsk1-l10', 'hsk1-l11', 'hsk1-l12', 'hsk1-l13', 'hsk1-l14', 'hsk1-l15'];
 export const REVIEW_LESSON = REVIEW_LESSONS[0];
@@ -234,6 +234,18 @@ export const REVIEW_WORD_SEGMENTS = {
  'h2l14-w10': {start: 0.32, end: 3.12},
  'h2l14-w11': {start: 3.14, end: 5.91},
  'h2l14-w12': {start: 5.93, end: 8.89},
+ 'h2l15-w01': {start: 0.32, end: 3.58},
+ 'h2l15-w02': {start: 0.47, end: 3.41},
+ 'h2l15-w03': {start: 3.43, end: 6.35},
+ 'h2l15-w04': {start: 6.37, end: 8.99},
+ 'h2l15-w05': {start: 9.01, end: 11.94},
+ 'h2l15-w06': {start: 11.96, end: 14.33},
+ 'h2l15-w07': {start: 14.35, end: 17.53},
+ 'h2l15-w08': {start: 0.33, end: 3.51},
+ 'h2l15-w09': {start: 3.53, end: 6.42},
+ 'h2l15-w10': {start: 6.44, end: 8.60},
+ 'h2l15-w11': {start: 0.46, end: 3.38},
+ 'h2l15-w12': {start: 3.40, end: 5.94},
  // D35 (Hoa, 2026-11-08): HSK 1 rollout — same double-reading span
  // method as D34, derived per track from RMS speech regions plus
  // per-region crop-ASR verification; entries carry their trackId so
@@ -668,6 +680,9 @@ export const REVIEW_PATTERN_SPEECH = {
  'kp-hsk2-l14-duo': 'Mẫu câu: chủ ngữ đứng đầu, tiếp theo là phó từ cảm thán chỉ mức độ rất cao, rồi tính từ hoặc cụm được cảm thán, cuối câu thường có trợ từ cảm thán.',
  'kp-hsk2-l14-quxiang': 'Mẫu câu: động từ đứng trước, bổ ngữ xu hướng phức hợp đứng ngay sau để chỉ hướng của hành động, chẳng hạn chạy lên, đi xuống, ra ngoài, trở về hay đứng dậy; tân ngữ địa điểm đứng trước phần chỉ hướng về phía người nói hay xa người nói.',
  'kp-hsk2-l14-tip-xihuan-shang': 'Mẹo ngữ cảnh: cụm chỉ bắt đầu thích một người hay một việc và cứ thích mãi về sau; phần chỉ xu hướng đứng ngay sau động từ thích.',
+ 'kp-hsk2-l15-dongliang1': 'Mẫu câu: động từ đứng trước, tiếp theo là số từ và lượng từ chỉ lần, tạo thành bổ ngữ động lượng nói hành động xảy ra mấy lần; tân ngữ là tên người hay tên địa danh đặt trước hay sau bổ ngữ đều được.',
+ 'kp-hsk2-l15-dongliang2': 'Mẫu câu: tân ngữ là danh từ sự vật thường đặt sau bổ ngữ động lượng, còn tân ngữ là đại từ đặt trước bổ ngữ động lượng. Chẳng hạn ăn vịt quay một lần thì sự vật đứng sau, tìm anh ấy một lần thì đại từ đứng trước.',
+ 'kp-hsk2-l15-you2': 'Mẫu câu: chủ ngữ đứng đầu, tiếp theo là chữ có nghĩa là có, rồi cụm số lượng. Mẫu này nói một khoảng thời gian, tuổi hay giá tiền đã đạt đến một mức nhất định, chẳng hạn một năm chưa về nước.',
  // D35: HSK 1 grammar points, paraphrased from each point's verified
  // pattern, position and explanation in the lesson data.
  'kp-hsk1-l01-men': 'Mẫu câu: để nói về một nhóm người, thêm trợ từ chỉ số nhiều ngay sau đại từ hoặc danh từ chỉ người; trợ từ này không đứng một mình.',
